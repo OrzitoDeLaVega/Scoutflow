@@ -39,21 +39,13 @@ if (fs.existsSync(OVERRIDES_FILE)) {
 }
 
 function loadSchools() {
-  const seedPath = path.join(__dirname, "..", "src", "lib", "seed-coaches.ts");
-  const content = fs.readFileSync(seedPath, "utf8");
-  const schools = [];
-  const regex = /\{"id":"([\w]+-\d+)","school":"([^"]+)","division":"([^"]+)","conference":"([^"]+)","state":"([^"]+)","headCoach":"([^"]+)"/g;
-  let m;
-  while ((m = regex.exec(content)) !== null) {
-    const rest = content.substring(m.index, m.index + 5000);
-    const urlMatch = rest.match(/"athleticsUrl":"(https?:\/\/[^"]+)"/);
-    schools.push({
-      id: m[1], school: m[2], division: m[3], conference: m[4],
-      state: m[5], seedHeadCoach: m[6],
-      athleticsUrl: urlMatch ? urlMatch[1] : "",
-    });
-  }
-  return schools;
+  const dataPath = path.join(DATA_DIR, "coaches-scraped.json");
+  const schools = JSON.parse(fs.readFileSync(dataPath, "utf8"));
+  return schools.map((s) => ({
+    id: s.id, school: s.school, division: s.division, conference: s.conference || "",
+    state: s.state || "", seedHeadCoach: s.seedHeadCoach || "",
+    athleticsUrl: s.athleticsUrl || "",
+  }));
 }
 
 function normalizeBase(u) {
@@ -222,7 +214,10 @@ async function main() {
   const byId = new Map(results.map((r) => [r.id, r]));
 
   let targets;
-  if (SINGLE_SCHOOL) {
+  if (process.env.SCRAPE_IDS) {
+    const ids = new Set(fs.readFileSync(path.join(DATA_DIR, process.env.SCRAPE_IDS), "utf8").split(/\s+/).filter(Boolean));
+    targets = schools.filter((s) => ids.has(s.id));
+  } else if (SINGLE_SCHOOL) {
     targets = schools.filter((s) => s.school.toLowerCase().includes(SINGLE_SCHOOL.toLowerCase()));
   } else if (REDO_ALL) {
     targets = schools;

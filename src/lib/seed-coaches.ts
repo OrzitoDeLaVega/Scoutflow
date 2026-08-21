@@ -1,9 +1,9 @@
 import type { Coach } from "../types";
 
 // Auto-generated from scraped athletic directories
-// Total: 1057 programs | NCAA D1: 381 | NCAA D2: 378 | NAIA: 194 | NJCAA D1: 104
-// With verified emails: 720 | Needs manual review: 309
-// Generated: 2026-08-21T09:23:46.951Z
+// Total: 801 programs | NCAA D1: 336 | NCAA D2: 217 | NAIA: 145 | NJCAA D1: 103
+// With verified emails: 604 | Needs manual review: 181
+// Generated: 2026-08-21T13:46:02.774Z
 
 export const SEED_COACHES: Coach[] = [
   {
@@ -409,10 +409,110 @@ export const SEED_COACHES: Coach[] = [
     "conference": "ACC",
     "state": "KY",
     "headCoach": "Omar Wood",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://louisvillecardinals.com",
+    "staff": [
+      {
+        "name": "John Andrzejek",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Sean Dixon",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Ronnie Hamilton",
+        "role": "Assistant Coach",
+        "email": "ronnieh@gocards.com"
+      },
+      {
+        "name": "Mike Cassidy",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Jermaine Ukaegbu",
+        "role": "Assistant Coach",
+        "email": "jermaine@gocards.com"
+      },
+      {
+        "name": "Mitch Johnson",
+        "role": "Assistant Coach",
+        "email": "mitch@gocards.com"
+      },
+      {
+        "name": "Tim Austing",
+        "role": "Special Assistant to the Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Eli Foy",
+        "role": "Head Strength and Conditioning Coach/Chief of Staff",
+        "email": "eli@gocards.com"
+      },
+      {
+        "name": "Braden Connor",
+        "role": "Director of Basketball Operations",
+        "email": "braden@gocards.com"
+      },
+      {
+        "name": "Jonah Wexler",
+        "role": "Director of Player Personnel",
+        "email": ""
+      },
+      {
+        "name": "Charlie Champagne",
+        "role": "Player Development Coach",
+        "email": ""
+      },
+      {
+        "name": "Kyle Zunic",
+        "role": "Player Development Coach",
+        "email": ""
+      },
+      {
+        "name": "Zech Wu",
+        "role": "Creative Director",
+        "email": "zech@gocards.com"
+      },
+      {
+        "name": "Tiffany White",
+        "role": "Associate Director of Sports Nutrition",
+        "email": "tiffany@gocards.com"
+      },
+      {
+        "name": "Braden Carver",
+        "role": "Graduate Manager",
+        "email": ""
+      },
+      {
+        "name": "Turner Buttry",
+        "role": "Graduate Manager",
+        "email": ""
+      },
+      {
+        "name": "Turner Payne",
+        "role": "Graduate Manager",
+        "email": ""
+      },
+      {
+        "name": "Steven Verplancken",
+        "role": "Graduate Manager",
+        "email": ""
+      }
+    ],
+    "assistants": [
+      "John Andrzejek",
+      "Sean Dixon",
+      "Ronnie Hamilton",
+      "Mike Cassidy",
+      "Jermaine Ukaegbu",
+      "Mitch Johnson",
+      "Tim Austing",
+      "Tiffany White"
+    ],
+    "email": "ronnieh@gocards.com",
+    "athleticsUrl": "https://gocards.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -426,7 +526,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -3390,44 +3490,80 @@ export const SEED_COACHES: Coach[] = [
     "headCoach": "Travis Hughes",
     "staff": [
       {
-        "name": "Brandon Laird",
-        "role": "Staff",
-        "email": "blaird@uidaho.edu"
+        "name": "Andy Hill",
+        "role": "Associate Head Coach",
+        "email": "ahill1@uw.edu"
       },
       {
-        "name": "Matt Jones",
-        "role": "Staff",
-        "email": "mattjjones@uidaho.edu"
+        "name": "Quincy Pondexter",
+        "role": "Assistant Coach",
+        "email": "qpond20@uw.edu"
       },
       {
-        "name": "Adam Ellis",
-        "role": "Staff",
-        "email": "acellis@uidaho.edu"
+        "name": "DeAndre Haynes",
+        "role": "Assistant Coach",
+        "email": "drehayne@uw.edu"
       },
       {
-        "name": "Luke Chavez",
-        "role": "Staff",
-        "email": "lucaschavez@uidaho.edu"
+        "name": "Charles Klask",
+        "role": "Assistant Coach",
+        "email": ""
       },
       {
-        "name": "Kolton Rap",
-        "role": "Staff",
-        "email": "krap@uidaho.edu"
+        "name": "Abdul Gaddy",
+        "role": "Assistant Coach",
+        "email": "gaddy253@uw.edu"
       },
       {
-        "name": "Quinn Dilworth",
-        "role": "Staff",
-        "email": "qdilworth@uidaho.edu"
+        "name": "Jenna Moser",
+        "role": "Director of Men's Basketball Operations",
+        "email": "jenmoser@uw.edu"
       },
       {
-        "name": "Natsumi Kuribayashi",
-        "role": "Staff",
-        "email": "natsumik@uidaho.edu"
+        "name": "Megan Black",
+        "role": "Executive Assistant to the Head Coach",
+        "email": "megblack@uw.edu"
+      },
+      {
+        "name": "Mark Mitchell",
+        "role": "Director of Athletic Development & Performance",
+        "email": "mmitch37@uw.edu"
+      },
+      {
+        "name": "Matt Suguitan",
+        "role": "Video & Analytics Coordinator",
+        "email": "mattsugs@uw.edu"
+      },
+      {
+        "name": "Jake Graff",
+        "role": "Equipment Manager",
+        "email": "jgraff9@uw.edu"
+      },
+      {
+        "name": "Lizzy Harman",
+        "role": "Associate Director of Learning Resources",
+        "email": "eharman@uw.edu"
+      },
+      {
+        "name": "Mitch Praxl",
+        "role": "Assistant Director of Digital Strategy",
+        "email": "mpraxl@uw.edu",
+        "phone": "(662) 816-9914"
       }
     ],
-    "assistants": [],
-    "email": "blaird@uidaho.edu",
-    "athleticsUrl": "https://govandals.com",
+    "assistants": [
+      "Andy Hill",
+      "Quincy Pondexter",
+      "DeAndre Haynes",
+      "Charles Klask",
+      "Abdul Gaddy",
+      "Megan Black",
+      "Lizzy Harman",
+      "Mitch Praxl"
+    ],
+    "email": "ahill1@uw.edu",
+    "phone": "(662) 816-9914",
+    "athleticsUrl": "https://gohuskies.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -3694,126 +3830,23 @@ export const SEED_COACHES: Coach[] = [
     "headCoach": "Lane Richardson",
     "staff": [
       {
-        "name": "Cody Fueger",
-        "role": "Assistant Coach",
-        "email": ""
+        "name": "Zac Swain",
+        "role": "Assistant Director, Strategic Brand Engagement (VB, LAX, Secondary MBB)",
+        "email": "swainzt@mail.uc.edu"
       },
       {
-        "name": "Mo Williams",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Mikhail McLean",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Nick Robinson",
-        "role": "Director of Men's Basketball Operations",
-        "email": ""
-      },
-      {
-        "name": "Keegan  Brown",
-        "role": "Director of Roster Management",
-        "email": ""
-      },
-      {
-        "name": "Randy Towner",
-        "role": "Head Strength Coach - Men's Basketball",
-        "email": ""
-      },
-      {
-        "name": "Matt Santoro",
-        "role": "Video Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Brian Fitzpatrick",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Jaylan Green",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Willis Mackey Jr.",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Will Corbin",
-        "role": "Assistant Video Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Ryan Berry",
-        "role": "Assistant Strength Coach",
-        "email": ""
-      },
-      {
-        "name": "Mark Evans",
-        "role": "Associate Director of Equipment",
-        "email": "ukmensbasketball@uky.edu"
-      },
-      {
-        "name": "Megan Summers",
-        "role": "Executive Assistant to the Men's Basketball Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Addison Feldhaus",
-        "role": "Creative Content Director",
-        "email": ""
-      },
-      {
-        "name": "Michael Stone",
-        "role": "Director of Academic Services (BB, MBB, RIFLE)",
-        "email": "ukadcats@uky.edu",
-        "phone": "(859) 257-8794"
-      },
-      {
-        "name": "Greg Welsh",
-        "role": "Assistant Director Athletics Communications and Public Relations (MBB, MGOLF)",
-        "email": "gregory.welsh@uky.edu",
-        "phone": "(859) 257-3838"
-      },
-      {
-        "name": "Chet  White",
-        "role": "Director of Photography",
-        "email": "whiteca3@gmail.com"
-      },
-      {
-        "name": "Evan Crane",
-        "role": "Senior Assoc. Director Athletics Communications and Public Relations (FB/MBB Media Operations, Rifle, NCAA Championships)",
-        "email": "wesley.crane@uky.edu",
-        "phone": "(859) 257-3838"
-      },
-      {
-        "name": "Kevin Konopasek",
-        "role": "Director of Strength & Conditioning and Athletic Performance for Women’s Basketball",
-        "email": "kentuckywbb@uky.edu",
-        "phone": "(859) 257-6046"
+        "name": "Dillon Frees",
+        "role": "Director, Performance Nutrition (MBB, WVB, T&F, MGOLF)",
+        "email": "freesdw@ucmail.uc.edu",
+        "phone": "513-556-0551"
       }
     ],
     "assistants": [
-      "Cody Fueger",
-      "Mo Williams",
-      "Mikhail McLean",
-      "Brian Fitzpatrick",
-      "Jaylan Green",
-      "Willis Mackey Jr.",
-      "Will Corbin",
-      "Ryan Berry",
-      "Mark Evans",
-      "Megan Summers",
-      "Greg Welsh"
+      "Zac Swain"
     ],
-    "email": "ukmensbasketball@uky.edu",
-    "phone": "(859) 257-8794",
-    "athleticsUrl": "https://gocats.com",
+    "email": "swainzt@mail.uc.edu",
+    "phone": "513-556-0551",
+    "athleticsUrl": "https://gobearcats.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -4295,7 +4328,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -4748,10 +4781,99 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big 12",
     "state": "AZ",
     "headCoach": "Samuel Perez",
-    "staff": [],
-    "assistants": [],
+    "staff": [
+      {
+        "name": "Drew Seidenberger",
+        "role": "Executive Director of Strategic Initiatives and Player Personnel",
+        "email": ""
+      },
+      {
+        "name": "Joe Few",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Tautvilas Tubelis",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Joe Rahon",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "David Patrick",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Rick Croy",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "EJ Rowland",
+        "role": "Assistant Coach, Men’s Basketball",
+        "email": ""
+      },
+      {
+        "name": "Chase Bennett",
+        "role": "Director of Operations",
+        "email": ""
+      },
+      {
+        "name": "Sam Sitarz",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Marlon McCoy",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Tori Fortney",
+        "role": "Special Assistant to Athletic Administrator, Basketball",
+        "email": ""
+      },
+      {
+        "name": "Stephanie Norman",
+        "role": "Associate Head Coach and Director of Basketball Strategy",
+        "email": ""
+      },
+      {
+        "name": "Daniel Barber",
+        "role": "Associate Head Coach, Women’s Basketball",
+        "email": ""
+      },
+      {
+        "name": "Connor Smith",
+        "role": "Communications Program Coordinator (Men's Basketball, Men's Golf)",
+        "email": ""
+      },
+      {
+        "name": "Courtney Skipper",
+        "role": "Assistant Athletic Director Football and Men's Basketball Academics",
+        "email": ""
+      }
+    ],
+    "assistants": [
+      "Joe Few",
+      "Tautvilas Tubelis",
+      "Joe Rahon",
+      "David Patrick",
+      "Rick Croy",
+      "EJ Rowland",
+      "Sam Sitarz",
+      "Marlon McCoy",
+      "Tori Fortney",
+      "Stephanie Norman",
+      "Daniel Barber",
+      "Courtney Skipper"
+    ],
     "email": "",
-    "athleticsUrl": "https://asuathletics.com",
+    "athleticsUrl": "https://thesundevils.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -4765,7 +4887,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -6047,7 +6169,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -6706,10 +6828,71 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big East",
     "state": "DC",
     "headCoach": "Wesley Gray",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Ed Cooley",
+        "role": "202-687-2374",
+        "email": "menshoops@georgetown.edu"
+      },
+      {
+        "name": "Jeff Battle",
+        "role": "202-687-2374",
+        "email": "menshoops@georgetown.edu"
+      },
+      {
+        "name": "Brian Blaney",
+        "role": "202-687-2374",
+        "email": "menshoops@georgetown.edu"
+      },
+      {
+        "name": "LaDontae Henton",
+        "role": "202-687-2374",
+        "email": "lh1023@georgetown.edu"
+      },
+      {
+        "name": "Jason Williford",
+        "role": "202-687-2374",
+        "email": "menshoops@georgetown.edu"
+      },
+      {
+        "name": "Walt Corbean",
+        "role": "202-687-2374",
+        "email": "wc803@georgetown.edu"
+      },
+      {
+        "name": "Greg  Collucci",
+        "role": "202-687-2374",
+        "email": "menshoops@georgetown.edu"
+      },
+      {
+        "name": "Matt Fallon",
+        "role": "202-687-2374",
+        "email": "mf1426@georgetown.edu"
+      },
+      {
+        "name": "Joe Keller",
+        "role": "202-687-2374",
+        "email": "jak368@georgetown.edu"
+      },
+      {
+        "name": "Kenneth White",
+        "role": "202-687-2374",
+        "email": "kw907@georgetown.edu"
+      },
+      {
+        "name": "Ben Reisz",
+        "role": "202-687-2433",
+        "email": "br577@georgetown.edu"
+      },
+      {
+        "name": "Vivian Wallace",
+        "role": "202-687-7082",
+        "email": "vw106@georgetown.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://georgetownsports.com",
+    "email": "menshoops@georgetown.edu",
+    "athleticsUrl": "https://guhoyas.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -6723,7 +6906,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -7176,10 +7359,61 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big East",
     "state": "PA",
     "headCoach": "Zachary Campbell",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Kevin Willard",
+        "role": "Staff",
+        "email": "kwillard@villanova.edu"
+      },
+      {
+        "name": "David Cox",
+        "role": "Staff",
+        "email": "david.cox@villanova.edu"
+      },
+      {
+        "name": "Kevin Norris",
+        "role": "Staff",
+        "email": "kevin.norris@villanova.edu"
+      },
+      {
+        "name": "Ashley Howard",
+        "role": "Staff",
+        "email": "ashley.howard@villanova.edu"
+      },
+      {
+        "name": "Greg Manning Jr.",
+        "role": "Staff",
+        "email": "greg.l.manning@villanova.edu"
+      },
+      {
+        "name": "Ricky Harris",
+        "role": "Staff",
+        "email": "ricky.harris@villanova.edu"
+      },
+      {
+        "name": "Brenton Petty",
+        "role": "Staff",
+        "email": "brent.petty@villanova.edu"
+      },
+      {
+        "name": "Charlie Butler",
+        "role": "Staff",
+        "email": "charlie.butler@villanova.edu"
+      },
+      {
+        "name": "Dan Erickson",
+        "role": "3523",
+        "email": "daniel.erickson@villanova.edu"
+      },
+      {
+        "name": "Kyle Tarp",
+        "role": "Staff",
+        "email": "kyle.tarp@villanova.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://villanovawildcats.com",
+    "email": "kwillard@villanova.edu",
+    "athleticsUrl": "https://villanova.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -7193,7 +7427,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -9006,7 +9240,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "West"
   },
   {
@@ -10377,10 +10611,76 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Patriot League",
     "state": "DC",
     "headCoach": "Kevin Robinson",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Duane Simpkins",
+        "role": "Staff",
+        "email": "dsimpkins@american.edu"
+      },
+      {
+        "name": "Nate Bollinger",
+        "role": "Staff",
+        "email": "nbollinger@american.edu"
+      },
+      {
+        "name": "Jackie Manuel",
+        "role": "Staff",
+        "email": "jmanuel@american.edu"
+      },
+      {
+        "name": "Isaiah Tate",
+        "role": "Staff",
+        "email": "itate@american.edu"
+      },
+      {
+        "name": "Matt Parker",
+        "role": "Staff",
+        "email": "mrparker@american.edu"
+      },
+      {
+        "name": "Sammy Schulman",
+        "role": "Staff",
+        "email": "sschulman@american.edu"
+      },
+      {
+        "name": "Karen  Angell",
+        "role": "(202) 885-3079",
+        "email": "kangell@american.edu"
+      },
+      {
+        "name": "David Bierwirth",
+        "role": "(202) 885-3025",
+        "email": "david.bierwirth@american.edu"
+      },
+      {
+        "name": "Dr. Sydnee Collins",
+        "role": "Staff",
+        "email": "scollins@american.edu"
+      },
+      {
+        "name": "Marshall Edrington",
+        "role": "Staff",
+        "email": "medrington@american.edu"
+      },
+      {
+        "name": "Rebekah Houseman",
+        "role": "Staff",
+        "email": "rhouseman@american.edu"
+      },
+      {
+        "name": "Asia McCants",
+        "role": "Staff",
+        "email": "mccants@american.edu"
+      },
+      {
+        "name": "Stephanie Mull",
+        "role": "Staff",
+        "email": "stephanie.m.mull@gmail.com"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://goamerican.com",
+    "email": "dsimpkins@american.edu",
+    "athleticsUrl": "https://aueagles.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -10394,7 +10694,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -11049,7 +11349,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -11786,10 +12086,37 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Conference USA",
     "state": "AL",
     "headCoach": "Gary Morris",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://jsusports.com",
+    "staff": [
+      {
+        "name": "Gavin Perryman",
+        "role": "Men's Basketball Graduate Assistant",
+        "email": "gperryman1@stu.jsu.edu"
+      },
+      {
+        "name": "Alex Odam",
+        "role": "Men's Basketball Graduate Assistant",
+        "email": "aodam@stu.jsu.edu"
+      },
+      {
+        "name": "Greta Romei, MAT, LAT, ATC",
+        "role": "Associate Athletic Trainer/Head Olympic Sport/Insurance Coordinator (Men's Basketball, Bowling)",
+        "email": "gromei@jsu.edu",
+        "phone": "256-782-5582"
+      },
+      {
+        "name": "Ryan Henry",
+        "role": "Strength and Conditioning Coach",
+        "email": "rjhenry@jsu.edu"
+      }
+    ],
+    "assistants": [
+      "Gavin Perryman",
+      "Alex Odam",
+      "Greta Romei, MAT, LAT, ATC"
+    ],
+    "email": "gperryman1@stu.jsu.edu",
+    "phone": "256-782-5582",
+    "athleticsUrl": "https://jsugamecocksports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -11803,7 +12130,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -12024,10 +12351,52 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Conference USA",
     "state": "TN",
     "headCoach": "James Davis",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://mtsports.com",
+    "staff": [
+      {
+        "name": "Logan Johnson",
+        "role": "Assistant Coach",
+        "email": "logan.johnson@mtsu.edu"
+      },
+      {
+        "name": "Eric Wilson",
+        "role": "Assistant Coach",
+        "email": "eric.wilson@mtsu.edu"
+      },
+      {
+        "name": "Joshua Bone",
+        "role": "Assistant Coach",
+        "email": "joshua.bone@mtsu.edu"
+      },
+      {
+        "name": "Adell Harris",
+        "role": "Assistant Coach - Director of NIL & Program Operations",
+        "email": "adell.harris@mtsu.edu"
+      },
+      {
+        "name": "Justin Levine",
+        "role": "Assistant Coach",
+        "email": "justin.levine@mtsu.edu"
+      },
+      {
+        "name": "Josh Wilkerson",
+        "role": "Strength Coach",
+        "email": "josh.wilkerson@mtsu.edu"
+      },
+      {
+        "name": "Jacob Newton",
+        "role": "Head Student Manager",
+        "email": "jcn4x@mtmail.mtsu.edu"
+      }
+    ],
+    "assistants": [
+      "Logan Johnson",
+      "Eric Wilson",
+      "Joshua Bone",
+      "Adell Harris",
+      "Justin Levine"
+    ],
+    "email": "logan.johnson@mtsu.edu",
+    "athleticsUrl": "https://goblueraiders.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -12041,7 +12410,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -12543,7 +12912,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -13165,7 +13534,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -13343,7 +13712,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -13515,7 +13884,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -14570,7 +14939,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -14894,7 +15263,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -15086,7 +15455,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -15550,10 +15919,43 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big Sky",
     "state": "OR",
     "headCoach": "Tyrell Stewart",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://govikings.com",
+    "staff": [
+      {
+        "name": "6th",
+        "role": "Associate Head Coach",
+        "email": "mattdunn@pdx.edu"
+      },
+      {
+        "name": "3rd",
+        "role": "Assistant Coach",
+        "email": "jamwill2@pdx.edu"
+      },
+      {
+        "name": "2nd",
+        "role": "Assistant Coach",
+        "email": "gjp@pdx.edu"
+      },
+      {
+        "name": "1st",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "1st, 11th overall",
+        "role": "Director of Athletics/Sport Supervisor",
+        "email": "athleticdirector@pdx.edu",
+        "phone": "(503) 725-5637"
+      }
+    ],
+    "assistants": [
+      "6th",
+      "3rd",
+      "2nd",
+      "1st"
+    ],
+    "email": "mattdunn@pdx.edu",
+    "phone": "(503) 725-5637",
+    "athleticsUrl": "https://goviks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -15567,7 +15969,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -15629,7 +16031,7 @@ export const SEED_COACHES: Coach[] = [
     ],
     "email": "cochrann@hssu.edu",
     "phone": "(314) 340-5011",
-    "athleticsUrl": "https://hornetsathletics.com",
+    "athleticsUrl": "https://hornetsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -15718,74 +16120,39 @@ export const SEED_COACHES: Coach[] = [
     "headCoach": "Kareem Rogers",
     "staff": [
       {
-        "name": "Andy Hill",
-        "role": "Associate Head Coach",
-        "email": "ahill1@uw.edu"
+        "name": "Evan Lavery",
+        "role": "Staff",
+        "email": "elavery@hc.edu"
       },
       {
-        "name": "Quincy Pondexter",
-        "role": "Assistant Coach",
-        "email": "qpond20@uw.edu"
+        "name": "Terry Johnson",
+        "role": "281.649.3057",
+        "email": "tnjohnson@hc.edu"
       },
       {
-        "name": "DeAndre Haynes",
-        "role": "Assistant Coach",
-        "email": "drehayne@uw.edu"
+        "name": "Noah Breitenstein",
+        "role": "Staff",
+        "email": "nbreitenstein@hc.edu"
       },
       {
-        "name": "Charles Klask",
-        "role": "Assistant Coach",
-        "email": ""
+        "name": "Devin Wegner",
+        "role": "281.649.3409",
+        "email": "dwegner@hc.edu"
       },
       {
-        "name": "Abdul Gaddy",
-        "role": "Assistant Coach",
-        "email": "gaddy253@uw.edu"
+        "name": "Victoria Ekeocha",
+        "role": "Staff",
+        "email": "vekeocha@hc.edu"
       },
       {
-        "name": "Jenna Moser",
-        "role": "Director of Men's Basketball Operations",
-        "email": "jenmoser@uw.edu"
-      },
-      {
-        "name": "Mark Mitchell",
-        "role": "Director of Athletic Development & Performance",
-        "email": "mmitch37@uw.edu"
-      },
-      {
-        "name": "Matt Suguitan",
-        "role": "Video & Analytics Coordinator",
-        "email": "mattsugs@uw.edu"
-      },
-      {
-        "name": "Jake Graff",
-        "role": "Equipment Manager",
-        "email": "jgraff9@uw.edu"
-      },
-      {
-        "name": "Lizzy Harman",
-        "role": "Associate Director of Learning Resources",
-        "email": "eharman@uw.edu"
-      },
-      {
-        "name": "Mitch Praxl",
-        "role": "Assistant Director of Digital Strategy",
-        "email": "mpraxl@uw.edu",
-        "phone": "(662) 816-9914"
+        "name": "Brianna Florida",
+        "role": "Staff",
+        "email": "bflorida@hc.edu"
       }
     ],
-    "assistants": [
-      "Andy Hill",
-      "Quincy Pondexter",
-      "DeAndre Haynes",
-      "Charles Klask",
-      "Abdul Gaddy",
-      "Lizzy Harman",
-      "Mitch Praxl"
-    ],
-    "email": "ahill1@uw.edu",
-    "phone": "(662) 816-9914",
-    "athleticsUrl": "https://gohuskies.com",
+    "assistants": [],
+    "email": "elavery@hc.edu",
+    "athleticsUrl": "https://hcuhuskies.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -16285,10 +16652,41 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Southland",
     "state": "LA",
     "headCoach": "Paul Hill",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Robi Coker",
+        "role": "Staff",
+        "email": "rcoker@mcneese.edu"
+      },
+      {
+        "name": "LeBrent Walker",
+        "role": "Staff",
+        "email": "lwalker15@mcneese.edu"
+      },
+      {
+        "name": "Jeffery Armstrong",
+        "role": "Staff",
+        "email": "jarmstrong4@mcneese.edu"
+      },
+      {
+        "name": "Peyton Prudhomme",
+        "role": "Staff",
+        "email": "pprudhomme1@mcneese.edu"
+      },
+      {
+        "name": "Nick Williams",
+        "role": "Staff",
+        "email": "nwilliams19@mcneese.edu"
+      },
+      {
+        "name": "Amber  Kressler",
+        "role": "Staff",
+        "email": "akressler@mcneese.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://mcneesecowboys.com",
+    "email": "rcoker@mcneese.edu",
+    "athleticsUrl": "https://mcneesesports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -16302,7 +16700,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -16544,10 +16942,36 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Southland",
     "state": "TX",
     "headCoach": "Joseph Hill",
-    "staff": [],
+    "staff": [
+      {
+        "name": "KT Turner",
+        "role": "Staff",
+        "email": "kenneth.turner@uta.edu"
+      },
+      {
+        "name": "Sean Stout",
+        "role": "(817) 272-1902",
+        "email": "sean.stout@uta.edu"
+      },
+      {
+        "name": "Derrick Obasohan",
+        "role": "Staff",
+        "email": "derrick.obasohan2@uta.edu"
+      },
+      {
+        "name": "Dallas Grato",
+        "role": "Staff",
+        "email": "dallas.grato@uta.edu"
+      },
+      {
+        "name": "Alex  Cosse",
+        "role": "Staff",
+        "email": "alexander.cosse@uta.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://mavsports.com",
+    "email": "kenneth.turner@uta.edu",
+    "athleticsUrl": "https://utamavs.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -16561,7 +16985,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -16588,7 +17012,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -16615,7 +17039,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -16885,7 +17309,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -16943,10 +17367,41 @@ export const SEED_COACHES: Coach[] = [
     "conference": "MEAC",
     "state": "DC",
     "headCoach": "Hayden Sanders",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Kenneth Blakeney",
+        "role": "Staff",
+        "email": "daniel.marks@howard.edu"
+      },
+      {
+        "name": "Rod Balanis",
+        "role": "Staff",
+        "email": "roderick.balanis@howard.edu"
+      },
+      {
+        "name": "Nate James",
+        "role": "Staff",
+        "email": "nate.james@howard.edu"
+      },
+      {
+        "name": "Thomas Weaver",
+        "role": "Staff",
+        "email": "thomas.weaver3@howard.edu"
+      },
+      {
+        "name": "Talin Lewis",
+        "role": "Staff",
+        "email": "talin.lewis1@howard.edu"
+      },
+      {
+        "name": "Daniel G. Marks",
+        "role": "Staff",
+        "email": "daniel.marks@howard.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://howardbison.com",
+    "email": "daniel.marks@howard.edu",
+    "athleticsUrl": "https://hubison.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -16960,7 +17415,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -17018,10 +17473,24 @@ export const SEED_COACHES: Coach[] = [
     "conference": "MEAC",
     "state": "MD",
     "headCoach": "Travis Thompson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://morgansports.com",
+    "staff": [
+      {
+        "name": "3050\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t3050",
+        "role": "Associate Head Coach",
+        "email": "mutshi.lukusa@morgan.edu"
+      },
+      {
+        "name": "4397\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t4397",
+        "role": "Assistant Coach/Director of Operations",
+        "email": "keith.coutreyer@morgan.edu"
+      }
+    ],
+    "assistants": [
+      "3050\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t3050",
+      "4397\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t4397"
+    ],
+    "email": "mutshi.lukusa@morgan.edu",
+    "athleticsUrl": "https://morganstatebears.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -17035,7 +17504,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -17234,7 +17703,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -17273,42 +17742,24 @@ export const SEED_COACHES: Coach[] = [
     "headCoach": "James Sanders",
     "staff": [
       {
-        "name": "Chuck Terrell",
-        "role": "Executive Director of Basketball Operations and Player Management",
-        "email": ""
+        "name": "Aaron Proctor",
+        "role": "Staff",
+        "email": "proctora@gram.edu"
       },
       {
-        "name": "Steve Gephardt",
-        "role": "Director of Strength and Conditioning (Men's Basketball)",
-        "email": ""
+        "name": "AJ  Register",
+        "role": "Staff",
+        "email": "registera@gram.edu"
       },
       {
-        "name": "Kelly German",
-        "role": "Assistant Director of Sports Medicine (Men's Basketball)",
-        "email": ""
-      },
-      {
-        "name": "Liberty Crayton Del Rosario",
-        "role": "Director of Basketball Operations",
-        "email": ""
-      },
-      {
-        "name": "Liz Ryan",
-        "role": "Associate Director (Men's Basketball, Golf, Football Credentials)",
-        "email": ""
-      },
-      {
-        "name": "Brandon Wagner",
-        "role": "Director - Ticket Operations (Men's Basketball, External Events)",
-        "email": ""
+        "name": "Desmin Wade",
+        "role": "Staff",
+        "email": "wadede@gram.edu"
       }
     ],
-    "assistants": [
-      "Kelly German",
-      "Liz Ryan"
-    ],
-    "email": "",
-    "athleticsUrl": "https://gsuathletics.com",
+    "assistants": [],
+    "email": "proctora@gram.edu",
+    "athleticsUrl": "https://gsutigers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -17332,9 +17783,22 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SWAC",
     "state": "MS",
     "headCoach": "Jacob Baker",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Terrence McGrew",
+        "role": "Director of Basketball Operations",
+        "email": "terrence.l.mcgrew@jsums.edu"
+      },
+      {
+        "name": "Katrina  Howard",
+        "role": "Director of Basketball Operations",
+        "email": "katrina.a.howard@jsums.edu",
+        "phone": "601-979-2291"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "terrence.l.mcgrew@jsums.edu",
+    "phone": "601-979-2291",
     "athleticsUrl": "https://jsutigers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17349,7 +17813,47 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
+    "region": "Southeast"
+  },
+  {
+    "id": "d2-341",
+    "school": "Jackson State",
+    "division": "NCAA D2",
+    "conference": "Independent",
+    "state": "MS",
+    "headCoach": "Jamal Edwards",
+    "staff": [
+      {
+        "name": "Terrence McGrew",
+        "role": "Director of Basketball Operations",
+        "email": "terrence.l.mcgrew@jsums.edu"
+      },
+      {
+        "name": "Katrina  Howard",
+        "role": "Director of Basketball Operations",
+        "email": "katrina.a.howard@jsums.edu",
+        "phone": "601-979-2291"
+      }
+    ],
+    "assistants": [],
+    "email": "terrence.l.mcgrew@jsums.edu",
+    "phone": "601-979-2291",
+    "athleticsUrl": "https://jsutigers.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Partial",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -17359,9 +17863,197 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SWAC",
     "state": "MS",
     "headCoach": "Sean Howard",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Dr. Alecia Shields-Gadson",
+        "role": "Director of Athletics",
+        "email": "alecia.gadson@mvsu.edu"
+      },
+      {
+        "name": "Robert Raines",
+        "role": "Deputy Athletic Director",
+        "email": "robert.raines@mvsu.edu",
+        "phone": "662-254-3552"
+      },
+      {
+        "name": "Dr. Darlene Moore",
+        "role": "Senior Associate Athletic Director for Compliance / Academics & Student-Athlete Services / SWA / Interim Cheerleading Coach",
+        "email": "darlene.moore@mvsu.edu",
+        "phone": "662-254-8379"
+      },
+      {
+        "name": "Demetrius Howse",
+        "role": "Senior Associate Athletic Director for External Operations",
+        "email": "dhowse@mvsu.edu",
+        "phone": "601-747-3471"
+      },
+      {
+        "name": "Steve Hayes",
+        "role": "Assistant Athletic Director for Internal Operations",
+        "email": "steve.hayes2@mvsu.edu",
+        "phone": "662-228-0279"
+      },
+      {
+        "name": "CJ Bilbrey",
+        "role": "Assistant Athletic Director for External Engagement / Head Coach",
+        "email": "curtis.bilbrey@mvsu.edu"
+      },
+      {
+        "name": "Jeremy Lockhart",
+        "role": "Athletic Business Operations Manager",
+        "email": "jeremy.lockhart@mvsu.edu",
+        "phone": "662-254-3009"
+      },
+      {
+        "name": "Angela Amos",
+        "role": "Executive Assistant to Director of Athletics",
+        "email": "angela.amos@mvsu.edu",
+        "phone": "662-254-3550"
+      },
+      {
+        "name": "Shawn Waller",
+        "role": "Director of Sports Performance",
+        "email": "shawn.waller@mvsu.edu"
+      },
+      {
+        "name": "Steve Thompson",
+        "role": "Director of Sports Medicine",
+        "email": "sportsmed@mvsu.edu"
+      },
+      {
+        "name": "Antanecia Kinds",
+        "role": "Sports Medicine Coordinator",
+        "email": "antanecia.kinds@mvsu.edu"
+      },
+      {
+        "name": "Grant  Simms",
+        "role": "Associate Head Coach | Offensive Coordinator | Wide Receivers",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Deondri Clark",
+        "role": "Assistant Head Coach | Defensive Line",
+        "email": "deondril.clark@mvsu.edu"
+      },
+      {
+        "name": "Leroy Frederick",
+        "role": "Special Assistant to Head Coach | Tight Ends",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Karl  Morgan",
+        "role": "Senior Defensive Analyst",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Kelvin Smith",
+        "role": "Defensive Coordinator | Co-Special Teams | Linebackers",
+        "email": "kelvin.smith@mvsu.edu"
+      },
+      {
+        "name": "Arlo Henderson",
+        "role": "Special Teams Coordinator | Running Backs | Head Flag Football Coach",
+        "email": "arlo.henderson@mvsu.edu"
+      },
+      {
+        "name": "Frank Sutton",
+        "role": "Offensive Line | Run Game Coordinator",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Jalil Kilpatrick",
+        "role": "Quarterbacks | Passing Game Coordinator",
+        "email": "jalil.kilpatrick@mvsu.edu"
+      },
+      {
+        "name": "Demetri  Wilson",
+        "role": "Recruiting Coordinator | Player Development",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Atavis Campbell",
+        "role": "Assistant Coach",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Arionna Johnson",
+        "role": "Assistant Football Operations",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Jake Maggio",
+        "role": "Special Teams Analyst",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Isaiah Paddock",
+        "role": "Graduate Assistant",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Mike Davis Jr.",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Bobby Gonzalez",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Stevie Taylor",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Josh Townsend",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Ashley  Shields",
+        "role": "Associate Head Coach",
+        "email": "ashley.shields@mvsu.edu",
+        "phone": "662-254-3010"
+      },
+      {
+        "name": "Jada Terry",
+        "role": "Assistant Coach",
+        "email": "jada.terry@mvsu.edu",
+        "phone": "662-254-3102"
+      },
+      {
+        "name": "Drew Millwood",
+        "role": "Recruiting Coordinator",
+        "email": ""
+      },
+      {
+        "name": "Jack Early",
+        "role": "Player Development",
+        "email": ""
+      }
+    ],
+    "assistants": [
+      "Dr. Darlene Moore",
+      "Demetrius Howse",
+      "Steve Hayes",
+      "CJ Bilbrey",
+      "Angela Amos",
+      "Grant  Simms",
+      "Deondri Clark",
+      "Leroy Frederick",
+      "Atavis Campbell",
+      "Arionna Johnson",
+      "Isaiah Paddock",
+      "Mike Davis Jr.",
+      "Bobby Gonzalez",
+      "Stevie Taylor",
+      "Josh Townsend",
+      "Ashley  Shields",
+      "Jada Terry"
+    ],
+    "email": "alecia.gadson@mvsu.edu",
+    "phone": "662-254-3552",
     "athleticsUrl": "https://mvsusports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17376,7 +18068,222 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
+    "region": "Southeast"
+  },
+  {
+    "id": "d1-380",
+    "school": "Mississippi Valley State",
+    "division": "NCAA D1",
+    "conference": "Independent",
+    "state": "MS",
+    "headCoach": "Brandon Walker",
+    "staff": [
+      {
+        "name": "Dr. Alecia Shields-Gadson",
+        "role": "Director of Athletics",
+        "email": "alecia.gadson@mvsu.edu"
+      },
+      {
+        "name": "Robert Raines",
+        "role": "Deputy Athletic Director",
+        "email": "robert.raines@mvsu.edu",
+        "phone": "662-254-3552"
+      },
+      {
+        "name": "Dr. Darlene Moore",
+        "role": "Senior Associate Athletic Director for Compliance / Academics & Student-Athlete Services / SWA / Interim Cheerleading Coach",
+        "email": "darlene.moore@mvsu.edu",
+        "phone": "662-254-8379"
+      },
+      {
+        "name": "Demetrius Howse",
+        "role": "Senior Associate Athletic Director for External Operations",
+        "email": "dhowse@mvsu.edu",
+        "phone": "601-747-3471"
+      },
+      {
+        "name": "Steve Hayes",
+        "role": "Assistant Athletic Director for Internal Operations",
+        "email": "steve.hayes2@mvsu.edu",
+        "phone": "662-228-0279"
+      },
+      {
+        "name": "CJ Bilbrey",
+        "role": "Assistant Athletic Director for External Engagement / Head Coach",
+        "email": "curtis.bilbrey@mvsu.edu"
+      },
+      {
+        "name": "Jeremy Lockhart",
+        "role": "Athletic Business Operations Manager",
+        "email": "jeremy.lockhart@mvsu.edu",
+        "phone": "662-254-3009"
+      },
+      {
+        "name": "Angela Amos",
+        "role": "Executive Assistant to Director of Athletics",
+        "email": "angela.amos@mvsu.edu",
+        "phone": "662-254-3550"
+      },
+      {
+        "name": "Shawn Waller",
+        "role": "Director of Sports Performance",
+        "email": "shawn.waller@mvsu.edu"
+      },
+      {
+        "name": "Steve Thompson",
+        "role": "Director of Sports Medicine",
+        "email": "sportsmed@mvsu.edu"
+      },
+      {
+        "name": "Antanecia Kinds",
+        "role": "Sports Medicine Coordinator",
+        "email": "antanecia.kinds@mvsu.edu"
+      },
+      {
+        "name": "Grant  Simms",
+        "role": "Associate Head Coach | Offensive Coordinator | Wide Receivers",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Deondri Clark",
+        "role": "Assistant Head Coach | Defensive Line",
+        "email": "deondril.clark@mvsu.edu"
+      },
+      {
+        "name": "Leroy Frederick",
+        "role": "Special Assistant to Head Coach | Tight Ends",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Karl  Morgan",
+        "role": "Senior Defensive Analyst",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Kelvin Smith",
+        "role": "Defensive Coordinator | Co-Special Teams | Linebackers",
+        "email": "kelvin.smith@mvsu.edu"
+      },
+      {
+        "name": "Arlo Henderson",
+        "role": "Special Teams Coordinator | Running Backs | Head Flag Football Coach",
+        "email": "arlo.henderson@mvsu.edu"
+      },
+      {
+        "name": "Frank Sutton",
+        "role": "Offensive Line | Run Game Coordinator",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Jalil Kilpatrick",
+        "role": "Quarterbacks | Passing Game Coordinator",
+        "email": "jalil.kilpatrick@mvsu.edu"
+      },
+      {
+        "name": "Demetri  Wilson",
+        "role": "Recruiting Coordinator | Player Development",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Atavis Campbell",
+        "role": "Assistant Coach",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Arionna Johnson",
+        "role": "Assistant Football Operations",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Jake Maggio",
+        "role": "Special Teams Analyst",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Isaiah Paddock",
+        "role": "Graduate Assistant",
+        "email": "mvsufootball@mvsu.edu"
+      },
+      {
+        "name": "Mike Davis Jr.",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Bobby Gonzalez",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Stevie Taylor",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Josh Townsend",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Ashley  Shields",
+        "role": "Associate Head Coach",
+        "email": "ashley.shields@mvsu.edu",
+        "phone": "662-254-3010"
+      },
+      {
+        "name": "Jada Terry",
+        "role": "Assistant Coach",
+        "email": "jada.terry@mvsu.edu",
+        "phone": "662-254-3102"
+      },
+      {
+        "name": "Drew Millwood",
+        "role": "Recruiting Coordinator",
+        "email": ""
+      },
+      {
+        "name": "Jack Early",
+        "role": "Player Development",
+        "email": ""
+      }
+    ],
+    "assistants": [
+      "Dr. Darlene Moore",
+      "Demetrius Howse",
+      "Steve Hayes",
+      "CJ Bilbrey",
+      "Angela Amos",
+      "Grant  Simms",
+      "Deondri Clark",
+      "Leroy Frederick",
+      "Atavis Campbell",
+      "Arionna Johnson",
+      "Isaiah Paddock",
+      "Mike Davis Jr.",
+      "Bobby Gonzalez",
+      "Stevie Taylor",
+      "Josh Townsend",
+      "Ashley  Shields",
+      "Jada Terry"
+    ],
+    "email": "alecia.gadson@mvsu.edu",
+    "phone": "662-254-3552",
+    "athleticsUrl": "https://mvsusports.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Full",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -17588,9 +18495,22 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SWAC",
     "state": "LA",
     "headCoach": "Gary Parker",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "225-771-\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771-",
+        "role": "Assistant Coach",
+        "email": "phillip.shumpert@sus.edu"
+      },
+      {
+        "name": "225-771\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771",
+        "role": "Director of Strength & Conditioning",
+        "email": "laramie.immel@sus.edu"
+      }
+    ],
+    "assistants": [
+      "225-771-\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771-"
+    ],
+    "email": "phillip.shumpert@sus.edu",
     "athleticsUrl": "https://gojagsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17605,20 +18525,385 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
-    "id": "d1-250",
+    "id": "d2-344",
+    "school": "Southern",
+    "division": "NCAA D2",
+    "conference": "Independent",
+    "state": "LA",
+    "headCoach": "Dylan Roberts",
+    "staff": [
+      {
+        "name": "225-771-\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771-",
+        "role": "Assistant Coach",
+        "email": "phillip.shumpert@sus.edu"
+      },
+      {
+        "name": "225-771\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771",
+        "role": "Director of Strength & Conditioning",
+        "email": "laramie.immel@sus.edu"
+      }
+    ],
+    "assistants": [
+      "225-771-\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771-"
+    ],
+    "email": "phillip.shumpert@sus.edu",
+    "athleticsUrl": "https://gojagsports.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Partial",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "",
+    "region": "Southeast"
+  },
+  {
+    "id": "d2-345",
     "school": "Texas Southern",
     "division": "NCAA D1",
-    "conference": "SWAC",
+    "conference": "Independent",
     "state": "TX",
-    "headCoach": "Scott Phillips",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://tsutigers.com",
+    "headCoach": "Michael Collins",
+    "staff": [
+      {
+        "name": "Ashley Robinson",
+        "role": "Director of Athletics",
+        "email": ""
+      },
+      {
+        "name": "Dr. Paula Jackson",
+        "role": "Interim Athletic Director",
+        "email": "",
+        "phone": "713-313-6830"
+      },
+      {
+        "name": "Chris LeBlanc",
+        "role": "Business Manager",
+        "email": "chris.leblanc@tsu.edu",
+        "phone": "713-313-7216"
+      },
+      {
+        "name": "Stefann Robinson",
+        "role": "Assistant Athletics Director - Operations and Facilities Management",
+        "email": "harlan.robinson@tsu.edu",
+        "phone": "713-313-4355"
+      },
+      {
+        "name": "Larry  Woods",
+        "role": "Director of Compliance",
+        "email": "larry.woods@tsu.edu",
+        "phone": "713-313-7061"
+      },
+      {
+        "name": "Jeorgia Sanders",
+        "role": "Director of Sports Medicine (Football, M/W Track & Field/XC)",
+        "email": "jeorgia.sanders@tsu.edu",
+        "phone": "713-313-7123"
+      },
+      {
+        "name": "Ryan McGinty",
+        "role": "Sports Information Director (Football, XC, MBB, Softball, Bowling, Track & Field)",
+        "email": "ryan.mcginty@tsu.edu",
+        "phone": "713-313-6829"
+      },
+      {
+        "name": "Anthony Johnson",
+        "role": "Equipment Manager",
+        "email": "anthony.johnson@tsu.edu",
+        "phone": "713-313-1931"
+      },
+      {
+        "name": "Kevin Allen",
+        "role": "Staff Assistant / Season Ticket Coordinator",
+        "email": "kevin.allen@tsu.edu",
+        "phone": "713-313-7811"
+      },
+      {
+        "name": "Gino Simoni",
+        "role": "Compliance Coordinator",
+        "email": "gino.simoni@tsu.edu",
+        "phone": "713-313-7442"
+      },
+      {
+        "name": "Carmen Johnson",
+        "role": "Social Media Manager",
+        "email": "carmen.johnson@tsu.edu"
+      },
+      {
+        "name": "Christopher  Seroka",
+        "role": "Head Strength and Conditioning Coach",
+        "email": "christopher.seroka@tsu.edu",
+        "phone": "713-313-1368"
+      },
+      {
+        "name": "Ieisha Ashwood",
+        "role": "Strength Coach",
+        "email": "iashwood@student.tsu.edu"
+      },
+      {
+        "name": "Ely  Gallego",
+        "role": "Interim Head Coach",
+        "email": "elyas.gallego@tsu.edu",
+        "phone": "713-313-7993"
+      },
+      {
+        "name": "Aaron Ford",
+        "role": "Head Assistant Coach / Pitching Coach",
+        "email": "aaron.ford@tsu.edu",
+        "phone": "713-313-7993"
+      },
+      {
+        "name": "Edmundo Alanis",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Shyrone Chatman",
+        "role": "Assistant Coach",
+        "email": "shyrone.chatman@tsu.edu",
+        "phone": "713-313-7624"
+      },
+      {
+        "name": "Otis Hughley Jr.",
+        "role": "Assistant Coach",
+        "email": "otis.hughley@tsu.edu"
+      },
+      {
+        "name": "Charlie Hurd",
+        "role": "Assistant Coach",
+        "email": "charles.hurd@tsu.edu",
+        "phone": "713-313-1979"
+      },
+      {
+        "name": "Ricky Hewell",
+        "role": "Video Coordinator",
+        "email": "ricky.hewell@tsu.edu",
+        "phone": "713-313-1979"
+      },
+      {
+        "name": "Jero Chun-Chieh  Yang",
+        "role": "Assistant Coach of Operations",
+        "email": "chunchieh.yang@tsu.edu"
+      },
+      {
+        "name": "Dominic Hayes",
+        "role": "Manager",
+        "email": ""
+      },
+      {
+        "name": "Tonysha Curry",
+        "role": "First Assistant Coach / Chief of Analytics",
+        "email": "tonysha.curry@tsu.edu"
+      },
+      {
+        "name": "Myles Roberts",
+        "role": "Graduate Assistant / Director of Player Development",
+        "email": ""
+      },
+      {
+        "name": "Sydnee  Washington",
+        "role": "Graduate Assistant / Special Assistant to Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Daeja  Laracuente",
+        "role": "Assistant Director Of Media",
+        "email": ""
+      },
+      {
+        "name": "Michael  Washington III",
+        "role": "Head Manager",
+        "email": ""
+      },
+      {
+        "name": "J'Layne  Hulse",
+        "role": "Student Manager",
+        "email": ""
+      },
+      {
+        "name": "Sydnee Roby",
+        "role": "Graduate Assistant",
+        "email": "s.roby3455@student.tsu.edu"
+      },
+      {
+        "name": "Frank Rose",
+        "role": "Assistant Coach",
+        "email": "iiiand200@aol.com",
+        "phone": "713-313-1387"
+      },
+      {
+        "name": "Tristan Ham",
+        "role": "Assistant Coach - Jumps",
+        "email": "tristan.ham@tsu.edu"
+      },
+      {
+        "name": "Kemuel Morales",
+        "role": "Assistant Coach / Throws",
+        "email": ""
+      },
+      {
+        "name": "Phylan Perkins",
+        "role": "Assistant Coach / Throws",
+        "email": "phylan.perkins@tsu.edu",
+        "phone": "713-313-7209"
+      },
+      {
+        "name": "Malachi Byrd",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Rashel  Bonds",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Steven Smith",
+        "role": "Offensive Coordinator/Offensive Line",
+        "email": "steven.smith@tsu.edu",
+        "phone": "713-313-7048"
+      },
+      {
+        "name": "Jerwin Wilson",
+        "role": "Assistant Head Coach/Wide Receivers/Recruiting",
+        "email": "jerwin.wilson@tsu.edu",
+        "phone": "713-313-6707"
+      },
+      {
+        "name": "Justin Sorrell",
+        "role": "Director of Human Performance",
+        "email": "justin.sorrell@tsu.edu",
+        "phone": "713-313-7840"
+      },
+      {
+        "name": "Jonas Seawright",
+        "role": "Director of Human Performance/Defensive Line",
+        "email": "jonas.seawright@tsu.edu",
+        "phone": "713-313-7840"
+      },
+      {
+        "name": "Anthony Joubert",
+        "role": "Football Equipment Manager",
+        "email": "anthony.joubert@tsu.edu",
+        "phone": "713-313-1956"
+      },
+      {
+        "name": "Isaac Williams",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Tarik Williams",
+        "role": "Offensive Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Scott Vestal",
+        "role": "Defensive Coordinator",
+        "email": "scott.vestal@tsu.edu",
+        "phone": "713-313-7048"
+      },
+      {
+        "name": "Sylvia Masango",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Kennedi  Lee",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Serebe Kajubi",
+        "role": "Assistant Coach",
+        "email": "serebe.kajubi@tsu.edu"
+      },
+      {
+        "name": "Jasmin McCullum",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Julia Bilbao",
+        "role": "Assistant Coach",
+        "email": "julia.bilbao@tsu.edu"
+      },
+      {
+        "name": "Ariel Alcoser",
+        "role": "Assistant Coach/Recruiting Coordinator",
+        "email": "p.alcoser2133@student.tsu.edu",
+        "phone": "713-313-1938"
+      },
+      {
+        "name": "Erykah Lovett",
+        "role": "Assistant Coach / Technical Coordinator",
+        "email": "",
+        "phone": "713-313-1938"
+      },
+      {
+        "name": "Alleah Dallas",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Ilaria  Durante",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Brian  Simmons",
+        "role": "Head Band Director",
+        "email": "brian.simmons@tsu.edu",
+        "phone": "713-313-7336"
+      }
+    ],
+    "assistants": [
+      "Stefann Robinson",
+      "Kevin Allen",
+      "Aaron Ford",
+      "Edmundo Alanis",
+      "Shyrone Chatman",
+      "Otis Hughley Jr.",
+      "Charlie Hurd",
+      "Jero Chun-Chieh  Yang",
+      "Tonysha Curry",
+      "Myles Roberts",
+      "Sydnee  Washington",
+      "Daeja  Laracuente",
+      "Sydnee Roby",
+      "Frank Rose",
+      "Tristan Ham",
+      "Kemuel Morales",
+      "Phylan Perkins",
+      "Malachi Byrd",
+      "Rashel  Bonds",
+      "Jerwin Wilson",
+      "Isaac Williams",
+      "Tarik Williams",
+      "Sylvia Masango",
+      "Kennedi  Lee",
+      "Serebe Kajubi",
+      "Jasmin McCullum",
+      "Julia Bilbao",
+      "Ariel Alcoser",
+      "Erykah Lovett",
+      "Alleah Dallas",
+      "Ilaria  Durante"
+    ],
+    "email": "chris.leblanc@tsu.edu",
+    "phone": "713-313-6830",
+    "athleticsUrl": "https://tsusports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -17632,7 +18917,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -17642,9 +18927,23 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Ohio Valley",
     "state": "IL",
     "headCoach": "Isaiah Phillips",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "CoachMcBride33",
+        "role": "Assistant Coach",
+        "email": "rrmcbride@eiu.edu"
+      },
+      {
+        "name": "CoachN_Michael",
+        "role": "Assistant Coach",
+        "email": "ntmichael@eiu.edu"
+      }
+    ],
+    "assistants": [
+      "CoachMcBride33",
+      "CoachN_Michael"
+    ],
+    "email": "rrmcbride@eiu.edu",
     "athleticsUrl": "https://eiupanthers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17659,7 +18958,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -17669,9 +18968,366 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Ohio Valley",
     "state": "MO",
     "headCoach": "Joel Ramos",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Tom Wagganer",
+        "role": "Senior Associate Athletics Director",
+        "email": "twagganer@lindenwood.edu",
+        "phone": "636-949-4533"
+      },
+      {
+        "name": "Jameson Adams",
+        "role": "Senior Associate Athletics Director",
+        "email": "jadams2@lindenwood.edu"
+      },
+      {
+        "name": "Katie Zingg",
+        "role": "Senior Associate Athletics Director/Senior Woman Administrator",
+        "email": "kzingg@lindenwood.edu"
+      },
+      {
+        "name": "Roy Tippett",
+        "role": "Assistant Athletics Director, Academic Success and Development (Sports Assignments: Men's Basketball, Men's Soccer, Softball, M/W Golf, Beach Volleyball, Women's Wrestling, Women's Tennis)",
+        "email": "rtippett@lindenwood.edu"
+      },
+      {
+        "name": "Anna Girdwood",
+        "role": "Associate Athletic Director, Compliance",
+        "email": "agirdwood@lindenwood.edu",
+        "phone": "636-949-4654"
+      },
+      {
+        "name": "Kristin Trotter Hoffman",
+        "role": "Associate Athletic Director, Head Athletic Trainer (Golf)",
+        "email": "khoffman@lindenwood.edu",
+        "phone": "636-949-4344"
+      },
+      {
+        "name": "Lisa Hundelt",
+        "role": "Office Manager",
+        "email": "lhundelt@lindenwood.edu",
+        "phone": "636-949-4600"
+      },
+      {
+        "name": "Rebecca Taylor",
+        "role": "Director, Mental Health Services for Athletics",
+        "email": "rtaylor2@lindenwood.edu",
+        "phone": "636-949-4529"
+      },
+      {
+        "name": "Shawn Nagel",
+        "role": "Academic Coordinator (Sport Assignments: Football, M/W Hockey, M/W Volleyball)",
+        "email": "snagel@lindenwood.edu",
+        "phone": "636-949-4753"
+      },
+      {
+        "name": "Marilyn Kasal",
+        "role": "Specialist, Athletics Business Operations",
+        "email": "mkasal@lindenwood.edu",
+        "phone": "636-949-4322"
+      },
+      {
+        "name": "Griffin Manning",
+        "role": "Manager, Athletic Compliance and NIL",
+        "email": "gmanning@lindenwood.edu"
+      },
+      {
+        "name": "Carrie Ponder",
+        "role": "Manager, Athletic Event Operations (Men's Ice Hockey, Women's Ice Hockey,, Women's Lacrosse)",
+        "email": "cponder@lindenwood.edu"
+      },
+      {
+        "name": "Miranda Zuk",
+        "role": "Manager, Athletic Game Operations (Men's Soccer, Men's Rugby, Women's Wrestling, Beach Volleyball, Baseball)",
+        "email": "mzuk@lindenwood.edu"
+      },
+      {
+        "name": "Jacob Hord",
+        "role": "Manager, Athletics Marketing and Customer Experience",
+        "email": "jhord@lindenwood.edu"
+      },
+      {
+        "name": "Halee Baker",
+        "role": "Director of Ticket Sales and Operations",
+        "email": "hbaker@lindenwood.edu"
+      },
+      {
+        "name": "Conner  Fonger",
+        "role": "Assistant Manager, Ticket Sales and Service",
+        "email": "cfonger@lindenwood.edu",
+        "phone": "636-949-4433"
+      },
+      {
+        "name": "Isaac Harker",
+        "role": "Director, Lindenwood Sports Properties",
+        "email": "iharker@lindenwood.edu"
+      },
+      {
+        "name": "Payton Hutchins",
+        "role": "Coordinator, Athletic Communications (Men's Basketball, Women's Ice Hockey, Women's Rugby, Men's Volleyball, Softball, Men's Soccer, Tennis)",
+        "email": "phutchins@lindenwood.edu"
+      },
+      {
+        "name": "Will Barnhart",
+        "role": "Coordinator, Athletic Communications (Men's Ice Hockey, Beach Volleyball, Women's Volleyball, Baseball, Women's Soccer, Women's Wrestling)",
+        "email": "wbarnhart@lindenwood.edu"
+      },
+      {
+        "name": "David Snyder",
+        "role": "Manager, Athletics Video Content",
+        "email": "dsnyder@lindenwood.edu"
+      },
+      {
+        "name": "Megan Hicks",
+        "role": "Associate Head Athletic Trainer (Head Football)",
+        "email": "mhicks1@lindenwood.edu",
+        "phone": "636-287-7350"
+      },
+      {
+        "name": "Mark Dillon",
+        "role": "Assistant Athletic Director for Athletic Performance",
+        "email": "mdillon@lindenwood.edu"
+      },
+      {
+        "name": "Denton McNamee",
+        "role": "Baseball Associate Head Coach",
+        "email": "dmcnamee@lindenwood.edu"
+      },
+      {
+        "name": "Chandler Purcell",
+        "role": "Baseball Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "John Stallcup",
+        "role": "Volunteer Assistant Coach / Catching",
+        "email": ""
+      },
+      {
+        "name": "Anthony Beane",
+        "role": "Men's Basketball Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Kyle Campbell",
+        "role": "Men's Basketball Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Justin Walker",
+        "role": "Men's Basketball Assistant Coach",
+        "email": "jwalker@lindenwood.edu"
+      },
+      {
+        "name": "Jestin Anderson",
+        "role": "Men's Basketball Assistant Coach",
+        "email": "janderson4@lindenwood.edu"
+      },
+      {
+        "name": "Andrew  Mudd",
+        "role": "Track and Field Assistant Coach - Hurdles, Jumps, and Multis",
+        "email": "amudd@lindenwood.edu"
+      },
+      {
+        "name": "Dusty Hovorka",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Eric Inama",
+        "role": "Football Assistant Coach",
+        "email": "einama@lindenwood.edu"
+      },
+      {
+        "name": "Jarrett Grabbe",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Bryan Baldwin",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Lane Lawson",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Hunter Harris",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Lavell Jackson",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Tommy Crayton",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Alex Garcia",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Monty Roe",
+        "role": "Football Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Gunnar Leasor",
+        "role": "Football Equipment Manager",
+        "email": ""
+      },
+      {
+        "name": "Keagan Roberson",
+        "role": "Director of Football Operations",
+        "email": "kroberson@lindenwood.edu"
+      },
+      {
+        "name": "Jack Combs",
+        "role": "Men's Hockey Assistant Coach",
+        "email": "jcombs@lindenwood.edu"
+      },
+      {
+        "name": "Andrew Magera",
+        "role": "Men's Hockey Assistant Coach",
+        "email": "amagera@lindenwood.edu"
+      },
+      {
+        "name": "Ryan Janowski",
+        "role": "Men's Hockey Equipment Manager",
+        "email": "rjanowski@lindenwood.edu"
+      },
+      {
+        "name": "Redmond Brow",
+        "role": "Assistant Men's Hockey Coach/Director of Operations",
+        "email": "rbrow@lindenwood.edu"
+      },
+      {
+        "name": "Arielle DeSmet",
+        "role": "Women's Hockey Assistant Coach",
+        "email": "adesmet@lindenwood.edu"
+      },
+      {
+        "name": "Trey Flesch",
+        "role": "Women's Hockey Assistant Coach",
+        "email": "tflesch@lindenwood.edu"
+      },
+      {
+        "name": "Jayden Kahl",
+        "role": "Equipment Manager",
+        "email": ""
+      },
+      {
+        "name": "Brian Smith",
+        "role": "Women's Lacrosse Associate Head Coach",
+        "email": "bsmith@lindenwood.edu",
+        "phone": "636-949-4168"
+      },
+      {
+        "name": "Ryleigh Cavanaugh",
+        "role": "Women's Lacrosse Assistant Coach",
+        "email": "rcavanaugh@lindenwood.edu"
+      },
+      {
+        "name": "Glodi Konga",
+        "role": "Men's Soccer Associate Head Coach",
+        "email": "gkonga@lindenwood.edu"
+      },
+      {
+        "name": "Sabastian  Xiong",
+        "role": "Men's Soccer Volunteer Director of Soccer Operations",
+        "email": "txiong.vol@lindenwood.edu"
+      },
+      {
+        "name": "Euan Morton",
+        "role": "Women's Soccer Associate Head Coach",
+        "email": "emorton@lindenwood.edu",
+        "phone": "636-627-2901"
+      },
+      {
+        "name": "Megan McClure",
+        "role": "Women’s Soccer Assistant Coach",
+        "email": "mmcclure@lindenwood.edu"
+      },
+      {
+        "name": "Chris  Iliopoulos",
+        "role": "Softball Assistant Coach/Recruiting Coordinator",
+        "email": "ciliopoulos@lindenwood.edu"
+      },
+      {
+        "name": "Maider Soto",
+        "role": "Beach Volleyball Volunteer Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Lauren Zabriskie",
+        "role": "Beach Volleyball Volunteer Assistant Coach",
+        "email": "lzabriskie@lindenwood.edu"
+      },
+      {
+        "name": "Michael Lanera",
+        "role": "Men's Volleyball Assistant Coach",
+        "email": "mlanera@lindenwood.edu",
+        "phone": "636-627-2961"
+      },
+      {
+        "name": "Charles McNeal",
+        "role": "Women's Wrestling Assistant Coach",
+        "email": "cmcneal2@lindenwood.edu"
+      }
+    ],
+    "assistants": [
+      "Tom Wagganer",
+      "Jameson Adams",
+      "Katie Zingg",
+      "Roy Tippett",
+      "Anna Girdwood",
+      "Kristin Trotter Hoffman",
+      "Conner  Fonger",
+      "Megan Hicks",
+      "Mark Dillon",
+      "Denton McNamee",
+      "Chandler Purcell",
+      "John Stallcup",
+      "Anthony Beane",
+      "Kyle Campbell",
+      "Justin Walker",
+      "Jestin Anderson",
+      "Andrew  Mudd",
+      "Dusty Hovorka",
+      "Eric Inama",
+      "Jarrett Grabbe",
+      "Bryan Baldwin",
+      "Lane Lawson",
+      "Hunter Harris",
+      "Lavell Jackson",
+      "Tommy Crayton",
+      "Alex Garcia",
+      "Monty Roe",
+      "Jack Combs",
+      "Andrew Magera",
+      "Redmond Brow",
+      "Arielle DeSmet",
+      "Trey Flesch",
+      "Brian Smith",
+      "Ryleigh Cavanaugh",
+      "Glodi Konga",
+      "Euan Morton",
+      "Megan McClure",
+      "Chris  Iliopoulos",
+      "Maider Soto",
+      "Lauren Zabriskie",
+      "Michael Lanera",
+      "Charles McNeal"
+    ],
+    "email": "twagganer@lindenwood.edu",
+    "phone": "636-949-4533",
     "athleticsUrl": "https://lindenwoodlions.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17686,7 +19342,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -17696,9 +19352,35 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Ohio Valley",
     "state": "KY",
     "headCoach": "Brandon Sanchez",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Jason Taylor",
+        "role": "Staff",
+        "email": "jttaylor1@moreheadstate.edu"
+      },
+      {
+        "name": "Ky Klingsick",
+        "role": "Staff",
+        "email": "kyklingsick@moreheadstate.edu"
+      },
+      {
+        "name": "Bryan Sherrer",
+        "role": "Staff",
+        "email": "basherrer@moreheadstate.edu"
+      },
+      {
+        "name": "John Tedesco",
+        "role": "Staff",
+        "email": "jstedesco@moreheadstate.edu"
+      },
+      {
+        "name": "Jerel Chavis",
+        "role": "Staff",
+        "email": "jbchavis@moreheadstate.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "jttaylor1@moreheadstate.edu",
     "athleticsUrl": "https://msueagles.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17713,7 +19395,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -17723,9 +19405,35 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Ohio Valley",
     "state": "MO",
     "headCoach": "Kevin Gutierrez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "J.R.  Reynolds",
+        "role": "Associate Head Coach",
+        "email": "jrreynolds@semo.edu"
+      },
+      {
+        "name": "LaDon Champagnie",
+        "role": "Assistant Coach",
+        "email": "lchampagnie@semo.edu"
+      },
+      {
+        "name": "DJ Byrd",
+        "role": "Assistant Coach",
+        "email": "djbyrd@semo.edu"
+      },
+      {
+        "name": "Ryan Strohm",
+        "role": "Assistant Coach",
+        "email": "rstrohm@semo.edu"
+      }
+    ],
+    "assistants": [
+      "J.R.  Reynolds",
+      "LaDon Champagnie",
+      "DJ Byrd",
+      "Ryan Strohm"
+    ],
+    "email": "jrreynolds@semo.edu",
     "athleticsUrl": "https://semoredhawks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17740,7 +19448,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -17750,9 +19458,40 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Ohio Valley",
     "state": "TN",
     "headCoach": "Omar Gray",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Nolan Smith",
+        "role": "615-963-4931",
+        "email": "nsmit118@tnstate.edu"
+      },
+      {
+        "name": "Vince Taylor",
+        "role": "Staff",
+        "email": "vtaylo15@tnstate.edu"
+      },
+      {
+        "name": "DerMarr Johnson",
+        "role": "Staff",
+        "email": "djohn430@tnstate.edu"
+      },
+      {
+        "name": "Dalonte Hill",
+        "role": "Staff",
+        "email": "dhill90@tnstate.edu"
+      },
+      {
+        "name": "Brandon Lockridge",
+        "role": "615-963-4931",
+        "email": "wlockridge01@tnstate.edu"
+      },
+      {
+        "name": "Rivers Bulich",
+        "role": "Staff",
+        "email": "rbulich@tnstate.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "nsmit118@tnstate.edu",
     "athleticsUrl": "https://tsutigers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17767,7 +19506,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -17794,7 +19533,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -17874,9 +19613,23 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Ohio Valley",
     "state": "IL",
     "headCoach": "Ronald Morales",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "298-1224\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t298-1224",
+        "role": "Assistant Coach",
+        "email": "k-glover3@wiu.edu"
+      },
+      {
+        "name": "298-1124\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t298-1124",
+        "role": "Assistant Coach",
+        "email": "c-ruffing@wiu.edu"
+      }
+    ],
+    "assistants": [
+      "298-1224\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t298-1224",
+      "298-1124\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t298-1124"
+    ],
+    "email": "k-glover3@wiu.edu",
     "athleticsUrl": "https://goleathernecks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17891,7 +19644,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -17901,9 +19654,50 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SoCon",
     "state": "TN",
     "headCoach": "Troy Gray",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Ander Galfsky",
+        "role": "423-425-4592",
+        "email": "alexander-galfsky@utc.edu"
+      },
+      {
+        "name": "Tom Kiely",
+        "role": "423-425-4592",
+        "email": "tom-kiely@utc.edu"
+      },
+      {
+        "name": "Ricardo Rush, Jr.",
+        "role": "423-425-4592",
+        "email": "ricardo-rushjr@utc.edu"
+      },
+      {
+        "name": "Alan Treakle",
+        "role": "423-425-4592",
+        "email": "alan-treakle@utc.edu"
+      },
+      {
+        "name": "Logan Dahms",
+        "role": "423-425-4592",
+        "email": "logan-dahms@utc.edu"
+      },
+      {
+        "name": "Gracie Thurson",
+        "role": "423-425-2803",
+        "email": "gracie-thurson@utc.edu"
+      },
+      {
+        "name": "Corey Belonzi",
+        "role": "423-425-2116",
+        "email": "corey-belonzi@utc.edu"
+      },
+      {
+        "name": "Dr. Emily Blackman",
+        "role": "423-425-2007",
+        "email": "emily-blackman@utc.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "alexander-galfsky@utc.edu",
     "athleticsUrl": "https://gomocs.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17918,7 +19712,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -17928,9 +19722,40 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SoCon",
     "state": "TN",
     "headCoach": "Damon Lewis",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Brooks Savage",
+        "role": "Staff",
+        "email": "etsubasketball@etsu.edu"
+      },
+      {
+        "name": "Dwight Perry",
+        "role": "Staff",
+        "email": "etsubasketball@etsu.edu"
+      },
+      {
+        "name": "Kris Arkenberg",
+        "role": "Staff",
+        "email": "etsubasketball@etsu.edu"
+      },
+      {
+        "name": "Miles Lester",
+        "role": "Staff",
+        "email": "etsubasketball@etsu.edu"
+      },
+      {
+        "name": "Graham Sandefur",
+        "role": "Staff",
+        "email": "sandefurg@etsu.edu"
+      },
+      {
+        "name": "Noah Spainhour",
+        "role": "Staff",
+        "email": "spainhourd@etsu.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "etsubasketball@etsu.edu",
     "athleticsUrl": "https://etsubucs.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17945,7 +19770,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -17955,9 +19780,60 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SoCon",
     "state": "SC",
     "headCoach": "Trevor Hill",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Bob Richey",
+        "role": "864-294-3438",
+        "email": "bob.richey@furman.edu"
+      },
+      {
+        "name": "Pat Estepp",
+        "role": "Staff",
+        "email": "pat.estepp@furman.edu"
+      },
+      {
+        "name": "Riley  Conroy",
+        "role": "Staff",
+        "email": "riley.conroy@furman.edu"
+      },
+      {
+        "name": "Casey Long",
+        "role": "Staff",
+        "email": "casey.long8@furman.edu"
+      },
+      {
+        "name": "Jordan Lyons",
+        "role": "Staff",
+        "email": "jordan.lyons08@furman.edu"
+      },
+      {
+        "name": "Rett Lister",
+        "role": "Staff",
+        "email": "rett.lister3@furman.edu"
+      },
+      {
+        "name": "Wynn Bartee",
+        "role": "864-294-2170",
+        "email": "wynn.bartee@furman.edu"
+      },
+      {
+        "name": "Abigail Casillas",
+        "role": "Staff",
+        "email": "abigail.casillas@furman.edu"
+      },
+      {
+        "name": "Wells  Hoag",
+        "role": "Staff",
+        "email": "wells.hoag@furman.edu"
+      },
+      {
+        "name": "Dillon Marchant",
+        "role": "Staff",
+        "email": "dillon.marchant@furman.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "bob.richey@furman.edu",
     "athleticsUrl": "https://furmanpaladins.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -17972,7 +19848,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18045,9 +19921,35 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SoCon",
     "state": "AL",
     "headCoach": "Justin Bennett",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Lennie Acuff",
+        "role": "Staff",
+        "email": "cacuff2@samford.edu"
+      },
+      {
+        "name": "Kip Owens",
+        "role": "Staff",
+        "email": "kowens10@samford.edu"
+      },
+      {
+        "name": "Will Acuff",
+        "role": "Staff",
+        "email": "wacuff@samford.edu"
+      },
+      {
+        "name": "Peyton Mattingly",
+        "role": "Staff",
+        "email": "pmatting@samford.edu"
+      },
+      {
+        "name": "Brad Montgomery",
+        "role": "205-726-2574",
+        "email": "bmontgo2@samford.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "cacuff2@samford.edu",
     "athleticsUrl": "https://samfordsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18062,7 +19964,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18072,10 +19974,56 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SoCon",
     "state": "SC",
     "headCoach": "Malcolm Murphy",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Ed Conroy",
+        "role": "843-953-5903",
+        "email": "conroye1@citadel.edu"
+      },
+      {
+        "name": "Cameron Wells",
+        "role": "Staff",
+        "email": "wellsc1@citadel.edu"
+      },
+      {
+        "name": "Del Harris",
+        "role": "Staff",
+        "email": "dharri19@citadel.edu"
+      },
+      {
+        "name": "Andrew Glover",
+        "role": "Staff",
+        "email": "aglover4@citadel.edu"
+      },
+      {
+        "name": "Brady Schuck",
+        "role": "Staff",
+        "email": "bschuck1@citadel.edu"
+      },
+      {
+        "name": "Russell Hubbs",
+        "role": "Staff",
+        "email": "rhubbs@citadel.edu"
+      },
+      {
+        "name": "Tim Rodriguez",
+        "role": "Staff",
+        "email": "trodrig1@citadel.edu"
+      },
+      {
+        "name": "Johnathan Medlin",
+        "role": "Staff",
+        "email": "jmedlin4@student.citadel.edu"
+      },
+      {
+        "name": "Savannah Stone",
+        "role": "Staff",
+        "email": "smetz@citadel.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://citadelathletics.com",
+    "email": "conroye1@citadel.edu",
+    "athleticsUrl": "https://citadelsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -18089,7 +20037,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18099,9 +20047,25 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SoCon",
     "state": "NC",
     "headCoach": "Terrence Johnson",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Denise Archetto",
+        "role": "336-334-4538",
+        "email": "d_archetto@uncg.edu"
+      },
+      {
+        "name": "Nick Hodgman",
+        "role": "201-739-6282",
+        "email": "n_hodgman@uncg.edu"
+      },
+      {
+        "name": "Jorge Vasquez",
+        "role": "Staff",
+        "email": "j_vasquez2@uncg.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "d_archetto@uncg.edu",
     "athleticsUrl": "https://uncgspartans.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18116,7 +20080,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18244,9 +20208,67 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Summit League",
     "state": "MO",
     "headCoach": "Jacob Castillo",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Mike Rohn",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "David Cason",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Brandon Burgette",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Will Turgeon",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Sean Foley",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Logan Kingsbury",
+        "role": "Graduate Assistant/Video Coordinator",
+        "email": ""
+      },
+      {
+        "name": "Baxter Brown",
+        "role": "Student Manager",
+        "email": ""
+      },
+      {
+        "name": "Keith Garnett MS, ATC, LAT, NASM-PES, CES",
+        "role": "Assistant Athletics Director for Sports Medicine",
+        "email": "kgarnett@umkc.edu",
+        "phone": "816-235-1735"
+      },
+      {
+        "name": "Jerod Fox",
+        "role": "Assistant Athletics Director for Strategic Communications (MBB, MSOC, WSOC, SB)",
+        "email": "jerodfox@mail.umkc.edu",
+        "phone": "316-249-2846"
+      }
+    ],
+    "assistants": [
+      "Mike Rohn",
+      "David Cason",
+      "Brandon Burgette",
+      "Will Turgeon",
+      "Sean Foley",
+      "Logan Kingsbury",
+      "Keith Garnett MS, ATC, LAT, NASM-PES, CES",
+      "Jerod Fox"
+    ],
+    "email": "kgarnett@umkc.edu",
+    "phone": "816-235-1735",
     "athleticsUrl": "https://kcroos.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18261,7 +20283,92 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
+    "region": "Midwest"
+  },
+  {
+    "id": "d1-363",
+    "school": "Kansas City",
+    "division": "NCAA D1",
+    "conference": "Independent",
+    "state": "MO",
+    "headCoach": "Trevor Hill",
+    "staff": [
+      {
+        "name": "Mike Rohn",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "David Cason",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Brandon Burgette",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Will Turgeon",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Sean Foley",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Logan Kingsbury",
+        "role": "Graduate Assistant/Video Coordinator",
+        "email": ""
+      },
+      {
+        "name": "Baxter Brown",
+        "role": "Student Manager",
+        "email": ""
+      },
+      {
+        "name": "Keith Garnett MS, ATC, LAT, NASM-PES, CES",
+        "role": "Assistant Athletics Director for Sports Medicine",
+        "email": "kgarnett@umkc.edu",
+        "phone": "816-235-1735"
+      },
+      {
+        "name": "Jerod Fox",
+        "role": "Assistant Athletics Director for Strategic Communications (MBB, MSOC, WSOC, SB)",
+        "email": "jerodfox@mail.umkc.edu",
+        "phone": "316-249-2846"
+      }
+    ],
+    "assistants": [
+      "Mike Rohn",
+      "David Cason",
+      "Brandon Burgette",
+      "Will Turgeon",
+      "Sean Foley",
+      "Logan Kingsbury",
+      "Keith Garnett MS, ATC, LAT, NASM-PES, CES",
+      "Jerod Fox"
+    ],
+    "email": "kgarnett@umkc.edu",
+    "phone": "816-235-1735",
+    "athleticsUrl": "https://kcroos.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Full",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -18271,9 +20378,55 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Summit League",
     "state": "ND",
     "headCoach": "Lamont Murphy",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Paul Sather",
+        "role": "701.777.3478",
+        "email": "paul.sather@und.edu"
+      },
+      {
+        "name": "Jamie Stevens",
+        "role": "701.777.2976",
+        "email": "james.t.stevens@und.edu"
+      },
+      {
+        "name": "Estevan Sandoval",
+        "role": "701.777.3492",
+        "email": "estevan.sandoval@und.edu"
+      },
+      {
+        "name": "A.J. Holland",
+        "role": "205-292-2691",
+        "email": "anthony.holland@und.edu"
+      },
+      {
+        "name": "Bentiu Panoam",
+        "role": "701.314.9869",
+        "email": "bentiu.panoam@und.edu"
+      },
+      {
+        "name": "Gabrielle Robertson",
+        "role": "701.777.0723",
+        "email": "gabrielle.m.miller@und.edu"
+      },
+      {
+        "name": "Dillon Arndt",
+        "role": "701.213.3836",
+        "email": "dillon.arndt@und.edu"
+      },
+      {
+        "name": "Jennifer Haugen, RD, CSSD, LD",
+        "role": "701-746-7521",
+        "email": "jennifer.haugen@sanfordhealth.org"
+      },
+      {
+        "name": "Erin Haugen, PHD, LP, CMPC",
+        "role": "701.780.6821",
+        "email": "info@grandforkstherapy.com"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "paul.sather@und.edu",
     "athleticsUrl": "https://fightinghawks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18288,7 +20441,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -18378,10 +20531,56 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Summit League",
     "state": "OK",
     "headCoach": "David Turner",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Kory Alford",
+        "role": "918-495-6076",
+        "email": "kalford@oru.edu"
+      },
+      {
+        "name": "Van Green",
+        "role": "918-495-7241",
+        "email": "vangreen@oru.edu"
+      },
+      {
+        "name": "Donovan Williams",
+        "role": "918-495-7243",
+        "email": "dowilliams@oru.edu"
+      },
+      {
+        "name": "Will Saxon",
+        "role": "918-495-6535",
+        "email": "wsaxon@oru.edu"
+      },
+      {
+        "name": "Isaac Green",
+        "role": "918-495-6138",
+        "email": "igreen@oru.edu"
+      },
+      {
+        "name": "Steve Upshaw",
+        "role": "918-495-6288",
+        "email": "supshaw@oru.edu"
+      },
+      {
+        "name": "Earl Hamilton III, M.S., CSCS",
+        "role": "918-495-7138",
+        "email": "eghamilton@oru.edu"
+      },
+      {
+        "name": "Tony Rossi",
+        "role": "918-495-7952",
+        "email": "anrossi@oru.edu"
+      },
+      {
+        "name": "Max Zwerner",
+        "role": "918-495-7094",
+        "email": "mazwerner@oru.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://orugoldeneagles.com",
+    "email": "kalford@oru.edu",
+    "athleticsUrl": "https://oruathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -18395,19 +20594,75 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
-    "id": "d1-273",
+    "id": "d1-360",
     "school": "South Dakota",
     "division": "NCAA D1",
-    "conference": "Summit League",
+    "conference": "Independent",
     "state": "SD",
-    "headCoach": "Liam Garcia",
-    "staff": [],
+    "headCoach": "William Davis",
+    "staff": [
+      {
+        "name": "Matt Murken",
+        "role": "Staff",
+        "email": "matthew.murken@usd.edu"
+      },
+      {
+        "name": "Triston Simpson",
+        "role": "Staff",
+        "email": "triston.simpson@usd.edu"
+      },
+      {
+        "name": "Joe White",
+        "role": "Staff",
+        "email": "joe.white@usd.edu"
+      },
+      {
+        "name": "Jovan Coleman",
+        "role": "Staff",
+        "email": "jovan.coleman@usd.edu"
+      },
+      {
+        "name": "Dhruv Mehrotra",
+        "role": "Staff",
+        "email": "dhruv.mehrotra@usd.edu"
+      },
+      {
+        "name": "Landon Smith",
+        "role": "701-388-6265",
+        "email": "landon.smith@usd.edu"
+      },
+      {
+        "name": "Colby Keegan",
+        "role": "Staff",
+        "email": "colby.keegan@usd.edu"
+      },
+      {
+        "name": "Bryan Plenge",
+        "role": "Staff",
+        "email": "bryan.plenge@usd.edu"
+      },
+      {
+        "name": "Tanner Peterson, LPC",
+        "role": "Staff",
+        "email": "tanner.peterson@usd.edu"
+      },
+      {
+        "name": "Ethan Erdman",
+        "role": "Staff",
+        "email": "ethan.erdman@usd.edu"
+      },
+      {
+        "name": "Becky Jensen",
+        "role": "Staff",
+        "email": "rebecca.jensen@usd.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "matthew.murken@usd.edu",
     "athleticsUrl": "https://goYotes.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18422,7 +20677,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -18432,9 +20687,47 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Summit League",
     "state": "SD",
     "headCoach": "Jalen Robinson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Ryan Kirsch",
+        "role": "Assistant Coach",
+        "email": "ryan.kirsch@sdstate.edu"
+      },
+      {
+        "name": "Nick Smith",
+        "role": "Assistant Coach",
+        "email": "nicholas.smith@sdstate.edu"
+      },
+      {
+        "name": "Jahenns Manigat",
+        "role": "Assistant Coach",
+        "email": "jahenns.manigat@sdstate.edu"
+      },
+      {
+        "name": "Jamal Nixon",
+        "role": "Assistant Coach",
+        "email": "jamal.nixon@sdstate.edu"
+      },
+      {
+        "name": "Tucker Wookey",
+        "role": "Assistant Coach",
+        "email": "tucker.wookey@sdstate.edu"
+      },
+      {
+        "name": "Eric Adolph",
+        "role": "Assistant AD - Strength and Conditioning",
+        "email": "eric.adolph@sdstate.edu"
+      }
+    ],
+    "assistants": [
+      "Ryan Kirsch",
+      "Nick Smith",
+      "Jahenns Manigat",
+      "Jamal Nixon",
+      "Tucker Wookey",
+      "Eric Adolph"
+    ],
+    "email": "ryan.kirsch@sdstate.edu",
     "athleticsUrl": "https://gojacks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18449,7 +20742,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -18480,15 +20773,84 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
+    "id": "na-114",
+    "school": "St. Thomas",
+    "division": "NAIA",
+    "conference": "Independent",
+    "state": "FL",
+    "headCoach": "Derek Sanchez",
+    "staff": [
+      {
+        "name": "Zach Moss",
+        "role": "Staff",
+        "email": "zmoss@stu.edu"
+      },
+      {
+        "name": "Lorel Beckford",
+        "role": "305-628-6724",
+        "email": "lbeckford@stu.edu"
+      }
+    ],
+    "assistants": [],
+    "email": "zmoss@stu.edu",
+    "athleticsUrl": "https://stubobcats.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Partial",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "",
+    "region": "Southeast"
+  },
+  {
     "id": "d1-276",
     "school": "Campbell",
     "division": "NCAA D1",
     "conference": "Big South",
     "state": "NC",
     "headCoach": "Bryce Edwards",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Jakob Lowrance",
+        "role": "Staff",
+        "email": "jlowrance@campbell.edu"
+      },
+      {
+        "name": "Mark Bialkoski",
+        "role": "Staff",
+        "email": "mbialkoski@campbell.edu"
+      },
+      {
+        "name": "Justin Wakefield",
+        "role": "Staff",
+        "email": "jwakefield@campbell.edu"
+      },
+      {
+        "name": "Alex Hill",
+        "role": "Staff",
+        "email": "ahill@campbell.edu"
+      },
+      {
+        "name": "Ryan Graham",
+        "role": "910-893-1988",
+        "email": "rgraham@campbell.edu"
+      },
+      {
+        "name": "Tim Messina",
+        "role": "Staff",
+        "email": "tmessina@campbell.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "jlowrance@campbell.edu",
     "athleticsUrl": "https://gocamels.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18503,7 +20865,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18513,9 +20875,70 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big South",
     "state": "SC",
     "headCoach": "Matthew Campbell",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Saah  Nimley",
+        "role": "(843) 863-7811",
+        "email": "snimley@csuniv.edu"
+      },
+      {
+        "name": "Mike Howland",
+        "role": "Staff",
+        "email": "mhowland@csuniv.edu"
+      },
+      {
+        "name": "Nate Louis",
+        "role": "(843) 863-7692",
+        "email": "nlouis@csuniv.edu"
+      },
+      {
+        "name": "Colton Everett",
+        "role": "Staff",
+        "email": "ceverett@csuniv.edu"
+      },
+      {
+        "name": "Michael Ervin",
+        "role": "Staff",
+        "email": "mervin@csuniv.edu"
+      },
+      {
+        "name": "Johnny Anderson",
+        "role": "Staff",
+        "email": "johnanderson@csuniv.edu"
+      },
+      {
+        "name": "Bryson Lowe",
+        "role": "Staff",
+        "email": "bblowe@student.csuniv.edu"
+      },
+      {
+        "name": "Shane Fernald",
+        "role": "Staff",
+        "email": "safernald@student.csuniv.edu"
+      },
+      {
+        "name": "Chase Beckham",
+        "role": "(843) 863-7289",
+        "email": "cbeckham@csuniv.edu"
+      },
+      {
+        "name": "Ben Hart",
+        "role": "(843) 863-7597",
+        "email": "bhart@csuniv.edu"
+      },
+      {
+        "name": "Colleen Melvin",
+        "role": "(843) 863-7683",
+        "email": "colleen.melvin@rsfh.com"
+      },
+      {
+        "name": "Curtis Stacey",
+        "role": "(843) 863-7013",
+        "email": "cstacey@csuniv.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "snimley@csuniv.edu",
     "athleticsUrl": "https://csusports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18530,7 +20953,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18540,9 +20963,35 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big South",
     "state": "NC",
     "headCoach": "Eddie Martin",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Brett Carey",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Christian Turner",
+        "role": "Assistant Coach",
+        "email": "cturner6@gardner-webb.edu"
+      },
+      {
+        "name": "Mitch  Hollis",
+        "role": "Assistant Coach",
+        "email": "mhollis1@gardner-webb.edu"
+      },
+      {
+        "name": "Camerin Lyons",
+        "role": "Assistant Coach",
+        "email": "clyons2@gardner-webb.edu"
+      }
+    ],
+    "assistants": [
+      "Brett Carey",
+      "Christian Turner",
+      "Mitch  Hollis",
+      "Camerin Lyons"
+    ],
+    "email": "cturner6@gardner-webb.edu",
     "athleticsUrl": "https://gwusports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18557,7 +21006,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18567,10 +21016,76 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big South",
     "state": "NC",
     "headCoach": "Thomas Thomas",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Flynn Clayman",
+        "role": "336-841-9030",
+        "email": "fclayman@highpoint.edu"
+      },
+      {
+        "name": "Ben Fletcher",
+        "role": "336-841-9181",
+        "email": "bfletch2@highpoint.edu"
+      },
+      {
+        "name": "Anderson Clarke",
+        "role": "336-841-9040",
+        "email": "aclarke2@highpoint.edu"
+      },
+      {
+        "name": "Antoine Young",
+        "role": "336-841-9180",
+        "email": "ayoung7@highpoint.edu"
+      },
+      {
+        "name": "Jorge Ruiz",
+        "role": "Staff",
+        "email": "jruiz3@highpoint.edu"
+      },
+      {
+        "name": "Martynas Rubikas",
+        "role": "Staff",
+        "email": "mrubika1@highpoint.edu"
+      },
+      {
+        "name": "Tannor Kraus",
+        "role": "Staff",
+        "email": "tkraus@highpoint.edu"
+      },
+      {
+        "name": "Colby Taylor",
+        "role": "Staff",
+        "email": "ctaylor8@highpoint.edu"
+      },
+      {
+        "name": "Jacob Ortega",
+        "role": "Staff",
+        "email": "jortega1@highpoint.edu"
+      },
+      {
+        "name": "Will Sullivan",
+        "role": "(336) 841-4584",
+        "email": "wsulliv1@highpoint.edu"
+      },
+      {
+        "name": "Quade Haynie",
+        "role": "336-841-9275",
+        "email": "qhaynie@highpoint.edu"
+      },
+      {
+        "name": "Kadie Snipes",
+        "role": "336-841-4640",
+        "email": "ksnipes@highpoint.edu"
+      },
+      {
+        "name": "JerMichael White",
+        "role": "Staff",
+        "email": "jwhite20@highpoint.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://highpointathletics.com",
+    "email": "fclayman@highpoint.edu",
+    "athleticsUrl": "https://highpointpanthers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -18584,7 +21099,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18594,9 +21109,75 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big South",
     "state": "VA",
     "headCoach": "Daniel Walker",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Ronnie Thomas",
+        "role": "Staff",
+        "email": "thomasr@longwood.edu"
+      },
+      {
+        "name": "Larry Blunt",
+        "role": "Staff",
+        "email": "bluntla@longwood.edu"
+      },
+      {
+        "name": "Odri Dedolli",
+        "role": "Staff",
+        "email": "dedollio@longwood.edu"
+      },
+      {
+        "name": "Emmanuel Matey",
+        "role": "Staff",
+        "email": "mateyem@longwood.edu"
+      },
+      {
+        "name": "Donovan Williams",
+        "role": "Staff",
+        "email": "williamsda4@longwood.edu"
+      },
+      {
+        "name": "Brett Gilbert",
+        "role": "Staff",
+        "email": "gilbertbe@longwood.edu"
+      },
+      {
+        "name": "Connor Piskin",
+        "role": "Staff",
+        "email": "piskinc@longwood.edu"
+      },
+      {
+        "name": "Elijah Cuffee",
+        "role": "Staff",
+        "email": "cuffeeeb@longwood.edu"
+      },
+      {
+        "name": "Evan Woodall",
+        "role": "Staff",
+        "email": "woodalle@longwood.edu"
+      },
+      {
+        "name": "Shabooty Phillips",
+        "role": "Staff",
+        "email": "lorenzo.phillips@live.longwood.edu"
+      },
+      {
+        "name": "Donovan Hall",
+        "role": "Staff",
+        "email": "donovan.hall2@live.longwood.edu"
+      },
+      {
+        "name": "Sam Hovan",
+        "role": "434-395-2345",
+        "email": "hovansr@longwood.edu"
+      },
+      {
+        "name": "Leah Dunagan",
+        "role": "434-395-2557",
+        "email": "dunaganlk@longwood.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "thomasr@longwood.edu",
     "athleticsUrl": "https://longwoodlancers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18611,7 +21192,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18621,9 +21202,45 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big South",
     "state": "SC",
     "headCoach": "Joseph Gomez",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Quinton Ferrell",
+        "role": "Staff",
+        "email": "qmferrell@presby.edu"
+      },
+      {
+        "name": "Al'lonzo Coleman",
+        "role": "Staff",
+        "email": "acoleman@presby.edu"
+      },
+      {
+        "name": "Justin  Griffith",
+        "role": "Staff",
+        "email": "jgriffith@presby.edu"
+      },
+      {
+        "name": "Rob Lane",
+        "role": "864-200-9092",
+        "email": "rlane@presby.edu"
+      },
+      {
+        "name": "Jack Schaffner",
+        "role": "Staff",
+        "email": "jschaffner@presby.edu"
+      },
+      {
+        "name": "Kenny Starr",
+        "role": "Staff",
+        "email": "kennethstarr@presby.edu"
+      },
+      {
+        "name": "Reverend Dr. British Hyrams",
+        "role": "Staff",
+        "email": "bhyrams@presby.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "qmferrell@presby.edu",
     "athleticsUrl": "https://gobluehose.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18638,7 +21255,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18675,10 +21292,34 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Big South",
     "state": "SC",
     "headCoach": "Eric Anderson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://winthropsports.com",
+    "staff": [
+      {
+        "name": "1391\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t1391",
+        "role": "Associate Head Men's Basketball Coach",
+        "email": "sandersmj@winthrop.edu"
+      },
+      {
+        "name": "1352\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t1352",
+        "role": "Assistant Coach for Video Coordination",
+        "email": "erpsm@winthrop.edu"
+      },
+      {
+        "name": "1360\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t1360",
+        "role": "Head Strength & Conditioning Coach",
+        "email": "grondstrak@winthrop.edu"
+      },
+      {
+        "name": "1372\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t1372",
+        "role": "Administrative Specialist (MSOC, WSOC, T&CC, LAX, Strength & Conditioning, Communications, Athletic Training, Athletic Insurance)",
+        "email": "mcginnisk@winthrop.edu"
+      }
+    ],
+    "assistants": [
+      "1391\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t1391",
+      "1352\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t1352"
+    ],
+    "email": "sandersmj@winthrop.edu",
+    "athleticsUrl": "https://winthropeagles.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -18692,7 +21333,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18702,9 +21343,83 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CAA",
     "state": "SC",
     "headCoach": "Damon Jones",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Aaron Fearne",
+        "role": "Assistant Coach",
+        "email": "fearnea@cofc.edu"
+      },
+      {
+        "name": "Rob Fulford",
+        "role": "Assistant Coach",
+        "email": "fulfordr@cofc.edu"
+      },
+      {
+        "name": "Jonathan Holmes",
+        "role": "Assistant Coach",
+        "email": "holmesj2@cofc.edu"
+      },
+      {
+        "name": "Robby Pridgen",
+        "role": "Assistant Coach",
+        "email": "pridgenr@cofc.edu"
+      },
+      {
+        "name": "Mike Allen",
+        "role": "Assistant Coach",
+        "email": "allenm9@cofc.edu"
+      },
+      {
+        "name": "Collin Terry",
+        "role": "Director of Player Development",
+        "email": "terryc2@cofc.edu"
+      },
+      {
+        "name": "Evan Wilson",
+        "role": "Video Coordinator",
+        "email": "wilsonet1@cofc.edu"
+      },
+      {
+        "name": "Mac Barfield",
+        "role": "Graduate Assistant",
+        "email": "barfieldml@g.cofc.edu"
+      },
+      {
+        "name": "Tyler Fearne",
+        "role": "Graduate Assistant",
+        "email": "fearnet@g.cofc.edu"
+      },
+      {
+        "name": "Austin Davis",
+        "role": "Director of Sports Performance",
+        "email": "davisat@cofc.edu",
+        "phone": "(843) 953-3603"
+      },
+      {
+        "name": "Lynn Walsh",
+        "role": "Director of Athletics Communications and Creative Content",
+        "email": "walshl@cofc.edu",
+        "phone": "(843) 953-6720"
+      },
+      {
+        "name": "Lizzy Lesley",
+        "role": "Assistant Athletic Director for Student-Athlete Academic Services",
+        "email": "johnsonem1@cofc.edu",
+        "phone": "(843) 953-1837"
+      }
+    ],
+    "assistants": [
+      "Aaron Fearne",
+      "Rob Fulford",
+      "Jonathan Holmes",
+      "Robby Pridgen",
+      "Mike Allen",
+      "Mac Barfield",
+      "Tyler Fearne",
+      "Lizzy Lesley"
+    ],
+    "email": "fearnea@cofc.edu",
+    "phone": "(843) 953-3603",
     "athleticsUrl": "https://cofcsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18719,7 +21434,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18729,10 +21444,69 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CAA",
     "state": "DE",
     "headCoach": "Chad Bennett",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://delawaresports.com",
+    "staff": [
+      {
+        "name": "Corey McCrae",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Antoni Wyche",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Danny O'Connor",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "David 'Tee' Johnson",
+        "role": "Assistant Coach/Director of Player Development",
+        "email": ""
+      },
+      {
+        "name": "Stephen Galgano",
+        "role": "Director of Men's Basketball Operations",
+        "email": "sgalgano@udel.edu"
+      },
+      {
+        "name": "Jason Gandhi",
+        "role": "General Manager",
+        "email": "jbgandhi@udel.edu"
+      },
+      {
+        "name": "Richard Levy, MS, CSCS, RSCC_E, SPN",
+        "role": "Strength & Conditioning Coach",
+        "email": "richlevy@udel.edu"
+      },
+      {
+        "name": "Steven Caulfield",
+        "role": "Associate Director, Career Readiness",
+        "email": "scaulfie@udel.edu"
+      },
+      {
+        "name": "Hanalyn Podgurski, MS, RDN",
+        "role": "Assistant Director, Performance Nutrition",
+        "email": "hanalynp@udel.edu"
+      },
+      {
+        "name": "Bryce  Parry",
+        "role": "Associate Director, Equipment Operations",
+        "email": "bparry@udel.edu"
+      }
+    ],
+    "assistants": [
+      "Corey McCrae",
+      "Antoni Wyche",
+      "Danny O'Connor",
+      "David 'Tee' Johnson",
+      "Steven Caulfield",
+      "Hanalyn Podgurski, MS, RDN",
+      "Bryce  Parry"
+    ],
+    "email": "sgalgano@udel.edu",
+    "athleticsUrl": "https://bluehens.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -18746,7 +21520,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -18803,9 +21577,50 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CAA",
     "state": "NC",
     "headCoach": "Kevin Richardson",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Sean Halloran",
+        "role": "336-278-6732",
+        "email": "shalloran2@elon.edu"
+      },
+      {
+        "name": "John Krikorian",
+        "role": "336-278-6763",
+        "email": "jkrikorian@elon.edu"
+      },
+      {
+        "name": "Ryan Saunders",
+        "role": "336-278-6796",
+        "email": "rsaunders9@elon.edu"
+      },
+      {
+        "name": "Darius Stokes",
+        "role": "Staff",
+        "email": "dstokes4@elon.edu"
+      },
+      {
+        "name": "Shaina Sondakh-Dorantes",
+        "role": "336-278-6862",
+        "email": "ssondakhdorantes@elon.edu"
+      },
+      {
+        "name": "Zeke Petrou",
+        "role": "Staff",
+        "email": "zpetrou@elon.edu"
+      },
+      {
+        "name": "Evan Mills",
+        "role": "Staff",
+        "email": "emills12@elon.edu"
+      },
+      {
+        "name": "Roger Paschall",
+        "role": "Staff",
+        "email": "rpaschall@elon.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "shalloran2@elon.edu",
     "athleticsUrl": "https://elonphoenix.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18820,7 +21635,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -18865,10 +21680,46 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CAA",
     "state": "NJ",
     "headCoach": "Jacob Wilson",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Rick Callahan",
+        "role": "732-263-5184",
+        "email": "rcallaha@monmouth.edu"
+      },
+      {
+        "name": "Brian Reese",
+        "role": "Staff",
+        "email": "breese@monmouth.edu"
+      },
+      {
+        "name": "Micah Seaborn",
+        "role": "Staff",
+        "email": "mseaborn@monmouth.edu"
+      },
+      {
+        "name": "Justin Dempsey",
+        "role": "Staff",
+        "email": "judempse@monmouth.edu"
+      },
+      {
+        "name": "Chris Schifano",
+        "role": "Staff",
+        "email": "cschifan@monmouth.edu"
+      },
+      {
+        "name": "Mike Thiers",
+        "role": "732-571-3415",
+        "email": "mthiers@monmouth.edu"
+      },
+      {
+        "name": "Brianna DiAntonio",
+        "role": "Staff",
+        "email": "bdianton@monmouth.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gohawks.com",
+    "email": "rcallaha@monmouth.edu",
+    "athleticsUrl": "https://monmouthhawks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -18882,7 +21733,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -18892,9 +21743,514 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CAA",
     "state": "MA",
     "headCoach": "Derrick Nguyen",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Jim Madigan",
+        "role": "Director of Athletics and Recreation",
+        "email": "r.mitchell@northeastern.edu"
+      },
+      {
+        "name": "Regina Sullivan",
+        "role": "Deputy Athletic Director (SWA)",
+        "email": "re.sullivan@northeastern.edu"
+      },
+      {
+        "name": "Marshall Foley",
+        "role": "Executive Senior Associate Athletics Director - Operations",
+        "email": "ma.foley@northeastern.edu"
+      },
+      {
+        "name": "Lisa Markland",
+        "role": "Associate Athletic Director - Leadership & Belonging",
+        "email": "l.markland@northeastern.edu"
+      },
+      {
+        "name": "Matthew Houde",
+        "role": "Associate Athletic Director - Communications, Public Relations & Broadcasting (MBB, MROW)",
+        "email": "m.houde@northeastern.edu"
+      },
+      {
+        "name": "Becca Mitchell",
+        "role": "Administrative and Personnel Coordinator",
+        "email": "r.mitchell@northeastern.edu"
+      },
+      {
+        "name": "Dan Brem",
+        "role": "Assistant Athletic Director, Business and Finance",
+        "email": "d.brem@northeastern.edu"
+      },
+      {
+        "name": "Caitlyn Kennedy",
+        "role": "Business Office Graduate Assistant",
+        "email": "cai.kennedy@northeastern.edu"
+      },
+      {
+        "name": "Mike Vander Heyden",
+        "role": "Associate Director of Club Sports",
+        "email": "m.vanderheyden@northeastern.edu"
+      },
+      {
+        "name": "Rachael Tucker",
+        "role": "Senior Assistant Director of Club Sports",
+        "email": "r.tucker@northeastern.edu"
+      },
+      {
+        "name": "John Turbessi",
+        "role": "Coordinator, Esports & Club Sports",
+        "email": "j.turbessi@northeastern.edu"
+      },
+      {
+        "name": "Ari Dayan",
+        "role": "Coordinator, Club Sports",
+        "email": "a.dayan@northeastern.edu"
+      },
+      {
+        "name": "Delaney O'Brien",
+        "role": "Senior Assistant Director, Athletic Communications (WSOC, WHKY, WROW)",
+        "email": "del.obrien@northeastern.edu"
+      },
+      {
+        "name": "Sidney Binger",
+        "role": "Assistant Director, Athletic Communications (MHKY, VB)",
+        "email": "s.binger@northeastern.edu"
+      },
+      {
+        "name": "Brandon Poli",
+        "role": "Assistant Director, Athletic Communications (WBB, FH, BASE)",
+        "email": "b.poli@northeastern.edu"
+      },
+      {
+        "name": "Ravi Masand",
+        "role": "Associate Athletic Director, Compliance & Enrollment Services",
+        "email": "r.masand@northeastern.edu"
+      },
+      {
+        "name": "Ryan Gemme",
+        "role": "Assistant Director, Compliance and Enrollment Management",
+        "email": "r.gemme@northeastern.edu"
+      },
+      {
+        "name": "Meagan Connolly",
+        "role": "Associate Athletic Director of Development/Director of Development",
+        "email": "mea.connolly@northeastern.edu"
+      },
+      {
+        "name": "Suzanne Rose",
+        "role": "Assistant Athletic Director - Annual Giving",
+        "email": "su.rose@northeastern.edu"
+      },
+      {
+        "name": "William Avant",
+        "role": "Assistant Director, Major Gifts",
+        "email": "w.avant@northeastern.edu"
+      },
+      {
+        "name": "Robert Moura",
+        "role": "Head Equipment Manager",
+        "email": "r.moura@northeastern.edu"
+      },
+      {
+        "name": "Eric Anastasi",
+        "role": "Equipment Manager",
+        "email": "e.anastasi@northeastern.edu"
+      },
+      {
+        "name": "Dana Gobeil",
+        "role": "Equipment Manager",
+        "email": "d.gobeil@northeastern.edu"
+      },
+      {
+        "name": "Victoria Boyle",
+        "role": "Assistant Athletic Director, Game Day Marketing & Innovation",
+        "email": "v.boyle@northeastern.edu"
+      },
+      {
+        "name": "Matt Ells",
+        "role": "Senior Assistant Director, Athletic Operations",
+        "email": "m.ells@northeastern.edu"
+      },
+      {
+        "name": "Alex Ervin",
+        "role": "Assistant Director, Athletic Operations",
+        "email": "a.ervin@northeastern.edu"
+      },
+      {
+        "name": "Gian Corrado",
+        "role": "Senior Associate Athletic Director and CMO",
+        "email": "g.corrado@northeastern.edu"
+      },
+      {
+        "name": "Dan Boothby",
+        "role": "Director of Sports Performance",
+        "email": "d.boothby@northeastern.edu"
+      },
+      {
+        "name": "Steve Clark",
+        "role": "Director of Performance Rehabilitation",
+        "email": "s.clark@northeastern.edu"
+      },
+      {
+        "name": "Mike McKenney",
+        "role": "Director of Sports Medicine and Medical Compliance (SWIM/DIVE)",
+        "email": "m.mckenney@northeastern.edu"
+      },
+      {
+        "name": "Jason  Aguiar",
+        "role": "Strength & Conditioning Coach",
+        "email": "j.aguiar@northeastern.edu"
+      },
+      {
+        "name": "Jordan Hines",
+        "role": "Strength & Conditioning Coach",
+        "email": "jo.hines@northeastern.edu"
+      },
+      {
+        "name": "Cara Segal",
+        "role": "Strength & Conditioning Coach",
+        "email": "c.segal@northeastern.edu"
+      },
+      {
+        "name": "Liz Johnson",
+        "role": "Executive Director Student Athlete Support Services",
+        "email": "eliza.johnson@northeastern.edu"
+      },
+      {
+        "name": "Jaime DePalma",
+        "role": "Assistant Director of Student Athlete Support Services",
+        "email": "j.lipski@northeastern.edu"
+      },
+      {
+        "name": "Sean Allison",
+        "role": "Director, Ticket Sales, Corporate Sponsorships & Box Office Operations",
+        "email": "s.allison@northeastern.edu"
+      },
+      {
+        "name": "Ally Foden",
+        "role": "Sales, Service & Operations Consultant",
+        "email": "a.foden@northeastern.edu"
+      },
+      {
+        "name": "Kristen Puntieri",
+        "role": "Senior Associate Director, University Recreation",
+        "email": "k.puntieri@northeastern.edu"
+      },
+      {
+        "name": "Omar Rouhana",
+        "role": "Associate Director of University Recreation, Business & Technology",
+        "email": "o.rouhana@northeastern.edu"
+      },
+      {
+        "name": "Sarah Myles",
+        "role": "Associate Director of University Recreation - Programs and Student Development",
+        "email": "s.myles@northeastern.edu"
+      },
+      {
+        "name": "Lucas Andrusin",
+        "role": "Assistant Director of University Recreation – Training and Facilities",
+        "email": "l.andrusin@northeastern.edu"
+      },
+      {
+        "name": "Jack Butler",
+        "role": "Assistant Director of University Recreation, Intramural Sports & Facilities",
+        "email": "j.butler@northeastern.edu"
+      },
+      {
+        "name": "Bradley Cook",
+        "role": "Assistant Director of University Recreation, Wellness and Marketing",
+        "email": "b.cook@northeastern.edu"
+      },
+      {
+        "name": "Lindsey Wieselthier",
+        "role": "Assistant Director of University Recreation, Fitness",
+        "email": "l.wieselthier@northeastern.edu"
+      },
+      {
+        "name": "Sam Beatty",
+        "role": "Coordinator of Intramural Sports",
+        "email": "sa.beatty@northeastern.edu"
+      },
+      {
+        "name": "Baye Samodal",
+        "role": "Coordinator of Fitness",
+        "email": "b.samodal@northeastern.edu"
+      },
+      {
+        "name": "Conor McLaughlin",
+        "role": "Assistant Athletic Director, Video Production",
+        "email": "c.mclaughlin@northeastern.edu"
+      },
+      {
+        "name": "Michael Graziano",
+        "role": "Assistant Director of Athletic Video Production",
+        "email": "m.graziano@northeastern.edu"
+      },
+      {
+        "name": "Ryan Sheehan",
+        "role": "Assistant Director of Athletic Video Production",
+        "email": "ry.sheehan@northeastern.edu"
+      },
+      {
+        "name": "Kevin Cobb",
+        "role": "Associate Head Coach",
+        "email": "k.cobb@northeastern.edu"
+      },
+      {
+        "name": "Kevin Casey",
+        "role": "Assistant Coach",
+        "email": "kjc_04@northeastern.edu"
+      },
+      {
+        "name": "Danny Crossen",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Matt Janning",
+        "role": "Assistant Coach",
+        "email": "m.janning@northeastern.edu"
+      },
+      {
+        "name": "Brian McDonald",
+        "role": "Assistant Coach",
+        "email": "b.mcdonald@northeastern.edu"
+      },
+      {
+        "name": "Joel Smith",
+        "role": "Assistant Coach",
+        "email": "joel.smith@northeastern.edu"
+      },
+      {
+        "name": "Patrick Isberg",
+        "role": "Operations Coordinator",
+        "email": "p.isberg@northeastern.edu"
+      },
+      {
+        "name": "Nick Alves",
+        "role": "Assistant Coach",
+        "email": "n.alves@northeastern.edu"
+      },
+      {
+        "name": "Jay Yve Modi",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Ava Limonciello",
+        "role": "Operations Coordinator",
+        "email": "a.limonciello@northeastern.edu"
+      },
+      {
+        "name": "Matt Lonergan",
+        "role": "Associate Head Coach (M/W Distance)",
+        "email": "m.lonergan@northeastern.edu"
+      },
+      {
+        "name": "John Murray",
+        "role": "Assistant Coach (Women’s Cross Country, Women’s Distance & Middle Distance)",
+        "email": "jo.murray@northeastern.edu",
+        "phone": "508-612-6752"
+      },
+      {
+        "name": "Wilfredo De Jesus Elias",
+        "role": "Assistant Coach (M/W Throws)",
+        "email": "w.dejesus@northeastern.edu"
+      },
+      {
+        "name": "Hamza Abdul",
+        "role": "Assistant Coach T&F",
+        "email": "h.abdul@northeastern.edu"
+      },
+      {
+        "name": "Colin Clarke",
+        "role": "Associate Head Coach",
+        "email": "c.clarke@northeastern.edu",
+        "phone": "(617) 697-6036"
+      },
+      {
+        "name": "Cheri Schulz",
+        "role": "Assistant Coach",
+        "email": "ch.schulz@northeastern.edu",
+        "phone": "860-328-0927"
+      },
+      {
+        "name": "Mike Levine",
+        "role": "Associate Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Matt Harlow",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Brian Mahoney-Wilson",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Zach Helfant",
+        "role": "Director of Hockey Operations",
+        "email": "z.helfant@northeastern.edu"
+      },
+      {
+        "name": "Nick Carpenito",
+        "role": "Associate Head Coach",
+        "email": "n.carpenito@northeastern.edu"
+      },
+      {
+        "name": "Lindsay Berman",
+        "role": "Assistant Coach",
+        "email": "l.berman@northeastern.edu"
+      },
+      {
+        "name": "Melissa Piacentini",
+        "role": "Assistant Coach",
+        "email": "m.piacentini@northeastern.edu"
+      },
+      {
+        "name": "Sean Andrake",
+        "role": "Hockey Operations Coordinator",
+        "email": "s.andrake@northeastern.edu"
+      },
+      {
+        "name": "Trevor Appier",
+        "role": "Associate Head Coach",
+        "email": "t.appier@northeastern.edu"
+      },
+      {
+        "name": "Jimmy Catalano",
+        "role": "Assistant Coach",
+        "email": "j.catalano@northeastern.edu"
+      },
+      {
+        "name": "Andrew Wieler",
+        "role": "Associate Head Coach",
+        "email": "a.wieler@northeastern.edu"
+      },
+      {
+        "name": "Ariel Handler",
+        "role": "Assistant Coach/Recruiting Coordinator",
+        "email": "a.handler@northeastern.edu"
+      },
+      {
+        "name": "Jordan Koduah",
+        "role": "Assistant Coach",
+        "email": "j.koduah@northeastern.edu"
+      },
+      {
+        "name": "John Manga",
+        "role": "Assistant Coach",
+        "email": "j.manga@northeastern.edu"
+      },
+      {
+        "name": "Ricky Newton",
+        "role": "Associate Head Coach",
+        "email": "ri.newton@northeastern.edu"
+      },
+      {
+        "name": "Abby Carchio",
+        "role": "Assistant Coach",
+        "email": "a.carchio@northeastern.edu"
+      },
+      {
+        "name": "Bryce Bowie",
+        "role": "Assistant Coach and Recruiting Coordinator",
+        "email": "b.bowie@northeastern.edu"
+      },
+      {
+        "name": "Howard Powell",
+        "role": "Associate Head Coach, T&F",
+        "email": "h.powell@northeastern.edu"
+      },
+      {
+        "name": "Jacilyn  Briggs",
+        "role": "Assistant Coach",
+        "email": "j.briggs@northeastern.edu"
+      },
+      {
+        "name": "Jaime Snyder",
+        "role": "Associate Head Coach / Recruiting Coordinator",
+        "email": "ja.snyder@northeastern.edu"
+      },
+      {
+        "name": "Emma Parkhurst",
+        "role": "Assistant Coach",
+        "email": "e.parkhurst@northeastern.edu"
+      },
+      {
+        "name": "Aaron Jessee",
+        "role": "Assistant Coach",
+        "email": ""
+      }
+    ],
+    "assistants": [
+      "Marshall Foley",
+      "Lisa Markland",
+      "Matthew Houde",
+      "Dan Brem",
+      "Caitlyn Kennedy",
+      "Mike Vander Heyden",
+      "Rachael Tucker",
+      "Delaney O'Brien",
+      "Sidney Binger",
+      "Brandon Poli",
+      "Ravi Masand",
+      "Ryan Gemme",
+      "Meagan Connolly",
+      "Suzanne Rose",
+      "William Avant",
+      "Victoria Boyle",
+      "Matt Ells",
+      "Alex Ervin",
+      "Gian Corrado",
+      "Jaime DePalma",
+      "Kristen Puntieri",
+      "Omar Rouhana",
+      "Sarah Myles",
+      "Lucas Andrusin",
+      "Jack Butler",
+      "Bradley Cook",
+      "Lindsey Wieselthier",
+      "Conor McLaughlin",
+      "Michael Graziano",
+      "Ryan Sheehan",
+      "Kevin Cobb",
+      "Kevin Casey",
+      "Danny Crossen",
+      "Matt Janning",
+      "Brian McDonald",
+      "Joel Smith",
+      "Nick Alves",
+      "Jay Yve Modi",
+      "Matt Lonergan",
+      "John Murray",
+      "Wilfredo De Jesus Elias",
+      "Hamza Abdul",
+      "Colin Clarke",
+      "Cheri Schulz",
+      "Mike Levine",
+      "Matt Harlow",
+      "Brian Mahoney-Wilson",
+      "Nick Carpenito",
+      "Lindsay Berman",
+      "Melissa Piacentini",
+      "Trevor Appier",
+      "Jimmy Catalano",
+      "Andrew Wieler",
+      "Ariel Handler",
+      "Jordan Koduah",
+      "John Manga",
+      "Ricky Newton",
+      "Abby Carchio",
+      "Bryce Bowie",
+      "Howard Powell",
+      "Jacilyn  Briggs",
+      "Jaime Snyder",
+      "Emma Parkhurst",
+      "Aaron Jessee"
+    ],
+    "email": "r.mitchell@northeastern.edu",
+    "phone": "508-612-6752",
     "athleticsUrl": "https://gonu.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18909,7 +22265,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -18946,9 +22302,90 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CAA",
     "state": "MD",
     "headCoach": "Curtis Alvarez",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Pat Skerry",
+        "role": "410-704-3173",
+        "email": "pskerry@towson.edu"
+      },
+      {
+        "name": "Pat O'Connell",
+        "role": "410-704-3176",
+        "email": "poconnell@towson.edu"
+      },
+      {
+        "name": "Parfait Bitee",
+        "role": "410-704-2683",
+        "email": "pbiteemoto@towson.edu"
+      },
+      {
+        "name": "Chris Conway",
+        "role": "410-704-2695",
+        "email": "cconway@towson.edu"
+      },
+      {
+        "name": "John Auslander",
+        "role": "410-704-3175",
+        "email": "jauslander@towson.edu"
+      },
+      {
+        "name": "Timajh Parker-Rivera",
+        "role": "410-704-6270",
+        "email": "tparkerrivera@towson.edu"
+      },
+      {
+        "name": "Terry Porter",
+        "role": "410-704-4668",
+        "email": "tporter@towson.edu"
+      },
+      {
+        "name": "Carolyn Carter",
+        "role": "410-704-5507",
+        "email": "ccarter@towson.edu"
+      },
+      {
+        "name": "Hunter Friedman",
+        "role": "Staff",
+        "email": "hfriedman@towson.edu"
+      },
+      {
+        "name": "Amit Vohra",
+        "role": "410-704-5223",
+        "email": "avohra@towson.edu"
+      },
+      {
+        "name": "Ryan Field",
+        "role": "410-704-4972",
+        "email": "rfield@towson.edu"
+      },
+      {
+        "name": "Dahne Brown-Boyer",
+        "role": "Staff",
+        "email": "dbrownboyer@towson.edu"
+      },
+      {
+        "name": "Dr. Blake Costalupes",
+        "role": "Staff",
+        "email": "bcostalupes@towson.edu"
+      },
+      {
+        "name": "Molly Murphy",
+        "role": "410-704-4808",
+        "email": "mollymurphy@towson.edu"
+      },
+      {
+        "name": "Kyetta May",
+        "role": "410-704-2402",
+        "email": "kmay@towson.edu"
+      },
+      {
+        "name": "Nick Williams",
+        "role": "Staff",
+        "email": "nwillia30@students.towson.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "pskerry@towson.edu",
     "athleticsUrl": "https://towsontigers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -18963,7 +22400,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -18990,7 +22427,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -19000,9 +22437,65 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CAA",
     "state": "NC",
     "headCoach": "Benjamin Stewart",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Takayo Siddle",
+        "role": "(910) 962-3045",
+        "email": "siddlet@uncw.edu"
+      },
+      {
+        "name": "Kurt Kanaskie",
+        "role": "Staff",
+        "email": "kanaskiek@uncw.edu"
+      },
+      {
+        "name": "Craig Ponder",
+        "role": "Staff",
+        "email": "ponderc@uncw.edu"
+      },
+      {
+        "name": "Paul Hemrick",
+        "role": "Staff",
+        "email": "hemrickp@uncw.edu"
+      },
+      {
+        "name": "Hunter Henderson",
+        "role": "Staff",
+        "email": "hendersonh@uncw.edu"
+      },
+      {
+        "name": "Austin Parker",
+        "role": "Staff",
+        "email": "parkeraj@uncw.edu"
+      },
+      {
+        "name": "Caegan Jackson",
+        "role": "Staff",
+        "email": "jacksonc@uncw.edu"
+      },
+      {
+        "name": "Michael  Oblinger",
+        "role": "Staff",
+        "email": "athleticdirector@uncw.edu"
+      },
+      {
+        "name": "Shannon Pease, Ed.D.",
+        "role": "(910) 962-7530",
+        "email": "peases@uncw.edu"
+      },
+      {
+        "name": "Andrew Cradler",
+        "role": "Staff",
+        "email": "cradlera@uncw.edu"
+      },
+      {
+        "name": "Dr. Quadrian Banks",
+        "role": "Staff",
+        "email": "banksq@uncw.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "siddlet@uncw.edu",
     "athleticsUrl": "https://uncwsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -19017,7 +22510,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -19098,7 +22591,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -19761,7 +23254,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -19849,9 +23342,606 @@ export const SEED_COACHES: Coach[] = [
     "conference": "MAC",
     "state": "IL",
     "headCoach": "Mason Jackson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Sean T. Frazier",
+        "role": "Vice President/Director of Athletics and Recreation",
+        "email": "athleticdirector@niu.edu",
+        "phone": "(815) 753-9473"
+      },
+      {
+        "name": "John Cheney",
+        "role": "Deputy Athletic Director/Executive Associate Athletic Director for Operations (Sport Admin: BSB, FB, WR)",
+        "email": "jcheney2@niu.edu",
+        "phone": "(815) 753-1801"
+      },
+      {
+        "name": "Courtney Vinson",
+        "role": "Executive Associate Athletic Director/Sports Administration/Senior Woman Administrator (Sport Admin: MBB, GYM, WSOC)",
+        "email": "cvinson1@niu.edu",
+        "phone": "(815) 753-9611"
+      },
+      {
+        "name": "Lisa DeRango",
+        "role": "Executive Associate Athletic Director/Human Resources & Finance Administration",
+        "email": "lderango@niu.edu",
+        "phone": "(815) 753-1494"
+      },
+      {
+        "name": "Chris Barker",
+        "role": "Executive Associate Athletic Director/Chief Revenue Officer (Sport Admin: WBB)",
+        "email": "cbarker1@niu.edu",
+        "phone": "(815) 753-1295"
+      },
+      {
+        "name": "TJ Feuerbach",
+        "role": "Senior Associate Athletic Director/Senior Director of Advancement",
+        "email": "tfeuerbach@niu.edu",
+        "phone": "(815) 753-9494"
+      },
+      {
+        "name": "Matt Gonzalez",
+        "role": "Senior Associate Athletic Director/Facilities and Events (Sport Admin: VB, XC, T&F)",
+        "email": "mgonzalez12@niu.edu",
+        "phone": "(815) 753-9590"
+      },
+      {
+        "name": "Randi Napientek",
+        "role": "Senior Associate Athletics Director/Director of SAASS (Sport Admin: SB)",
+        "email": "randi@niu.edu",
+        "phone": "(815) 753-9182"
+      },
+      {
+        "name": "Ryan Sedevie",
+        "role": "Senior Associate Athletics Director/Collegiate Advancement & External Affairs (Sport Admin: MGOLF, MSOC, WGOLF)",
+        "email": "rsedevie@niu.edu",
+        "phone": "(815) 753-0639"
+      },
+      {
+        "name": "Joe Kelch",
+        "role": "Associate Head Coach/Recruiting Coordinator",
+        "email": "jkelch@niu.edu"
+      },
+      {
+        "name": "Calvin Peacock",
+        "role": "Assistant Coach",
+        "email": "cpeacock@niu.edu"
+      },
+      {
+        "name": "John-Michael Hughes",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Jacob Kurtz",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Sean Smith",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Charlie Wallrapp",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Devin Whitelow",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "E.C. Hill",
+        "role": "Assistant Coach",
+        "email": "ehill1@niu.edu"
+      },
+      {
+        "name": "Brittney Patrick",
+        "role": "Assistant Coach",
+        "email": "bpatrick@niu.edu"
+      },
+      {
+        "name": "Mark Schwitzgable",
+        "role": "Assistant Coach",
+        "email": "mschwitzgable@niu.edu"
+      },
+      {
+        "name": "Leah Earnest",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Ty  Battle",
+        "role": "Director of Operations/Assistant Coach",
+        "email": "tbattle@niu.edu"
+      },
+      {
+        "name": "Juan Carrillo",
+        "role": "Head Coach (Cross Country)/Assistant Coach (Track and Field)",
+        "email": "jcarrillojimenez@niu.edu"
+      },
+      {
+        "name": "Rob Harley",
+        "role": "Interim Head Coach",
+        "email": ""
+      },
+      {
+        "name": "Tony  Petersen",
+        "role": "Offensive Coordinator / Quarterbacks",
+        "email": ""
+      },
+      {
+        "name": "Quinn Sanders",
+        "role": "Co-Offensive Coordinator / Wide Receivers",
+        "email": ""
+      },
+      {
+        "name": "Ty Boles",
+        "role": "Assistant Coach / Running Backs",
+        "email": ""
+      },
+      {
+        "name": "Joseph Hawkins",
+        "role": "Assistant Coach / Tight Ends",
+        "email": ""
+      },
+      {
+        "name": "Matt White",
+        "role": "Assistant Coach / Offensive Line",
+        "email": ""
+      },
+      {
+        "name": "Brayden Patton",
+        "role": "Assistant Coach / Asst. Offensive Line",
+        "email": ""
+      },
+      {
+        "name": "Justin Robinson",
+        "role": "Assistant Coach / Defensive Tackles",
+        "email": ""
+      },
+      {
+        "name": "Chris West",
+        "role": "Assistant Coach / Defensive Ends",
+        "email": ""
+      },
+      {
+        "name": "Cory Connolly",
+        "role": "Special Teams Coordinator / Linebackers",
+        "email": ""
+      },
+      {
+        "name": "DJ Bland",
+        "role": "Assistant Coach / Cornerbacks/Pass Defense Coordinator",
+        "email": ""
+      },
+      {
+        "name": "Kai Ross",
+        "role": "Assistant Coach / Safeties",
+        "email": ""
+      },
+      {
+        "name": "Dan Wolfe",
+        "role": "Assistant Athletic Director - Football Operations",
+        "email": "dwolfe@niu.edu"
+      },
+      {
+        "name": "Angelo Sebastiano",
+        "role": "Director of Video & Creative Media",
+        "email": "asebastiano1@niu.edu"
+      },
+      {
+        "name": "Andy Wang",
+        "role": "General Manager",
+        "email": "awang@niu.edu"
+      },
+      {
+        "name": "Jake Manning",
+        "role": "Assistant Director of Football Operations",
+        "email": ""
+      },
+      {
+        "name": "Chris Weiss",
+        "role": "Assistant Coach",
+        "email": "cweiss@niu.edu",
+        "phone": "(815) 753-1871"
+      },
+      {
+        "name": "Michael  Regula",
+        "role": "Assistant Coach",
+        "email": "mregula@niu.edu"
+      },
+      {
+        "name": "Nick Roman",
+        "role": "Assistant Coach",
+        "email": "nroman@niu.edu"
+      },
+      {
+        "name": "Tomas Hazi Pollacchi",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Luke Aspinall-Stanton",
+        "role": "Assistant Coach",
+        "email": "jaspinallstanton@niu.edu"
+      },
+      {
+        "name": "Gabi McAlpine",
+        "role": "Assistant Coach",
+        "email": "gmcalpine1@niu.edu"
+      },
+      {
+        "name": "Brie Pasquale",
+        "role": "Assistant Coach",
+        "email": "bpasquale@niu.edu"
+      },
+      {
+        "name": "Mayya  Gorbunova",
+        "role": "Graduate Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Iker  Dellien Velasco",
+        "role": "Student Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Iker Gaztambide Arrastia",
+        "role": "Student Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Irene  Artigas",
+        "role": "Graduate Assistant",
+        "email": ""
+      },
+      {
+        "name": "Connie Teaberry",
+        "role": "Director of Track and Field and Cross Country",
+        "email": "cteaberry@niu.edu",
+        "phone": "(815) 753-0571"
+      },
+      {
+        "name": "Janaysia Byrd",
+        "role": "Assistant Coach",
+        "email": ""
+      },
+      {
+        "name": "Stefani Vasileva",
+        "role": "Graduate Assistant",
+        "email": "svasileva@niu.edu"
+      },
+      {
+        "name": "Ross Kessler",
+        "role": "Assistant Coach/General Manager",
+        "email": "r.kessler@niu.edu",
+        "phone": "(815) 753-1295"
+      },
+      {
+        "name": "Morgan Sherwin",
+        "role": "Assistant Coach/Director of Operations",
+        "email": "msherwin1@niu.edu"
+      },
+      {
+        "name": "Kyle Springer",
+        "role": "Associate Head Coach",
+        "email": "kspringer1@niu.edu"
+      },
+      {
+        "name": "McGwire Midkiff",
+        "role": "Assistant Coach",
+        "email": "mmidkiff@niu.edu"
+      },
+      {
+        "name": "Ryan McGinn",
+        "role": "Associate AD / Associate Director of SAASS (FB, XC)",
+        "email": "rmcginn@niu.edu",
+        "phone": "(815) 753-6375"
+      },
+      {
+        "name": "Christopher Ilsley",
+        "role": "Assistant Director (WREST, GYM)",
+        "email": "cilsley1@niu.edu",
+        "phone": "(815) 753-1654"
+      },
+      {
+        "name": "Kelly  Loughman",
+        "role": "Assistant Director (VB, SB)",
+        "email": "kloughman@niu.edu",
+        "phone": "(815) 753-2706"
+      },
+      {
+        "name": "Eric  Erato",
+        "role": "Athletic Academic Coordinator (WBB, MTEN, WTEN, MSOC)",
+        "email": "eerato1@niu.edu",
+        "phone": "(815) 753-1105"
+      },
+      {
+        "name": "Juan Navarro",
+        "role": "Athletic Academic Coordinator (BASE, WGOLF, MGOLF, WSOC)",
+        "email": "jnavarro4@niu.edu",
+        "phone": "(815) 753-0170"
+      },
+      {
+        "name": "Avery Carnahan",
+        "role": "Graduate Assistant",
+        "email": "acarnahan@niu.edu"
+      },
+      {
+        "name": "Shyann  Beach",
+        "role": "Director of Athletics Counseling",
+        "email": "sbeach1@niu.edu",
+        "phone": "(815) 753-1206"
+      },
+      {
+        "name": "Elizabeth Harrison",
+        "role": "Associate Athletic Director, Athletic Business Office",
+        "email": "bchilton@niu.edu",
+        "phone": "(815) 753-9543"
+      },
+      {
+        "name": "Lisa Shover",
+        "role": "Assistant Athletic Director, Athletic Business Office",
+        "email": "lshover@niu.edu",
+        "phone": "(815) 753-1472"
+      },
+      {
+        "name": "Juli Huston",
+        "role": "Assistant Athletic Director, Athletic Business Office/Student-Athlete Insurance",
+        "email": "jhuston@niu.edu",
+        "phone": "(815) 753-1295"
+      },
+      {
+        "name": "Jeremy Reid",
+        "role": "Associate Athletic Director (MBB, MSOC, WSOC, XC/T&F)",
+        "email": "jreid1@niu.edu",
+        "phone": "(815) 753-9539"
+      },
+      {
+        "name": "Dalton Ray",
+        "role": "Assistant Athletic Director (FB, GYM, MTEN, WTEN)",
+        "email": "dray4@niu.edu"
+      },
+      {
+        "name": "Mike  Haase",
+        "role": "Associate Athletics Communications Director (FB, WBB, M GOLF, BASE)",
+        "email": "mhaase@niu.edu",
+        "phone": "(815) 753-9538"
+      },
+      {
+        "name": "Linnea Kangas",
+        "role": "Assistant Athletics Communications Director (VB, WR, SB, WGOLF)",
+        "email": "lkangas@niu.edu"
+      },
+      {
+        "name": "Scott Foelske",
+        "role": "Assistant Athletic Director, Compliance",
+        "email": "sfoelske1@niu.edu",
+        "phone": "(815) 753-8290"
+      },
+      {
+        "name": "Natalie Shaffer",
+        "role": "Assistant Director, Compliance",
+        "email": "nshaffer1@niu.edu"
+      },
+      {
+        "name": "Nicole DeRango",
+        "role": "Administrative Assistant/Eligibility Coordinator",
+        "email": "nderango@niu.edu",
+        "phone": "(815) 753-9510"
+      },
+      {
+        "name": "Mike Kunigonis",
+        "role": "Associate Athletic Director/Development & Strategic Initiatives",
+        "email": "mkunigonis@niu.edu",
+        "phone": "(815) 753-2225"
+      },
+      {
+        "name": "Zack Prater",
+        "role": "Assistant Athletic Director/Development",
+        "email": "zprater2@niu.edu",
+        "phone": "(815) 753-0161"
+      },
+      {
+        "name": "Clifford Bottigliero",
+        "role": "Director of Premium Sales",
+        "email": "cliffordb@niu.edu",
+        "phone": "(815) 753-1292"
+      },
+      {
+        "name": "Susie Nordstrom",
+        "role": "Program Coordinator",
+        "email": "snordstrom@niu.edu",
+        "phone": "(815) 753-1923"
+      },
+      {
+        "name": "Paige Shinberg",
+        "role": "Associate Athletic Director, Brand and Equipment Management",
+        "email": "pshinberg1@niu.edu"
+      },
+      {
+        "name": "Liam Trost",
+        "role": "Assistant Director of Sports Equipment (Football)",
+        "email": "ltrost@niu.edu"
+      },
+      {
+        "name": "Jacob Cuda",
+        "role": "Assistant Director of Sports Equipment (Convo)",
+        "email": "jcuda@niu.edu"
+      },
+      {
+        "name": "Dustin Davis",
+        "role": "Assistant Athletic Director, Retail Management",
+        "email": "ddavis@niu.edu"
+      },
+      {
+        "name": "Justin Peck",
+        "role": "Assistant Director of Sports Equipment",
+        "email": "jpeck@niu.edu"
+      },
+      {
+        "name": "Alex Cain",
+        "role": "Associate Athletic Director/Director of Convocation Center",
+        "email": "acain1@niu.edu"
+      },
+      {
+        "name": "Jori McCullough",
+        "role": "Senior Event Coordinator",
+        "email": "jorim@niu.edu",
+        "phone": "(815) 752-6810"
+      },
+      {
+        "name": "Jen Parker",
+        "role": "Program Assistant - Event Coordinator",
+        "email": "jparker33@niu.edu",
+        "phone": "(815) 752-6818"
+      },
+      {
+        "name": "Alec Robbins",
+        "role": "Auditorium Technical Director",
+        "email": "arobbins1@niu.edu",
+        "phone": "(815) 752-6831"
+      },
+      {
+        "name": "Josh Pethoud",
+        "role": "Sports Facilities Manager",
+        "email": "jpethoud@niu.edu"
+      },
+      {
+        "name": "Rhonda Watts",
+        "role": "Associate Athletic Director of Sports Performance",
+        "email": "rwatts4@niu.edu",
+        "phone": "(815) 753-0399"
+      },
+      {
+        "name": "Juney  Barnett",
+        "role": "Director of Sports Performance - Football",
+        "email": "jbarnett@niu.edu",
+        "phone": "(815) 753-1295"
+      },
+      {
+        "name": "Chris Hightower",
+        "role": "Associate Director/Sports Performance - Football",
+        "email": "chightower2@niu.edu"
+      },
+      {
+        "name": "John  Ghibellini",
+        "role": "Assistant Director/Olympic Sports Performance",
+        "email": "jghibellini@niu.edu"
+      },
+      {
+        "name": "Matt Mowad",
+        "role": "Assistant Director/Olympic Sports Performance",
+        "email": "mmowad@niu.edu"
+      },
+      {
+        "name": "Steven Soltysiak",
+        "role": "Assistant Director/Olympic Sports Performance",
+        "email": "ssoltysiak@niu.edu"
+      },
+      {
+        "name": "Briana Tallitsch",
+        "role": "Assistant Athletic Director of Ticket Operations",
+        "email": "bcaldwell1@niu.edu",
+        "phone": "(815) 752-6868"
+      },
+      {
+        "name": "Sean Haywood",
+        "role": "Ticket Sales & Operations Associate",
+        "email": "shaywood2@niu.edu"
+      },
+      {
+        "name": "Dan Bieritz",
+        "role": "General Manager",
+        "email": "dbieritz@huskiesas.com",
+        "phone": "(630) 649-3525"
+      }
+    ],
+    "assistants": [
+      "John Cheney",
+      "Courtney Vinson",
+      "Lisa DeRango",
+      "Chris Barker",
+      "TJ Feuerbach",
+      "Matt Gonzalez",
+      "Randi Napientek",
+      "Ryan Sedevie",
+      "Joe Kelch",
+      "Calvin Peacock",
+      "John-Michael Hughes",
+      "Jacob Kurtz",
+      "Sean Smith",
+      "Charlie Wallrapp",
+      "Devin Whitelow",
+      "E.C. Hill",
+      "Brittney Patrick",
+      "Mark Schwitzgable",
+      "Leah Earnest",
+      "Ty  Battle",
+      "Juan Carrillo",
+      "Ty Boles",
+      "Joseph Hawkins",
+      "Matt White",
+      "Brayden Patton",
+      "Justin Robinson",
+      "Chris West",
+      "DJ Bland",
+      "Kai Ross",
+      "Dan Wolfe",
+      "Jake Manning",
+      "Chris Weiss",
+      "Michael  Regula",
+      "Nick Roman",
+      "Tomas Hazi Pollacchi",
+      "Luke Aspinall-Stanton",
+      "Gabi McAlpine",
+      "Brie Pasquale",
+      "Mayya  Gorbunova",
+      "Iker  Dellien Velasco",
+      "Iker Gaztambide Arrastia",
+      "Irene  Artigas",
+      "Janaysia Byrd",
+      "Stefani Vasileva",
+      "Ross Kessler",
+      "Morgan Sherwin",
+      "Kyle Springer",
+      "McGwire Midkiff",
+      "Ryan McGinn",
+      "Christopher Ilsley",
+      "Kelly  Loughman",
+      "Avery Carnahan",
+      "Elizabeth Harrison",
+      "Lisa Shover",
+      "Juli Huston",
+      "Jeremy Reid",
+      "Dalton Ray",
+      "Mike  Haase",
+      "Linnea Kangas",
+      "Scott Foelske",
+      "Natalie Shaffer",
+      "Nicole DeRango",
+      "Mike Kunigonis",
+      "Zack Prater",
+      "Paige Shinberg",
+      "Liam Trost",
+      "Jacob Cuda",
+      "Dustin Davis",
+      "Justin Peck",
+      "Alex Cain",
+      "Jen Parker",
+      "Rhonda Watts",
+      "Chris Hightower",
+      "John  Ghibellini",
+      "Matt Mowad",
+      "Steven Soltysiak",
+      "Briana Tallitsch",
+      "Sean Haywood"
+    ],
+    "email": "athleticdirector@niu.edu",
+    "phone": "(815) 753-9473",
     "athleticsUrl": "https://niuhuskies.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -19866,7 +23956,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -19930,9 +24020,45 @@ export const SEED_COACHES: Coach[] = [
     "conference": "MAC",
     "state": "MI",
     "headCoach": "Gavin Walker",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Dustin Yoder",
+        "role": "Staff",
+        "email": "dustin.yoder@wmich.edu"
+      },
+      {
+        "name": "Bobby Horodyski",
+        "role": "Staff",
+        "email": "robert.horodyski@wmich.edu"
+      },
+      {
+        "name": "Cam Clark",
+        "role": "Staff",
+        "email": "cameron.clark@wmich.edu"
+      },
+      {
+        "name": "Lucas Monroe",
+        "role": "Staff",
+        "email": "lucas.monroe@wmich.edu"
+      },
+      {
+        "name": "Adam Howard",
+        "role": "Staff",
+        "email": "adam.m.howard@wmich.edu"
+      },
+      {
+        "name": "Max Elder",
+        "role": "(269) 387-3099",
+        "email": "max.elder@wmich.edu"
+      },
+      {
+        "name": "Rob Low",
+        "role": "(269) 387-4122",
+        "email": "robert.low@wmich.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "dustin.yoder@wmich.edu",
     "athleticsUrl": "https://wmubroncos.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -19947,7 +24073,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -20153,9 +24279,15 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "NY",
     "headCoach": "James Murphy",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Al Boatright",
+        "role": "Staff",
+        "email": "alfonso.boatrightii@liu.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "alfonso.boatrightii@liu.edu",
     "athleticsUrl": "https://liuathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20170,7 +24302,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -20180,9 +24312,24 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "CT",
     "headCoach": "Bryce Morris",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Michael Piper",
+        "role": "Assistant Athletic Director for Sports Performance (Football, Men’s Basketball, Women’s Basketball)",
+        "email": "piper@ccsu.edu",
+        "phone": "(860) 832-3082"
+      },
+      {
+        "name": "Jeremy Brown",
+        "role": "Director of Basketball Operations and Analytics",
+        "email": "jerbrown132@gmail.com"
+      }
+    ],
+    "assistants": [
+      "Michael Piper"
+    ],
+    "email": "piper@ccsu.edu",
+    "phone": "(860) 832-3082",
     "athleticsUrl": "https://ccsubluedevils.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20197,7 +24344,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -20234,9 +24381,40 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "NY",
     "headCoach": "Brian Smith",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Dwan McMillan",
+        "role": "(718) 390-3206",
+        "email": "dwan.mcmillan@wagner.edu"
+      },
+      {
+        "name": "Kyle Smyth",
+        "role": "(718) 390-3206",
+        "email": "kyle.smyth@wagner.edu"
+      },
+      {
+        "name": "Corey Fisher",
+        "role": "(718) 390-3206",
+        "email": "anthony.fisher@wagner.edu"
+      },
+      {
+        "name": "Ty Goode",
+        "role": "(718) 390-3206",
+        "email": "tyquawn.goode@wagner.edu"
+      },
+      {
+        "name": "Malcolm Pope",
+        "role": "(718) 390-3206",
+        "email": "malcolm.pope@wagner.edu"
+      },
+      {
+        "name": "Lucas Cotronakis",
+        "role": "(718) 390-3206",
+        "email": "lucas.cotronakis@wagner.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "dwan.mcmillan@wagner.edu",
     "athleticsUrl": "https://wagnerathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20251,7 +24429,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -20288,9 +24466,34 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "TX",
     "headCoach": "Ronald Wright",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Claire Cruz",
+        "role": "Assistant Director of Athletic Communications (MBB, WBB, FB, TF/XC, VB)",
+        "email": "clarisa.cruz@utrgv.edu"
+      },
+      {
+        "name": "Chris Seroka",
+        "role": "Head Strength & Conditioning Coach (MBB, MGO, WGO)",
+        "email": "christopher.seroka@utrgv.edu"
+      },
+      {
+        "name": "John Jones",
+        "role": "Director of Basketball Operations",
+        "email": "john.jones@utrgv.edu",
+        "phone": "956-665-5117"
+      },
+      {
+        "name": "Ronnie Cantu",
+        "role": "Director of Basketball Operations",
+        "email": "veronika.cantu01@utrgv.edu"
+      }
+    ],
+    "assistants": [
+      "Claire Cruz"
+    ],
+    "email": "clarisa.cruz@utrgv.edu",
+    "phone": "956-665-5117",
     "athleticsUrl": "https://utrgvathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20305,7 +24508,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -20315,9 +24518,50 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "UT",
     "headCoach": "Malik Evans",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Jon Judkins",
+        "role": "435-652-7781",
+        "email": "jon.judkins@utahtech.edu"
+      },
+      {
+        "name": "Jake  Schroeder",
+        "role": "435-652-7998",
+        "email": "jake.schroeder@utahtech.edu"
+      },
+      {
+        "name": "Anthony Morris",
+        "role": "435-652-7999",
+        "email": "anthony.morris@utahtech.edu"
+      },
+      {
+        "name": "Brock Staheli",
+        "role": "435-652-7500",
+        "email": "brock.staheli@utahtech.edu"
+      },
+      {
+        "name": "Zach Carey",
+        "role": "435-251-3288",
+        "email": "zach.carey@utahtech.edu"
+      },
+      {
+        "name": "Craig Timmons",
+        "role": "435-879-4277",
+        "email": "craig.timmons@utahtech.edu"
+      },
+      {
+        "name": "Ron  Chamberlain",
+        "role": "435-251-3293",
+        "email": "ronald.chamberlain@imail.org"
+      },
+      {
+        "name": "Lucy Sorenson",
+        "role": "Staff",
+        "email": "lucy.sorenson@utahtech.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "jon.judkins@utahtech.edu",
     "athleticsUrl": "https://utahtechtrailblazers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20332,7 +24576,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -20363,15 +24607,31 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "d1-327",
+    "id": "d2-331",
     "school": "Florida A&M",
-    "division": "NCAA D1",
+    "division": "NCAA D2",
     "conference": "Independent",
     "state": "FL",
-    "headCoach": "Damon Hernandez",
-    "staff": [],
+    "headCoach": "Leon Robinson",
+    "staff": [
+      {
+        "name": "Jarrod Lazarus",
+        "role": "Staff",
+        "email": "jarrod.lazarus@famu.edu"
+      },
+      {
+        "name": "Rob Lewis",
+        "role": "Staff",
+        "email": "rob.lewis@famu.edu"
+      },
+      {
+        "name": "Sebastian Aguilar",
+        "role": "Staff",
+        "email": "sebastian.aguilar@famu.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "jarrod.lazarus@famu.edu",
     "athleticsUrl": "https://famuathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20383,22 +24643,43 @@ export const SEED_COACHES: Coach[] = [
       "PF",
       "C"
     ],
-    "scholarshipLevel": "Full",
+    "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
-    "id": "d1-328",
+    "id": "d2-330",
     "school": "Bethune-Cookman",
-    "division": "NCAA D1",
+    "division": "NCAA D2",
     "conference": "Independent",
     "state": "FL",
-    "headCoach": "Stephen Watson",
-    "staff": [],
+    "headCoach": "Damon Long",
+    "staff": [
+      {
+        "name": "Patrick Eberhart",
+        "role": "Staff",
+        "email": "eberhartp@cookman.edu"
+      },
+      {
+        "name": "Billy Garrett",
+        "role": "Staff",
+        "email": "garrettw@cookman.edu"
+      },
+      {
+        "name": "Richard Grant",
+        "role": "Staff",
+        "email": "grantr@cookman.edu"
+      },
+      {
+        "name": "Ambrose Mosley",
+        "role": "Staff",
+        "email": "mosleyam@cookman.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "eberhartp@cookman.edu",
     "athleticsUrl": "https://bcuathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20410,10 +24691,10 @@ export const SEED_COACHES: Coach[] = [
       "PF",
       "C"
     ],
-    "scholarshipLevel": "Full",
+    "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -20444,6 +24725,44 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
+    "id": "d2-350",
+    "school": "Arkansas-Pine Bluff",
+    "division": "NCAA D2",
+    "conference": "Independent",
+    "state": "AR",
+    "headCoach": "Oscar Morales",
+    "staff": [
+      {
+        "name": "Solomon  Bozeman",
+        "role": "(870)575-8657",
+        "email": "bozemane@uapb.edu"
+      },
+      {
+        "name": "Jeremiah  Bozeman",
+        "role": "(870) 575-8659",
+        "email": "bozemanj@uapb.edu"
+      }
+    ],
+    "assistants": [],
+    "email": "bozemane@uapb.edu",
+    "athleticsUrl": "https://uapblionsroar.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Partial",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "",
+    "region": "Southeast"
+  },
+  {
     "id": "d1-330",
     "school": "Edward Waters",
     "division": "NCAA D1",
@@ -20467,7 +24786,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -20494,7 +24813,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -20504,9 +24823,396 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "NC",
     "headCoach": "Keith Miller",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Dr. Louis \"Skip\" Perkins",
+        "role": "Director of Athletics",
+        "email": "athletics@nccu.edu",
+        "phone": "(919) 530-7057"
+      },
+      {
+        "name": "Etienne Thomas",
+        "role": "Deputy Athletics Director for Internal Affairs/SWA",
+        "email": "ehthomas@nccu.edu",
+        "phone": "(919) 530-6721"
+      },
+      {
+        "name": "Maurice Williams",
+        "role": "Deputy Athletics Director for External Affairs",
+        "email": "maurice.williams@nccu.edu",
+        "phone": "(919) 530-7054"
+      },
+      {
+        "name": "Dezmond Johnson",
+        "role": "Senior Associate Athletics Director for Compliance & Student Affairs",
+        "email": "dezmond.johnson@nccu.edu",
+        "phone": "(919) 530-6802"
+      },
+      {
+        "name": "D. Curtis Lawson",
+        "role": "Associate Athletics Director/Director of Tennis/Head Coach, Men's Tennis",
+        "email": "admin@dclconsulting.com",
+        "phone": "(919) 530-5127"
+      },
+      {
+        "name": "Kwadjo Steele",
+        "role": "Associate Athletics Director for Student-Athlete Support",
+        "email": "ksteele9@nccu.edu",
+        "phone": "(919) 530-6759"
+      },
+      {
+        "name": "George Smith",
+        "role": "Facilities & Operations Management",
+        "email": "gsmith@nccu.edu",
+        "phone": "(919) 530-5126"
+      },
+      {
+        "name": "April  Visser",
+        "role": "Compliance Coordinator",
+        "email": "avisser@nccu.edu",
+        "phone": "(919) 530-6725"
+      },
+      {
+        "name": "Tim Carlton",
+        "role": "Assistant Facilities Manager",
+        "email": "tcarlto4@nccu.edu",
+        "phone": "(919) 530-5124"
+      },
+      {
+        "name": "Trevon Spence",
+        "role": "Facilities & Operations Assistant",
+        "email": "tspenc16@nccu.edu"
+      },
+      {
+        "name": "Dr. Jeanine Smallwood",
+        "role": "Director of Business & Auxiliary Services",
+        "email": "ajcollins@nccu.edu",
+        "phone": "(919) 530-6941"
+      },
+      {
+        "name": "Anita Parker",
+        "role": "Donor Relations Coordinator",
+        "email": "aparker@nccu.edu",
+        "phone": "(919) 530-6197"
+      },
+      {
+        "name": "Kayla Waugh",
+        "role": "Director of Marketing and Fan Engagement",
+        "email": "kwrigh87@nccu.edu",
+        "phone": "(919) 530-6723"
+      },
+      {
+        "name": "Amanda  Gillis",
+        "role": "General Manager of Corporate Partnerships",
+        "email": "amanda@nccusportsproperties.com",
+        "phone": "(919) 530-7186"
+      },
+      {
+        "name": "Tiler Dixon",
+        "role": "Manager of Sales",
+        "email": "tiler@nccusportsproperties.com",
+        "phone": "(984) 400-8418"
+      },
+      {
+        "name": "Jason Beaulieu",
+        "role": "Strength & Conditioning Coach",
+        "email": "jason.beaulieu@nccu.edu",
+        "phone": "(919) 530-6199"
+      },
+      {
+        "name": "Demario Johnson Jr.",
+        "role": "Strength and Conditioning Coach",
+        "email": "djohn191@nccu.edu",
+        "phone": "(919) 530-6199"
+      },
+      {
+        "name": "Dr. Thomas Stallworth II",
+        "role": "Head Strength & Conditioning Coach, Football",
+        "email": "tstallw1@nccu.edu",
+        "phone": "(919) 530-6199"
+      },
+      {
+        "name": "Anthony Hibbert",
+        "role": "Director of Sports Performance",
+        "email": "ahibber1@nccu.edu"
+      },
+      {
+        "name": "Maurice D. Williams",
+        "role": "Deputy Athletics Director for External Affairs (FB)",
+        "email": "maurice.williams@nccu.edu",
+        "phone": "(919) 530-7054"
+      },
+      {
+        "name": "Amanda Scott",
+        "role": "Assistant Sports Information Director (MBB, M/W TEN, M/W T&F)",
+        "email": "ascot125@nccu.edu",
+        "phone": "(919) 530-6892"
+      },
+      {
+        "name": "Anthony Jeffries",
+        "role": "Assistant Sports Information Director (VB, WBB, SB, M/W GOLF, M/W XC)",
+        "email": "ajeffr11@nccu.edu",
+        "phone": "(919) 530-6017"
+      },
+      {
+        "name": "Lonnie Jones",
+        "role": "Video Production Coordinator",
+        "email": "ljone111@nccu.edu",
+        "phone": "(919) 530-6906"
+      },
+      {
+        "name": "Dr. Chyna McQueen",
+        "role": "Preparing to SOAR Program Coordinator",
+        "email": "cmcquee1@nccu.edu"
+      },
+      {
+        "name": "Michael Robinson",
+        "role": "Director of University Ticket Operations",
+        "email": "mrobins3@nccu.edu",
+        "phone": "(919) 530-6530"
+      },
+      {
+        "name": "Nick Lansing",
+        "role": "Assistant Ticket Manager",
+        "email": "nlansing@nccu.edu",
+        "phone": "(919) 530-7755"
+      },
+      {
+        "name": "Reggie Sharp",
+        "role": "Assistant Coach, Men's Basketball",
+        "email": "rosharp@nccu.edu",
+        "phone": "(919) 530-6858"
+      },
+      {
+        "name": "Nigel Thomas",
+        "role": "Assistant Coach, Men's Basketball",
+        "email": "nthomas44@nccu.edu",
+        "phone": "(919) 530-6053"
+      },
+      {
+        "name": "Wes Pifer",
+        "role": "Assistant Coach, Men's Basketball",
+        "email": "wpifer@nccu.edu",
+        "phone": "(919) 530-7059"
+      },
+      {
+        "name": "Robert Burlingham",
+        "role": "Assistant Coach/Director of Player Personnel, Men's Basketball",
+        "email": "rburling@nccu.edu",
+        "phone": "(919) 530-6012"
+      },
+      {
+        "name": "Chris Barnette",
+        "role": "Assistant Head Coach, Football (Offensive Coordinator)",
+        "email": "cbarne77@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Tommy Thigpen",
+        "role": "Assistant Coach, Football (Defensive Coordinator/Safeties)",
+        "email": "thigp10@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Charles Bankins",
+        "role": "Assistant Coach, Football (Special Teams Coordinator/Running Backs)",
+        "email": "cbankins@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Elijah Coleman",
+        "role": "Assistant Coach, Football (Recruiting Coordinator/Cornerbacks)",
+        "email": "ecolem15@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Claude Clayborne",
+        "role": "Assistant Coach, Football (Linebackers)",
+        "email": "cclaybo2@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Tony Spencer",
+        "role": "Assistant Coach, Football (Tight Ends)",
+        "email": "aspenc42@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Erik Highsmith",
+        "role": "Assistant Coach, Football (Wide Receivers)",
+        "email": "ehighsm3@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Tim Cross",
+        "role": "Assistant Coach, Football (Defensive Line)",
+        "email": "tcross7@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Davius Richard",
+        "role": "Assistant Coach, Football (Quarterbacks)",
+        "email": "dricha77@nccu.edu"
+      },
+      {
+        "name": "Grayson Reed",
+        "role": "Assistant Coach, Football (Offensive Line)",
+        "email": "greed8@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Jennifer King",
+        "role": "Offensive Analyst, Football",
+        "email": "jking48@nccu.edu"
+      },
+      {
+        "name": "Kris Matthews",
+        "role": "Director of Player Personal, Football",
+        "email": "nccufbrecruiting@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Omar Beasley",
+        "role": "Director of Speed Development, Football",
+        "email": "nccufbrecruiting@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Ethan Fame",
+        "role": "General Manager, Football",
+        "email": "efame@nccu.edu"
+      },
+      {
+        "name": "Sydney Jordan",
+        "role": "Director of Operations, Football",
+        "email": "sjorda33@nccu.edu",
+        "phone": "(919) 530-5431"
+      },
+      {
+        "name": "Jeremy Andrews",
+        "role": "Video Coordinator, Football",
+        "email": "jandrew5@nccu.edu",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Adrian \"Motion\" Powell",
+        "role": "Head Equipment Manager, Football",
+        "email": "apowel14@nccu.edu"
+      },
+      {
+        "name": "Billy Ruffin",
+        "role": "Equipment Manager, Football",
+        "email": "",
+        "phone": "(919) 530-5315"
+      },
+      {
+        "name": "Kyrin Walker",
+        "role": "Assistant Coach, Softball",
+        "email": "kwalk136@nccu.edu"
+      },
+      {
+        "name": "Aniyah Jackson",
+        "role": "Graduate Assistant Coach, Softball",
+        "email": ""
+      },
+      {
+        "name": "John McLean IV",
+        "role": "Assistant Coach, Men's Tennis",
+        "email": "tennispro48@hotmail.com",
+        "phone": "(919) 530-5127"
+      },
+      {
+        "name": "Rachelle Starreveld",
+        "role": "Graduate Assistant Coach, Women's Tennis",
+        "email": "rstarrev@eagles.nccu.edu"
+      },
+      {
+        "name": "Fabrienne Swepson",
+        "role": "Director of Track & Field/Cross Country",
+        "email": "fswepson@nccu.edu",
+        "phone": "(919) 530-6867"
+      },
+      {
+        "name": "Marino Drake",
+        "role": "Assistant Coach, Track & Field - Jumps",
+        "email": "mdrake@nccu.edu",
+        "phone": "(919) 530-6867"
+      },
+      {
+        "name": "Reggie Barnes",
+        "role": "Assistant Coach, Track & Field - Sprints/Hurdles",
+        "email": "rbarne41@nccu.edu"
+      },
+      {
+        "name": "Curtis Pittman",
+        "role": "Assistant Coach, Track & Field/Cross Country - Distance",
+        "email": "cpittm22@nccu.edu",
+        "phone": "(919) 530-6712"
+      },
+      {
+        "name": "Kamille Patrick",
+        "role": "Assistant Coach, Volleyball",
+        "email": "kpatri11@nccu.edu"
+      },
+      {
+        "name": "Brandi Wright",
+        "role": "Varsity Graduate Assistant/Coach, Cheerleading",
+        "email": ""
+      },
+      {
+        "name": "Ja'Zona Spates",
+        "role": "Junior Varsity Graduate Assistant/Coach, Cheerleading",
+        "email": ""
+      },
+      {
+        "name": "Nakhiya Shearin",
+        "role": "Graduate Assistant, Cheerleading",
+        "email": ""
+      },
+      {
+        "name": "KeVaun Richardson",
+        "role": "Varsity Assistant Coach, Cheerleading",
+        "email": ""
+      }
+    ],
+    "assistants": [
+      "Dezmond Johnson",
+      "D. Curtis Lawson",
+      "Kwadjo Steele",
+      "Tim Carlton",
+      "Trevon Spence",
+      "Amanda Scott",
+      "Anthony Jeffries",
+      "Nick Lansing",
+      "Reggie Sharp",
+      "Nigel Thomas",
+      "Wes Pifer",
+      "Robert Burlingham",
+      "Chris Barnette",
+      "Tommy Thigpen",
+      "Charles Bankins",
+      "Elijah Coleman",
+      "Claude Clayborne",
+      "Tony Spencer",
+      "Erik Highsmith",
+      "Tim Cross",
+      "Davius Richard",
+      "Grayson Reed",
+      "Kyrin Walker",
+      "Aniyah Jackson",
+      "John McLean IV",
+      "Rachelle Starreveld",
+      "Marino Drake",
+      "Reggie Barnes",
+      "Curtis Pittman",
+      "Kamille Patrick",
+      "Brandi Wright",
+      "Ja'Zona Spates",
+      "Nakhiya Shearin",
+      "KeVaun Richardson"
+    ],
+    "email": "athletics@nccu.edu",
+    "phone": "(919) 530-7057",
     "athleticsUrl": "https://nccueaglepride.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20521,7 +25227,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -20531,9 +25237,45 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "MA",
     "headCoach": "Ian Edwards",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Contact Us",
+        "role": "Staff",
+        "email": "rec-sports@stonehill.edu"
+      },
+      {
+        "name": "Chris Kraus",
+        "role": "(508) 565-1385",
+        "email": "ckraus@stonehill.edu"
+      },
+      {
+        "name": "Evan Conti",
+        "role": "Staff",
+        "email": "econti@stonehill.edu"
+      },
+      {
+        "name": "Mike  Larkin",
+        "role": "Staff",
+        "email": "mlarkin2@stonehill.edu"
+      },
+      {
+        "name": "Taurus Samuels",
+        "role": "Staff",
+        "email": "tsamuels@stonehill.edu"
+      },
+      {
+        "name": "Barry Darling",
+        "role": "(508) 565-1143",
+        "email": "bdarling@stonehill.edu"
+      },
+      {
+        "name": "John Erickson",
+        "role": "Staff",
+        "email": "jerickson2@students.stonehill.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "rec-sports@stonehill.edu",
     "athleticsUrl": "https://stonehillskyhawks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20548,7 +25290,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -20579,165 +25321,90 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
+    "id": "d2-152",
+    "school": "Texas A&M Commerce",
+    "division": "NCAA D2",
+    "conference": "Lone Star",
+    "state": "TX",
+    "headCoach": "Anthony Jackson",
+    "staff": [
+      {
+        "name": "Jaret von Rosenberg",
+        "role": "(903) 886-5552",
+        "email": "trey.conrod@etamu.edu"
+      },
+      {
+        "name": "Coleman Furst",
+        "role": "(903) 468-3078",
+        "email": "coleman.furst@etamu.edu"
+      },
+      {
+        "name": "A.J. Holland",
+        "role": "(903) 468-3078",
+        "email": "aj.holland@etamu.edu"
+      },
+      {
+        "name": "Trey Conrod",
+        "role": "(903) 468-3078",
+        "email": "trey.conrod@etamu.edu"
+      },
+      {
+        "name": "Jared Kortsen",
+        "role": "(903) 468-3078",
+        "email": "jared.kortsen@etamu.edu"
+      },
+      {
+        "name": "Clif Carroll",
+        "role": "(903) 468-3078",
+        "email": "clifton.carroll@etamu.edu"
+      }
+    ],
+    "assistants": [],
+    "email": "trey.conrod@etamu.edu",
+    "athleticsUrl": "https://lionathletics.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Partial",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "",
+    "region": "Southwest"
+  },
+  {
     "id": "d1-335",
     "school": "Queens",
     "division": "NCAA D1",
     "conference": "Independent",
     "state": "NC",
     "headCoach": "Michael Torres",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://queensknights.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-336",
-    "school": "Kennesaw State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "GA",
-    "headCoach": "Cole Jones",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://ksuowls.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-337",
-    "school": "Bellarmine",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "KY",
-    "headCoach": "Troy Gonzalez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://goknights.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-338",
-    "school": "North Alabama",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "AL",
-    "headCoach": "Samuel Chavez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://roarlions.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-339",
-    "school": "Central Arkansas",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "AR",
-    "headCoach": "Ryan Flores",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://ucasports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-340",
-    "school": "Austin Peay",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TN",
-    "headCoach": "Mason Thomas",
     "staff": [
       {
-        "name": "FMBA",
-        "role": "Associate Head Coach",
-        "email": "hamiltonrk@apsu.edu"
+        "name": "Matt Collier",
+        "role": "(718) 997-2776",
+        "email": "matthew.collier@qc.cuny.edu"
       },
       {
-        "name": "DU 195",
-        "role": "Associate Director of Sports Performance(MBB, Dance)",
-        "email": "tysonb@apsu.edu"
+        "name": "Cesar Osses",
+        "role": "(718) 997-2776",
+        "email": "cesar.osses@qc.cuny.edu"
+      },
+      {
+        "name": "Jonathan Blount",
+        "role": "(718) 997-2776",
+        "email": "jonathan.blount@qc.cuny.edu"
       }
     ],
-    "assistants": [
-      "FMBA",
-      "DU 195"
-    ],
-    "email": "hamiltonrk@apsu.edu",
-    "athleticsUrl": "https://letsgopeay.com",
+    "assistants": [],
+    "email": "matthew.collier@qc.cuny.edu",
+    "athleticsUrl": "https://queensknights.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -20753,33 +25420,6 @@ export const SEED_COACHES: Coach[] = [
     "favorited": false,
     "notes": "",
     "region": "Southeast"
-  },
-  {
-    "id": "d1-341",
-    "school": "Lindenwood",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "MO",
-    "headCoach": "Mark Nelson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://lindenwoodlions.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
   },
   {
     "id": "d1-342",
@@ -20809,335 +25449,42 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d1-343",
-    "school": "Tarleton State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Troy Richardson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://tarletonsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-344",
-    "school": "Cal Baptist",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "CA",
-    "headCoach": "Paul Torres",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://golancers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d1-345",
-    "school": "Utah Valley",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "UT",
-    "headCoach": "James Parker",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gouvu.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d1-346",
-    "school": "Idaho",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "ID",
-    "headCoach": "Kenny Ward",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://govandals.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d1-347",
-    "school": "Idaho State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "ID",
-    "headCoach": "Samuel Turner",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://isubengals.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d1-348",
-    "school": "Portland State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "OR",
-    "headCoach": "John Williams",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://govikings.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d1-349",
-    "school": "Weber State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "UT",
-    "headCoach": "Xavier Gutierrez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://weberstatesports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d1-350",
-    "school": "Montana",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "MT",
-    "headCoach": "Vince Patel",
+    "id": "d2-21",
+    "school": "Southern Indiana",
+    "division": "NCAA D2",
+    "conference": "GLVC",
+    "state": "IN",
+    "headCoach": "Kevin Ramos",
     "staff": [
       {
-        "name": "Chris Cobb",
-        "role": "Associate Head Coach",
-        "email": "chris.cobb@mso.umt.edu"
+        "name": "Stan Gouard",
+        "role": "812-465-1639",
+        "email": "sgouard@usi.edu"
       },
       {
-        "name": "Jay Flores",
-        "role": "Assistant Coach",
-        "email": "jay.flores@mso.umt.edu"
+        "name": "Stefan King",
+        "role": "Staff",
+        "email": "sxking@usi.edu"
       },
       {
-        "name": "Rachi Wortham",
-        "role": "Assistant Coach",
-        "email": "rachi.wortham@mso.umt.edu"
+        "name": "Doug Novsek",
+        "role": "Staff",
+        "email": "dnovsek1@usi.edu"
       },
       {
-        "name": "Ryan Frazer",
-        "role": "Assistant Coach",
-        "email": "ryan.frazer@mso.umt.edu"
+        "name": "Kevin Missouri",
+        "role": "Staff",
+        "email": "kmissouri@usi.edu"
       },
       {
-        "name": "Andrew Berrier",
-        "role": "Director of Performance and Nutrition (MBB)",
-        "email": ""
+        "name": "Dylan Ingram",
+        "role": "Staff",
+        "email": "dingram@eagles.usi.edu"
       }
     ],
-    "assistants": [
-      "Chris Cobb",
-      "Jay Flores",
-      "Rachi Wortham",
-      "Ryan Frazer"
-    ],
-    "email": "chris.cobb@mso.umt.edu",
-    "athleticsUrl": "https://gogriz.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d1-351",
-    "school": "Montana State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "MT",
-    "headCoach": "Marcus Green",
-    "staff": [
-      {
-        "name": "Zach Payne",
-        "role": "Associate Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Sam  Scholl",
-        "role": "Associate Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Xavier Bishop",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Shamrock Campbell",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Kenny Love",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "John Sauer",
-        "role": "Strength & Conditioning Coach - Olympic Sports Director",
-        "email": "john.sauer@msubobcats.com",
-        "phone": "406.994.7076"
-      },
-      {
-        "name": "Caitlyn Jordan",
-        "role": "Academic Coordinator/Student-Athlete Affairs",
-        "email": "caitlyn.jordan@msubobcats.com",
-        "phone": "406.994.2614"
-      }
-    ],
-    "assistants": [
-      "Zach Payne",
-      "Sam  Scholl",
-      "Xavier Bishop",
-      "Shamrock Campbell",
-      "Kenny Love"
-    ],
-    "email": "john.sauer@msubobcats.com",
-    "phone": "406.994.7076",
-    "athleticsUrl": "https://msubobcats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d1-352",
-    "school": "Eastern Washington",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "WA",
-    "headCoach": "Chad Collins",
-    "staff": [],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://goeags.com",
+    "email": "sgouard@usi.edu",
+    "athleticsUrl": "https://usiscreamingeagles.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -21148,1999 +25495,11 @@ export const SEED_COACHES: Coach[] = [
       "PF",
       "C"
     ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d1-353",
-    "school": "Sacramento State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "CA",
-    "headCoach": "Ronald Watson",
-    "staff": [
-      {
-        "name": "Dr. Nathan Cochran",
-        "role": "Director of Athletics",
-        "email": "cochrann@hssu.edu"
-      },
-      {
-        "name": "Brittany Stewart",
-        "role": "Assistant Athletic Director for Wellness & Programming/Senior Women's Administrator",
-        "email": "stewartb@hssu.edu",
-        "phone": "(314) 340-5011"
-      },
-      {
-        "name": "Kyle Goessler",
-        "role": "Sports Information Director",
-        "email": "goesslek@hssu.edu",
-        "phone": "(314) 340-3572"
-      },
-      {
-        "name": "Ryan Vander Wielen",
-        "role": "Coordinator of Compliance and Eligibility",
-        "email": "wielenr@hssu.edu",
-        "phone": "314-261-7585"
-      },
-      {
-        "name": "Matthew Smith",
-        "role": "Assistant Men's Basketball Coach / Game Day Coordinator",
-        "email": "smithm@hssu.edu",
-        "phone": "314-340-5906"
-      },
-      {
-        "name": "Mario De La Fuente",
-        "role": "Student Manager",
-        "email": ""
-      },
-      {
-        "name": "Mora  Orloff",
-        "role": "Student Manager",
-        "email": ""
-      },
-      {
-        "name": "Ana Bernardo",
-        "role": "Student Manager",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Brittany Stewart",
-      "Matthew Smith"
-    ],
-    "email": "cochrann@hssu.edu",
-    "phone": "(314) 340-5011",
-    "athleticsUrl": "https://hornetsathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d1-354",
-    "school": "Northern Colorado",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "CO",
-    "headCoach": "Reggie Ward",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://uncbears.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d1-355",
-    "school": "Youngstown State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "OH",
-    "headCoach": "Brandon Parker",
-    "staff": [
-      {
-        "name": "Dwaine Osborne",
-        "role": "Associate Men's Basketball Head Coach",
-        "email": "jdosborne@ysu.edu"
-      },
-      {
-        "name": "Evan Faulkner",
-        "role": "Director of Operations for Men's Basketball",
-        "email": "ebfaulkner@ysu.edu"
-      }
-    ],
-    "assistants": [
-      "Dwaine Osborne"
-    ],
-    "email": "jdosborne@ysu.edu",
-    "athleticsUrl": "https://ysusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
+    "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
     "region": "Midwest"
-  },
-  {
-    "id": "d1-356",
-    "school": "Robert Morris",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "PA",
-    "headCoach": "Wyatt Scott",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://rmucolonials.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
-    "id": "d1-357",
-    "school": "Denver",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "CO",
-    "headCoach": "Andre Allen",
-    "staff": [
-      {
-        "name": "Spenser Bland",
-        "role": "Associate Head Coach",
-        "email": "spenser.bland@du.edu"
-      },
-      {
-        "name": "Kyle Heikkinen",
-        "role": "Assistant Coach",
-        "email": "kyle.heikkinen@du.edu"
-      },
-      {
-        "name": "Cory Dixon",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Scott Gauthier",
-        "role": "Director of Basketball Operations",
-        "email": "scott.l.gauthier@du.edu"
-      },
-      {
-        "name": "Nihilo  Ibarra",
-        "role": "Assistant Coach, Skill Instruction and Recruiting",
-        "email": "nihilo.ibarra@du.edu"
-      }
-    ],
-    "assistants": [
-      "Spenser Bland",
-      "Kyle Heikkinen",
-      "Cory Dixon",
-      "Nihilo  Ibarra"
-    ],
-    "email": "spenser.bland@du.edu",
-    "athleticsUrl": "https://denverpioneers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d1-358",
-    "school": "North Dakota",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "ND",
-    "headCoach": "Kaleb Long",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://fightinghawks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d1-359",
-    "school": "North Dakota State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "ND",
-    "headCoach": "Timothy Scott",
-    "staff": [
-      {
-        "name": "Luke Strege",
-        "role": "Associate Head Coach",
-        "email": "luke.strege@ndsu.edu",
-        "phone": "(701) 231-6172"
-      },
-      {
-        "name": "Spencer Wilker ('19)",
-        "role": "Assistant Coach",
-        "email": "spencer.wilker@ndsu.edu",
-        "phone": "(701) 231-6172"
-      },
-      {
-        "name": "Terrance McGee",
-        "role": "Assistant Coach",
-        "email": "terrance.mcgee@ndsu.edu"
-      },
-      {
-        "name": "Camron Greer ('24)",
-        "role": "Assistant Coach",
-        "email": "camron.greer@ndsu.edu",
-        "phone": "(701) 231-6172"
-      },
-      {
-        "name": "James Buchanan",
-        "role": "Assistant Coach - Video & Analytics",
-        "email": "james.t.buchanan@ndsu.edu"
-      },
-      {
-        "name": "Jason Miller",
-        "role": "Director of Athletic Performance - Olympic Sports",
-        "email": "jason.s.miller@ndsu.edu",
-        "phone": "(701) 231-6423"
-      },
-      {
-        "name": "Wes Offerman",
-        "role": "Director of Creative Communications & Strategy",
-        "email": "wes.offerman@ndsu.edu",
-        "phone": "(701) 446-7788"
-      },
-      {
-        "name": "Logan Dosch",
-        "role": "Director of Player Experience",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Luke Strege",
-      "Spencer Wilker ('19)",
-      "Terrance McGee",
-      "Camron Greer ('24)",
-      "James Buchanan"
-    ],
-    "email": "luke.strege@ndsu.edu",
-    "phone": "(701) 231-6172",
-    "athleticsUrl": "https://gobison.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d1-360",
-    "school": "South Dakota",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "SD",
-    "headCoach": "William Davis",
-    "staff": [
-      {
-        "name": "Matt Murken",
-        "role": "Staff",
-        "email": "matthew.murken@usd.edu"
-      },
-      {
-        "name": "Triston Simpson",
-        "role": "Staff",
-        "email": "triston.simpson@usd.edu"
-      },
-      {
-        "name": "Joe White",
-        "role": "Staff",
-        "email": "joe.white@usd.edu"
-      },
-      {
-        "name": "Jovan Coleman",
-        "role": "Staff",
-        "email": "jovan.coleman@usd.edu"
-      },
-      {
-        "name": "Dhruv Mehrotra",
-        "role": "Staff",
-        "email": "dhruv.mehrotra@usd.edu"
-      },
-      {
-        "name": "Landon Smith",
-        "role": "701-388-6265",
-        "email": "landon.smith@usd.edu"
-      },
-      {
-        "name": "Colby Keegan",
-        "role": "Staff",
-        "email": "colby.keegan@usd.edu"
-      },
-      {
-        "name": "Bryan Plenge",
-        "role": "Staff",
-        "email": "bryan.plenge@usd.edu"
-      },
-      {
-        "name": "Tanner Peterson, LPC",
-        "role": "Staff",
-        "email": "tanner.peterson@usd.edu"
-      },
-      {
-        "name": "Ethan Erdman",
-        "role": "Staff",
-        "email": "ethan.erdman@usd.edu"
-      },
-      {
-        "name": "Becky Jensen",
-        "role": "Staff",
-        "email": "rebecca.jensen@usd.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "matthew.murken@usd.edu",
-    "athleticsUrl": "https://goYotes.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d1-361",
-    "school": "South Dakota State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "SD",
-    "headCoach": "Samuel Castillo",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gojacks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d1-362",
-    "school": "Oral Roberts",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "OK",
-    "headCoach": "Jamal Morales",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://orugoldeneagles.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-363",
-    "school": "Kansas City",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "MO",
-    "headCoach": "Trevor Hill",
-    "staff": [
-      {
-        "name": "Mike Rohn",
-        "role": "Associate Head Coach",
-        "email": ""
-      },
-      {
-        "name": "David Cason",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Brandon Burgette",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Will Turgeon",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Sean Foley",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Logan Kingsbury",
-        "role": "Graduate Assistant/Video Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Baxter Brown",
-        "role": "Student Manager",
-        "email": ""
-      },
-      {
-        "name": "Keith Garnett MS, ATC, LAT, NASM-PES, CES",
-        "role": "Assistant Athletics Director for Sports Medicine",
-        "email": "kgarnett@umkc.edu",
-        "phone": "816-235-1735"
-      },
-      {
-        "name": "Jerod Fox",
-        "role": "Assistant Athletics Director for Strategic Communications (MBB, MSOC, WSOC, SB)",
-        "email": "jerodfox@mail.umkc.edu",
-        "phone": "316-249-2846"
-      }
-    ],
-    "assistants": [
-      "Mike Rohn",
-      "David Cason",
-      "Brandon Burgette",
-      "Will Turgeon",
-      "Sean Foley",
-      "Logan Kingsbury",
-      "Keith Garnett MS, ATC, LAT, NASM-PES, CES",
-      "Jerod Fox"
-    ],
-    "email": "kgarnett@umkc.edu",
-    "phone": "816-235-1735",
-    "athleticsUrl": "https://kcroos.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d1-364",
-    "school": "St. Thomas",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "MN",
-    "headCoach": "Gary Walker",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://tommiesports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d1-365",
-    "school": "Abilene Christian",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Kaleb Thompson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://acuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-366",
-    "school": "Grand Canyon",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "AZ",
-    "headCoach": "Thomas Diaz",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gcathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-367",
-    "school": "Seattle U",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "WA",
-    "headCoach": "Quincy Gray",
-    "staff": [
-      {
-        "name": "Grant Leep",
-        "role": "Associate Head Coach",
-        "email": "gleep@seattleu.edu"
-      },
-      {
-        "name": "D'Marques Tyson",
-        "role": "Assistant Coach",
-        "email": "dtyson@seattleu.edu"
-      },
-      {
-        "name": "Steven Shpreyregin",
-        "role": "Assistant Coach",
-        "email": "sshpreyregin@seattleu.edu"
-      },
-      {
-        "name": "Colin Rardin",
-        "role": "Assistant Coach",
-        "email": "crardin@seattleu.edu"
-      },
-      {
-        "name": "Bryce Douglas",
-        "role": "Assistant Coach",
-        "email": "bdouglas@seattleu.edu"
-      },
-      {
-        "name": "Nicholas Andrews",
-        "role": "Director of Basketball Operations",
-        "email": "andrewsnicho@seattleu.edu"
-      },
-      {
-        "name": "Patrick Mulligan",
-        "role": "Director of Player Personnel",
-        "email": "mulligap@seattleu.edu"
-      },
-      {
-        "name": "Thomas Moore",
-        "role": "Video Coordinator",
-        "email": "tmoore3@seattleu.edu"
-      },
-      {
-        "name": "David Elliott",
-        "role": "Associate Head Coach",
-        "email": "delliott@seattleu.edu"
-      },
-      {
-        "name": "Jason Pruitt",
-        "role": "Associate Head Coach",
-        "email": "jpruitt@seattleu.edu"
-      },
-      {
-        "name": "Katelyn Cole",
-        "role": "Assistant Coach",
-        "email": "kcole6@seattleu.edu"
-      },
-      {
-        "name": "Devon Lewis",
-        "role": "Assistant Coach",
-        "email": "dlewis2@seattleu.edu"
-      },
-      {
-        "name": "Sarah Finney",
-        "role": "Senior Associate Athletic Director, External Relations (Men's Basketball)/SWA",
-        "email": "finneysa@seattleu.edu"
-      },
-      {
-        "name": "Kevin Bravo",
-        "role": "Associate Director of Sports Medicine (Men's Basketball, Women's Golf)",
-        "email": "kbravo1@seattleu.edu"
-      }
-    ],
-    "assistants": [
-      "Grant Leep",
-      "D'Marques Tyson",
-      "Steven Shpreyregin",
-      "Colin Rardin",
-      "Bryce Douglas",
-      "David Elliott",
-      "Jason Pruitt",
-      "Katelyn Cole",
-      "Devon Lewis",
-      "Sarah Finney",
-      "Kevin Bravo"
-    ],
-    "email": "gleep@seattleu.edu",
-    "athleticsUrl": "https://goseattleu.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d1-368",
-    "school": "Stephen F. Austin",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "John Sanchez",
-    "staff": [
-      {
-        "name": "Jimmy Smith",
-        "role": "Associate Head Coach",
-        "email": "james.smith@sfasu.edu"
-      },
-      {
-        "name": "Jovan Austin",
-        "role": "Assistant Coach",
-        "email": "jovan.austin@sfasu.edu"
-      },
-      {
-        "name": "Payne Andrus",
-        "role": "Assistant Coach",
-        "email": "payne.andrus@sfasu.edu"
-      },
-      {
-        "name": "Trajan Wesley",
-        "role": "Assistant Coach",
-        "email": "trajan.wesley@sfasu.edu"
-      },
-      {
-        "name": "Luke Stuart",
-        "role": "Director of Operations",
-        "email": "luke.stuart@sfasu.edu"
-      },
-      {
-        "name": "Braedyn Dawes",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Jimmy Smith",
-      "Jovan Austin",
-      "Payne Andrus",
-      "Trajan Wesley",
-      "Braedyn Dawes"
-    ],
-    "email": "james.smith@sfasu.edu",
-    "athleticsUrl": "https://sfajacks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-369",
-    "school": "Lamar",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Justin Brown",
-    "staff": [
-      {
-        "name": "Tyler Kelly",
-        "role": "Staff",
-        "email": "tkelly17@lamar.edu"
-      },
-      {
-        "name": "Myo Baxter-Bell",
-        "role": "Staff",
-        "email": "mbaxterbell@lamar.edu"
-      },
-      {
-        "name": "Tyler Slick",
-        "role": "Staff",
-        "email": "tslick@lamar.edu"
-      },
-      {
-        "name": "Austin St. Cyr",
-        "role": "409-880-7427",
-        "email": "astcyr@lamar.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "tkelly17@lamar.edu",
-    "athleticsUrl": "https://lamarcardinals.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-370",
-    "school": "Texas A&M-CC",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Anthony Williams",
-    "staff": [
-      {
-        "name": "Contact Us",
-        "role": "Staff",
-        "email": "islandersathletics@gmail.com"
-      },
-      {
-        "name": "Jim Shaw",
-        "role": "Staff",
-        "email": "mensbasketball@tamucc.edu"
-      },
-      {
-        "name": "Ralph Davis",
-        "role": "Staff",
-        "email": "ralph.davis@tamucc.edu"
-      },
-      {
-        "name": "Terrence Rencher",
-        "role": "Staff",
-        "email": "terrence.rencher@tamucc.edu"
-      },
-      {
-        "name": "Dylan Johnson",
-        "role": "Staff",
-        "email": "dylan.johnson@tamucc.edu"
-      },
-      {
-        "name": "Johnathan Bell",
-        "role": "Staff",
-        "email": "jonathan.finister-bell@tamucc.edu"
-      },
-      {
-        "name": "Robert Edwards",
-        "role": "Staff",
-        "email": "robert.edwards@tamucc.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "islandersathletics@gmail.com",
-    "athleticsUrl": "https://goislanders.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-371",
-    "school": "Houston Christian",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Mark Sanders",
-    "staff": [
-      {
-        "name": "Andy Hill",
-        "role": "Associate Head Coach",
-        "email": "ahill1@uw.edu"
-      },
-      {
-        "name": "Quincy Pondexter",
-        "role": "Assistant Coach",
-        "email": "qpond20@uw.edu"
-      },
-      {
-        "name": "DeAndre Haynes",
-        "role": "Assistant Coach",
-        "email": "drehayne@uw.edu"
-      },
-      {
-        "name": "Charles Klask",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Abdul Gaddy",
-        "role": "Assistant Coach",
-        "email": "gaddy253@uw.edu"
-      },
-      {
-        "name": "Jenna Moser",
-        "role": "Director of Men's Basketball Operations",
-        "email": "jenmoser@uw.edu"
-      },
-      {
-        "name": "Mark Mitchell",
-        "role": "Director of Athletic Development & Performance",
-        "email": "mmitch37@uw.edu"
-      },
-      {
-        "name": "Matt Suguitan",
-        "role": "Video & Analytics Coordinator",
-        "email": "mattsugs@uw.edu"
-      },
-      {
-        "name": "Jake Graff",
-        "role": "Equipment Manager",
-        "email": "jgraff9@uw.edu"
-      },
-      {
-        "name": "Lizzy Harman",
-        "role": "Associate Director of Learning Resources",
-        "email": "eharman@uw.edu"
-      },
-      {
-        "name": "Mitch Praxl",
-        "role": "Assistant Director of Digital Strategy",
-        "email": "mpraxl@uw.edu",
-        "phone": "(662) 816-9914"
-      }
-    ],
-    "assistants": [
-      "Andy Hill",
-      "Quincy Pondexter",
-      "DeAndre Haynes",
-      "Charles Klask",
-      "Abdul Gaddy",
-      "Lizzy Harman",
-      "Mitch Praxl"
-    ],
-    "email": "ahill1@uw.edu",
-    "phone": "(662) 816-9914",
-    "athleticsUrl": "https://gohuskies.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-372",
-    "school": "Incarnate Word",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Brian Gonzalez",
-    "staff": [
-      {
-        "name": "J.R. Pulido",
-        "role": "Interim Athletic Director- Sport Admin (FB, MBB, T&F/XC, Baseball, Swim & Dive)",
-        "email": "uiwathletics@uiwtx.edu",
-        "phone": "210-283-6328"
-      },
-      {
-        "name": "Sal Cervantes",
-        "role": "Interim Deputy Athletic Director for Student Well-Being- Sport Admin (M/W Tennis, M/W Golf, M/W Fencing, Artistic Swim, WBB)",
-        "email": "scervan1@uiwtx.edu",
-        "phone": "210-283-6481"
-      },
-      {
-        "name": "Matthew Carson",
-        "role": "Senior Associate Athletic Director for Development",
-        "email": "micarson@uiwtx.edu"
-      },
-      {
-        "name": "Tony Dollison",
-        "role": "Associate Director of Athletics/Compliance",
-        "email": "dollison@uiwtx.edu",
-        "phone": "210-283-6381"
-      },
-      {
-        "name": "Kristen Bates",
-        "role": "Associate Athletic Director for Academic Advising / Senior Woman Administrator (SWA)- Sport Admin (WSB, VB, MW SOC)",
-        "email": "kbates@uiwtx.edu",
-        "phone": "210-283-6338"
-      },
-      {
-        "name": "Jhoilinn Cole",
-        "role": "Athletics - Program Manager",
-        "email": "jjcole@uiwtx.edu"
-      },
-      {
-        "name": "Dominique  Guerra",
-        "role": "Athletics - Administrative Coordinator",
-        "email": "uiwathletics@uiwtx.edu",
-        "phone": "210-829-2722"
-      },
-      {
-        "name": "Christian Reyes",
-        "role": "Associate Head Coach",
-        "email": "reyescos@uiwtx.edu"
-      },
-      {
-        "name": "Chance Medina",
-        "role": "Director of Player Development/Camp Coordinator",
-        "email": "cardinalbaseball@gmail.com"
-      },
-      {
-        "name": "Alexander Cosse",
-        "role": "Director of Men's Basketball Sports Performance",
-        "email": "cosse@uiwtx.edu"
-      },
-      {
-        "name": "Quentin Holder",
-        "role": "Men's Basketball Assistant Coach",
-        "email": "qholder@student.uiwtx.edu"
-      },
-      {
-        "name": "Dave Wojcik",
-        "role": "Men's Basketball Associate Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Michael Valdes",
-        "role": "Assistant Director Office of Communications and Brand Marketing",
-        "email": "mavalde8@uiwtx.edu"
-      },
-      {
-        "name": "Isabella  Sanchez",
-        "role": "Athletics External Relations Manager",
-        "email": "athmarketing@uiwtx.edu"
-      },
-      {
-        "name": "Gume Guevara",
-        "role": "Marketing and Fan Engagement Graduate Assistant",
-        "email": "athmarketing@uiwtx.edu"
-      },
-      {
-        "name": "Caleb Lochner",
-        "role": "Athletics Broadcast Coordinator",
-        "email": "lochner@uiwtx.edu"
-      },
-      {
-        "name": "Brandon  Richard",
-        "role": "Broadcasting Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Oleksandr Karpenko",
-        "role": "Athletics Business Coordinator",
-        "email": "karpenko@uiwtx.edu"
-      },
-      {
-        "name": "Ryleigh  Mata",
-        "role": "Athletics Business Operations Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Samantha  Martinez",
-        "role": "Director of Compliance",
-        "email": "samart17@uiwtx.edu",
-        "phone": "210-805-1215"
-      },
-      {
-        "name": "Clay Cunningham",
-        "role": "Athletics Communications Coordinator (Football, M&W Cross Country, Women's Soccer, Men's Basketball, M&W Fencing, Softball, M&W Track & Field, M&W Tennis)",
-        "email": "cjcunni2@uiwtx.edu"
-      },
-      {
-        "name": "Amanda Ramirez",
-        "role": "General Manager of Corporate Sponsorships",
-        "email": "aramirez@peaksportsmgmt.com",
-        "phone": "956-266-9935"
-      },
-      {
-        "name": "Hope Eoff",
-        "role": "Director of Athletic Facilities and Operations",
-        "email": "eoff@uiwtx.edu"
-      },
-      {
-        "name": "Emily Linder",
-        "role": "Athletics Operations and Facilities Coordinator",
-        "email": "linder@uiwtx.edu"
-      },
-      {
-        "name": "Carolina Geyer",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Ben Olson",
-        "role": "Defensive Coordinator / Linebackers",
-        "email": "bjolson@uiwtx.edu"
-      },
-      {
-        "name": "Justin Bane",
-        "role": "Offensive Coordinator / Quarterbacks",
-        "email": ""
-      },
-      {
-        "name": "Willis White",
-        "role": "Assistant Head Coach / Wide Receivers",
-        "email": "wlwhite@uiwtx.edu"
-      },
-      {
-        "name": "Nick Young",
-        "role": "Offensive Line / Run Game Coordinator",
-        "email": "njyoung@uiwtx.edu"
-      },
-      {
-        "name": "Ashaad Mabry",
-        "role": "Defensive Line / Run Game Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Darrin Walls",
-        "role": "Cornerbacks / Pass Game Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Cole  McDowell",
-        "role": "Tight Ends / Recruiting Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Adrian  Duncan",
-        "role": "Co-Special Teams Coordinator / Running Backs",
-        "email": ""
-      },
-      {
-        "name": "John  Scifers",
-        "role": "Co-Special Teams Coordinator / Video Coordinator",
-        "email": "scifers@uiwtx.edu"
-      },
-      {
-        "name": "Cody Dunn",
-        "role": "General Manager",
-        "email": ""
-      },
-      {
-        "name": "Dalton Meyer",
-        "role": "Director of Player Personnel",
-        "email": ""
-      },
-      {
-        "name": "Reagan  Longoria",
-        "role": "Director of On-Campus Recruiting / Assistant to the Head Coach",
-        "email": "rmlongo1@student.uiwtx.edu"
-      },
-      {
-        "name": "Diego Martinez",
-        "role": "Head Equipment Manager",
-        "email": ""
-      },
-      {
-        "name": "Tom Gilson",
-        "role": "Head Strength & Conditioning",
-        "email": ""
-      },
-      {
-        "name": "Ashaad  Mabry",
-        "role": "Defensive line / Run game coordinator",
-        "email": ""
-      },
-      {
-        "name": "Cole McDowell",
-        "role": "Tight ends / Recruiting coordinator",
-        "email": ""
-      },
-      {
-        "name": "Adrian Duncan",
-        "role": "Co-special teams coordinator/ Running backs",
-        "email": ""
-      },
-      {
-        "name": "Jaxson Crawford",
-        "role": "Defensive Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Mason Williams",
-        "role": "Offensive Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Peter Chavez",
-        "role": "Assistant Strength and Conditioning Coach",
-        "email": ""
-      },
-      {
-        "name": "Tommy Jasso",
-        "role": "Strength and conditioning graduate assistant",
-        "email": ""
-      },
-      {
-        "name": "Luis Moreno",
-        "role": "Strength and conditioning graduate assistant",
-        "email": ""
-      },
-      {
-        "name": "Alex Bludworth",
-        "role": "Strength and conditioning graduate assistant",
-        "email": ""
-      },
-      {
-        "name": "Yusuff  Ojebode",
-        "role": "Men's Soccer Graduate Assistant",
-        "email": "yojebode@student.uiwtx.edu"
-      },
-      {
-        "name": "Victoria Ramirez",
-        "role": "Associate Head Women's Soccer Coach",
-        "email": "vmramire@uiwtx.edu"
-      },
-      {
-        "name": "Cole Hansen",
-        "role": "Women's Soccer Graduate Assistant",
-        "email": "cohansen@student.uiwtx.edu"
-      },
-      {
-        "name": "Dr. Jerry Salazar",
-        "role": "Assistant Athletics Director of Sports Medicine (Cheer & Dance, Swimming, Diving, Artistic Swim)",
-        "email": "jssalaza@uiwtx.edu",
-        "phone": "210-829-3826"
-      },
-      {
-        "name": "Dr. Phillip Van Dyke",
-        "role": "Director of Sports Residency",
-        "email": "vandyke@uiwtx.edu"
-      },
-      {
-        "name": "Charles Kenward",
-        "role": "Assistant Strength and Conditioning Coach",
-        "email": "kenward@uiwtx.edu"
-      },
-      {
-        "name": "Mack Simpson",
-        "role": "Assistant Strength and Conditioning Coach",
-        "email": "mssimpso@student.uiwtx.edu"
-      },
-      {
-        "name": "Alexander Bludworth",
-        "role": "Strength and Conditioning Graduate Assistant",
-        "email": "bludwort@student.uiwtx.edu"
-      },
-      {
-        "name": "Sean  Nicosia",
-        "role": "Strength and Conditioning Graduate Assistant",
-        "email": "nicosia@student.uiwtx.edu"
-      },
-      {
-        "name": "Thomas Gilson Jr",
-        "role": "Head Strength & Conditioning Coach",
-        "email": "gilson@uiwtx.edu"
-      },
-      {
-        "name": "Elyssa  Barrientos",
-        "role": "Student Athlete Development Coordinator",
-        "email": "enbarrie@uiwtx.edu"
-      },
-      {
-        "name": "Dr. Donald Walker",
-        "role": "Associate Head Coach",
-        "email": "dowalke1@uiwtx.edu"
-      },
-      {
-        "name": "Jonas Andersson",
-        "role": "Head Men's Tennis Coach/ Associate Director of Operations",
-        "email": "janderss@uiwtx.edu",
-        "phone": "210-283-5006"
-      },
-      {
-        "name": "John Newman",
-        "role": "Director of Men's Tennis Operations",
-        "email": "newman@uiwtx.edu",
-        "phone": "210-283-5006"
-      },
-      {
-        "name": "Lucas  Landaluce",
-        "role": "Men's Tennis Assistant Coach",
-        "email": "llandalu@student.uiwtx.edu"
-      },
-      {
-        "name": "Martin Millos",
-        "role": "Graduate Assistant",
-        "email": "millosig@student.uiwtx.edu"
-      },
-      {
-        "name": "Marcus Gutierrez",
-        "role": "Coordinator of Ticket Operations",
-        "email": "tickets@uiwtx.edu"
-      },
-      {
-        "name": "Sean  Black",
-        "role": "Director of Ticket Sales & Service",
-        "email": "sablack@uiwtx.edu",
-        "phone": "210-879-6665"
-      },
-      {
-        "name": "Rosemary DuPree",
-        "role": "Associate Head Coach - Short sprints (100 and 200)",
-        "email": "rdupree@uiwtx.edu",
-        "phone": "210-832-5650"
-      },
-      {
-        "name": "MaLik  Burns",
-        "role": "Assistant Coach - Throws Coach/Recruiting Coordinator",
-        "email": "mtburns@uiwtx.edu",
-        "phone": "(318) 225-0607"
-      },
-      {
-        "name": "Rachel  Williams",
-        "role": "Assistant Coach / Recruiting Coordinator",
-        "email": "rewilli4@uiwtx.edu",
-        "phone": "520-210-2035"
-      },
-      {
-        "name": "Malia Viernes",
-        "role": "Graduate Assistant",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Matthew Carson",
-      "Tony Dollison",
-      "Kristen Bates",
-      "Christian Reyes",
-      "Quentin Holder",
-      "Dave Wojcik",
-      "Michael Valdes",
-      "Gume Guevara",
-      "Brandon  Richard",
-      "Carolina Geyer",
-      "Willis White",
-      "Reagan  Longoria",
-      "Jaxson Crawford",
-      "Mason Williams",
-      "Peter Chavez",
-      "Tommy Jasso",
-      "Luis Moreno",
-      "Alex Bludworth",
-      "Yusuff  Ojebode",
-      "Victoria Ramirez",
-      "Cole Hansen",
-      "Dr. Jerry Salazar",
-      "Charles Kenward",
-      "Mack Simpson",
-      "Alexander Bludworth",
-      "Sean  Nicosia",
-      "Dr. Donald Walker",
-      "Jonas Andersson",
-      "Lucas  Landaluce",
-      "Martin Millos",
-      "Rosemary DuPree",
-      "MaLik  Burns",
-      "Rachel  Williams",
-      "Malia Viernes"
-    ],
-    "email": "uiwathletics@uiwtx.edu",
-    "phone": "210-283-6328",
-    "athleticsUrl": "https://uiwcardinals.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-373",
-    "school": "McNeese",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "LA",
-    "headCoach": "Cody Moore",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://mcneesecowboys.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-374",
-    "school": "Nicholls",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "LA",
-    "headCoach": "Malcolm Castillo",
-    "staff": [
-      {
-        "name": "Delanie Authement",
-        "role": "(985) 448-4286",
-        "email": "delanie.authement@nicholls.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "delanie.authement@nicholls.edu",
-    "athleticsUrl": "https://geauxcolonels.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-375",
-    "school": "Northwestern State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "LA",
-    "headCoach": "Keith Anderson",
-    "staff": [
-      {
-        "name": "JasonSPugh",
-        "role": "Associate Athletic Director for Media Relations",
-        "email": "pughj@nsula.edu",
-        "phone": "318-357-6467"
-      }
-    ],
-    "assistants": [
-      "JasonSPugh"
-    ],
-    "email": "pughj@nsula.edu",
-    "phone": "318-357-6467",
-    "athleticsUrl": "https://nsudemons.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-376",
-    "school": "SE Louisiana",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "LA",
-    "headCoach": "Chad Turner",
-    "staff": [
-      {
-        "name": "549-3773\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t549-3773",
-        "role": "Associate Director of Athletic Communications (MBB, SOC, BVB)",
-        "email": "natalie.kelly@southeastern.edu"
-      }
-    ],
-    "assistants": [
-      "549-3773\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t549-3773"
-    ],
-    "email": "natalie.kelly@southeastern.edu",
-    "athleticsUrl": "https://lionsports.net",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-377",
-    "school": "UT Arlington",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Kaleb Baker",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://mavsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-378",
-    "school": "Sam Houston",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Gary Jackson",
-    "staff": [
-      {
-        "name": "Anthony  Fobb",
-        "role": "Assistant Coach",
-        "email": "amf126@shsu.edu"
-      },
-      {
-        "name": "Angres Thorpe",
-        "role": "Assistant Coach",
-        "email": "amt174@shsu.edu"
-      },
-      {
-        "name": "Jake White",
-        "role": "Assistant Coach",
-        "email": "jsw071@shsu.edu"
-      },
-      {
-        "name": "Joe Kuligoski",
-        "role": "Assistant Coach",
-        "email": "jdk054@shsu.edu"
-      },
-      {
-        "name": "Luke Pluymen",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Tyler Habermehl",
-        "role": "Director of Basketball Operations",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Anthony  Fobb",
-      "Angres Thorpe",
-      "Jake White",
-      "Joe Kuligoski",
-      "Luke Pluymen"
-    ],
-    "email": "amf126@shsu.edu",
-    "athleticsUrl": "https://gobearkats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-379",
-    "school": "New Mexico State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "NM",
-    "headCoach": "Brandon Mendoza",
-    "staff": [
-      {
-        "name": "Jason Hooten",
-        "role": "(575) 646-1447",
-        "email": "beckv@nmsu.edu"
-      },
-      {
-        "name": "Preston Laird",
-        "role": "Staff",
-        "email": "plaird31@nmsu.edu"
-      },
-      {
-        "name": "Brandon Barnes",
-        "role": "Staff",
-        "email": "bbarnes5@nmsu.edu"
-      },
-      {
-        "name": "Isaiah Brooks-Sena",
-        "role": "Staff",
-        "email": "ibs42@nmsu.edu"
-      },
-      {
-        "name": "Bryce Bordeaux",
-        "role": "Staff",
-        "email": "bryceb02@nmsu.edu"
-      },
-      {
-        "name": "Jonathan Thompson",
-        "role": "Staff",
-        "email": "jt828@nmsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "beckv@nmsu.edu",
-    "athleticsUrl": "https://nmstatesports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d1-380",
-    "school": "Mississippi Valley State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "MS",
-    "headCoach": "Brandon Walker",
-    "staff": [
-      {
-        "name": "Dr. Alecia Shields-Gadson",
-        "role": "Director of Athletics",
-        "email": "alecia.gadson@mvsu.edu"
-      },
-      {
-        "name": "Robert Raines",
-        "role": "Deputy Athletic Director",
-        "email": "robert.raines@mvsu.edu",
-        "phone": "662-254-3552"
-      },
-      {
-        "name": "Dr. Darlene Moore",
-        "role": "Senior Associate Athletic Director for Compliance / Academics & Student-Athlete Services / SWA / Interim Cheerleading Coach",
-        "email": "darlene.moore@mvsu.edu",
-        "phone": "662-254-8379"
-      },
-      {
-        "name": "Demetrius Howse",
-        "role": "Senior Associate Athletic Director for External Operations",
-        "email": "dhowse@mvsu.edu",
-        "phone": "601-747-3471"
-      },
-      {
-        "name": "Steve Hayes",
-        "role": "Assistant Athletic Director for Internal Operations",
-        "email": "steve.hayes2@mvsu.edu",
-        "phone": "662-228-0279"
-      },
-      {
-        "name": "CJ Bilbrey",
-        "role": "Assistant Athletic Director for External Engagement / Head Coach",
-        "email": "curtis.bilbrey@mvsu.edu"
-      },
-      {
-        "name": "Jeremy Lockhart",
-        "role": "Athletic Business Operations Manager",
-        "email": "jeremy.lockhart@mvsu.edu",
-        "phone": "662-254-3009"
-      },
-      {
-        "name": "Angela Amos",
-        "role": "Executive Assistant to Director of Athletics",
-        "email": "angela.amos@mvsu.edu",
-        "phone": "662-254-3550"
-      },
-      {
-        "name": "Shawn Waller",
-        "role": "Director of Sports Performance",
-        "email": "shawn.waller@mvsu.edu"
-      },
-      {
-        "name": "Steve Thompson",
-        "role": "Director of Sports Medicine",
-        "email": "sportsmed@mvsu.edu"
-      },
-      {
-        "name": "Antanecia Kinds",
-        "role": "Sports Medicine Coordinator",
-        "email": "antanecia.kinds@mvsu.edu"
-      },
-      {
-        "name": "Grant  Simms",
-        "role": "Associate Head Coach | Offensive Coordinator | Wide Receivers",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Deondri Clark",
-        "role": "Assistant Head Coach | Defensive Line",
-        "email": "deondril.clark@mvsu.edu"
-      },
-      {
-        "name": "Leroy Frederick",
-        "role": "Special Assistant to Head Coach | Tight Ends",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Karl  Morgan",
-        "role": "Senior Defensive Analyst",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Kelvin Smith",
-        "role": "Defensive Coordinator | Co-Special Teams | Linebackers",
-        "email": "kelvin.smith@mvsu.edu"
-      },
-      {
-        "name": "Arlo Henderson",
-        "role": "Special Teams Coordinator | Running Backs | Head Flag Football Coach",
-        "email": "arlo.henderson@mvsu.edu"
-      },
-      {
-        "name": "Frank Sutton",
-        "role": "Offensive Line | Run Game Coordinator",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Jalil Kilpatrick",
-        "role": "Quarterbacks | Passing Game Coordinator",
-        "email": "jalil.kilpatrick@mvsu.edu"
-      },
-      {
-        "name": "Demetri  Wilson",
-        "role": "Recruiting Coordinator | Player Development",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Atavis Campbell",
-        "role": "Assistant Coach",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Arionna Johnson",
-        "role": "Assistant Football Operations",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Jake Maggio",
-        "role": "Special Teams Analyst",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Isaiah Paddock",
-        "role": "Graduate Assistant",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Mike Davis Jr.",
-        "role": "Associate Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Bobby Gonzalez",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Stevie Taylor",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Josh Townsend",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Ashley  Shields",
-        "role": "Associate Head Coach",
-        "email": "ashley.shields@mvsu.edu",
-        "phone": "662-254-3010"
-      },
-      {
-        "name": "Jada Terry",
-        "role": "Assistant Coach",
-        "email": "jada.terry@mvsu.edu",
-        "phone": "662-254-3102"
-      },
-      {
-        "name": "Drew Millwood",
-        "role": "Recruiting Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Jack Early",
-        "role": "Player Development",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Dr. Darlene Moore",
-      "Demetrius Howse",
-      "Steve Hayes",
-      "CJ Bilbrey",
-      "Angela Amos",
-      "Grant  Simms",
-      "Deondri Clark",
-      "Leroy Frederick",
-      "Atavis Campbell",
-      "Arionna Johnson",
-      "Isaiah Paddock",
-      "Mike Davis Jr.",
-      "Bobby Gonzalez",
-      "Stevie Taylor",
-      "Josh Townsend",
-      "Ashley  Shields",
-      "Jada Terry"
-    ],
-    "email": "alecia.gadson@mvsu.edu",
-    "phone": "662-254-3552",
-    "athleticsUrl": "https://mvsusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d1-381",
-    "school": "Delaware State",
-    "division": "NCAA D1",
-    "conference": "Independent",
-    "state": "DE",
-    "headCoach": "Isaiah Gutierrez",
-    "staff": [
-      {
-        "name": "Stan Waterman",
-        "role": "302-857-6139",
-        "email": "swaterman@desu.edu"
-      },
-      {
-        "name": "Vernon Dupree, Jr.",
-        "role": "302-857-7507",
-        "email": "vdupree@desu.edu"
-      },
-      {
-        "name": "Horace Owens",
-        "role": "302-857-7449",
-        "email": "howens@desu.edu"
-      },
-      {
-        "name": "Shahid Perkins",
-        "role": "302-857-7461",
-        "email": "sperkins@desu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "swaterman@desu.edu",
-    "athleticsUrl": "https://dsuhornets.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Full",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
   },
   {
     "id": "d2-1",
@@ -23152,7 +25511,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://eaglesathletics.com",
+    "athleticsUrl": "https://ashland.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -23193,7 +25552,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -23220,16 +25579,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
-    "id": "d2-4",
+    "id": "d2-371",
     "school": "Hillsdale",
     "division": "NCAA D2",
-    "conference": "GLIAC",
+    "conference": "Independent",
     "state": "MI",
-    "headCoach": "Michael Roberts",
+    "headCoach": "Tanner Myers",
     "staff": [
       {
         "name": "Keven Bradley",
@@ -23277,12 +25636,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-5",
+    "id": "d2-372",
     "school": "Lake Erie",
     "division": "NCAA D2",
-    "conference": "GLIAC",
+    "conference": "Independent",
     "state": "OH",
-    "headCoach": "Finn Hall",
+    "headCoach": "Eric Gutierrez",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -23300,16 +25659,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
-    "id": "d2-6",
+    "id": "d2-373",
     "school": "Northwood",
     "division": "NCAA D2",
-    "conference": "GLIAC",
+    "conference": "Independent",
     "state": "MI",
-    "headCoach": "Bobby Wright",
+    "headCoach": "Troy Rogers",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -23331,12 +25690,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-7",
+    "id": "d2-374",
     "school": "Saginaw Valley State",
     "division": "NCAA D2",
-    "conference": "GLIAC",
+    "conference": "Independent",
     "state": "MI",
-    "headCoach": "Gavin Gray",
+    "headCoach": "Andre Smith",
     "staff": [
       {
         "name": "Dylan Liddell",
@@ -23369,12 +25728,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-8",
+    "id": "d2-375",
     "school": "Tiffin",
     "division": "NCAA D2",
-    "conference": "GLIAC",
+    "conference": "Independent",
     "state": "OH",
-    "headCoach": "Ethan Cooper",
+    "headCoach": "Omar Jackson",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -23396,12 +25755,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-9",
+    "id": "d2-376",
     "school": "Walsh",
     "division": "NCAA D2",
-    "conference": "GLIAC",
+    "conference": "Independent",
     "state": "OH",
-    "headCoach": "James Thompson",
+    "headCoach": "Sam Cruz",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -23419,7 +25778,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -23964,59 +26323,6 @@ export const SEED_COACHES: Coach[] = [
     "assistants": [],
     "email": "mbroc3@uis.edu",
     "athleticsUrl": "https://uisprairiestars.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-21",
-    "school": "Southern Indiana",
-    "division": "NCAA D2",
-    "conference": "GLVC",
-    "state": "IN",
-    "headCoach": "Kevin Ramos",
-    "staff": [
-      {
-        "name": "Stan Gouard",
-        "role": "812-465-1639",
-        "email": "sgouard@usi.edu"
-      },
-      {
-        "name": "Stefan King",
-        "role": "Staff",
-        "email": "sxking@usi.edu"
-      },
-      {
-        "name": "Doug Novsek",
-        "role": "Staff",
-        "email": "dnovsek1@usi.edu"
-      },
-      {
-        "name": "Kevin Missouri",
-        "role": "Staff",
-        "email": "kmissouri@usi.edu"
-      },
-      {
-        "name": "Dylan Ingram",
-        "role": "Staff",
-        "email": "dingram@eagles.usi.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "sgouard@usi.edu",
-    "athleticsUrl": "https://usiscreamingeagles.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -24819,10 +27125,16 @@ export const SEED_COACHES: Coach[] = [
     "conference": "MIAA",
     "state": "KS",
     "headCoach": "Quincy Walker",
-    "staff": [],
+    "staff": [
+      {
+        "name": "prohibits discrimination",
+        "role": "Washburn University prohibits discrimination on the basis of race, color, religi",
+        "email": "eodirector@washburn.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://washburnathletics.com",
+    "email": "eodirector@washburn.edu",
+    "athleticsUrl": "https://washburn.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -24836,16 +27148,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
-    "id": "d2-29",
+    "id": "d2-209",
     "school": "Central Oklahoma",
     "division": "NCAA D2",
     "conference": "MIAA",
     "state": "OK",
-    "headCoach": "Christopher Scott",
+    "headCoach": "Ethan Kelly",
     "staff": [
       {
         "name": "Bob  Hoffman",
@@ -24878,12 +27190,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
-    "id": "d2-30",
+    "id": "d2-210",
     "school": "Rogers State",
     "division": "NCAA D2",
     "conference": "MIAA",
     "state": "OK",
-    "headCoach": "Omar Johnson",
+    "headCoach": "Eric Stewart",
     "staff": [
       {
         "name": "Justin Barkley",
@@ -24921,12 +27233,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
-    "id": "d2-31",
+    "id": "d2-207",
     "school": "Missouri Southern",
     "division": "NCAA D2",
     "conference": "MIAA",
     "state": "MO",
-    "headCoach": "Anthony Robinson",
+    "headCoach": "Sam Wilson",
     "staff": [
       {
         "name": "Rob Mallory",
@@ -25094,12 +27406,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-32",
+    "id": "d2-208",
     "school": "Southwest Baptist",
     "division": "NCAA D2",
     "conference": "MIAA",
     "state": "MO",
-    "headCoach": "Travis Jimenez",
+    "headCoach": "Ryan Cruz",
     "staff": [
       {
         "name": "Tomas Brock",
@@ -25766,10 +28078,32 @@ export const SEED_COACHES: Coach[] = [
     "conference": "PSAC",
     "state": "PA",
     "headCoach": "Ian Reyes",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gomarauders.com",
+    "staff": [
+      {
+        "name": "Dexter Harris",
+        "role": "Assistant Coach",
+        "email": "dexter.harris@millersville.edu",
+        "phone": "717-871-5047"
+      },
+      {
+        "name": "Kyle McGee",
+        "role": "Assistant Coach",
+        "email": "kyle.mcgee@millersville.edu",
+        "phone": "717-871-5047"
+      },
+      {
+        "name": "Jackson Schlosser",
+        "role": "Team Manager",
+        "email": ""
+      }
+    ],
+    "assistants": [
+      "Dexter Harris",
+      "Kyle McGee"
+    ],
+    "email": "dexter.harris@millersville.edu",
+    "phone": "717-871-5047",
+    "athleticsUrl": "https://millersvilleathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -25783,7 +28117,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -25810,7 +28144,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -25943,12 +28277,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Northeast"
   },
   {
-    "id": "d2-48",
+    "id": "d2-320",
     "school": "Anderson (SC)",
     "division": "NCAA D2",
-    "conference": "SAC",
+    "conference": "Independent",
     "state": "SC",
-    "headCoach": "Curtis Reyes",
+    "headCoach": "Edward Jimenez",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -25966,7 +28300,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -25993,7 +28327,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -26006,6 +28340,41 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
+    "athleticsUrl": "https://cokercobras.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Partial",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "⚠️ Needs manual email verification",
+    "region": "Southeast"
+  },
+  {
+    "id": "d2-323",
+    "school": "Coker",
+    "division": "NCAA D2",
+    "conference": "Independent",
+    "state": "SC",
+    "headCoach": "Hunter Campbell",
+    "staff": [
+      {
+        "name": "Owen Horn",
+        "role": "Graduate Assistant for Media Relations (MSOC, WSOC, MBB, WRES, SB, MTEN, WTEN)",
+        "email": "owen.horn@coker.edu"
+      }
+    ],
+    "assistants": [
+      "Owen Horn"
+    ],
+    "email": "owen.horn@coker.edu",
     "athleticsUrl": "https://cokercobras.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -26461,12 +28830,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-53",
+    "id": "d2-319",
     "school": "Newberry",
     "division": "NCAA D2",
-    "conference": "SAC",
+    "conference": "Independent",
     "state": "SC",
-    "headCoach": "Corey Hughes",
+    "headCoach": "Ian Taylor",
     "staff": [
       {
         "name": "Marcus  Kirkland",
@@ -26519,12 +28888,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-54",
+    "id": "d2-317",
     "school": "Tusculum",
     "division": "NCAA D2",
-    "conference": "SAC",
+    "conference": "Independent",
     "state": "TN",
-    "headCoach": "Brandon Martin",
+    "headCoach": "Derek Bennett",
     "staff": [
       {
         "name": "Dom Donnelly",
@@ -26563,12 +28932,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-55",
+    "id": "d2-321",
     "school": "Wingate",
     "division": "NCAA D2",
-    "conference": "SAC",
+    "conference": "Independent",
     "state": "NC",
-    "headCoach": "Darius Jones",
+    "headCoach": "Keith Jones",
     "staff": [
       {
         "name": "Brian Good",
@@ -26616,12 +28985,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-56",
+    "id": "d2-322",
     "school": "Carson-Newman",
     "division": "NCAA D2",
-    "conference": "SAC",
+    "conference": "Independent",
     "state": "TN",
-    "headCoach": "Tyrell Mendoza",
+    "headCoach": "Chad Morris",
     "staff": [
       {
         "name": "Adam Cavalier",
@@ -26656,16 +29025,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
-    "id": "d2-57",
+    "id": "d2-324",
     "school": "Mars Hill",
     "division": "NCAA D2",
-    "conference": "SAC",
+    "conference": "Independent",
     "state": "NC",
-    "headCoach": "Eddie Torres",
+    "headCoach": "Malcolm Cox",
     "staff": [
       {
         "name": "Isaiah Sulack",
@@ -26697,7 +29066,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -26835,7 +29204,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -27203,10 +29572,33 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Sunshine State",
     "state": "FL",
     "headCoach": "James Young",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://spartansathletics.com",
+    "staff": [
+      {
+        "name": "Junita Payne",
+        "role": "Clinical Director of Sports Medicine - Men’s/Women’s Basketball, Cheer",
+        "email": "jrpayne@ut.edu",
+        "phone": "(813) 257-1734"
+      },
+      {
+        "name": "Rob Boutote",
+        "role": "Assistant Athletic Trainer, Athletics Insurance Coordinator - Women’s Lacrosse, XC & Track",
+        "email": "rboutote@ut.edu",
+        "phone": "(813) 257-3615"
+      },
+      {
+        "name": "Dexter Gooding",
+        "role": "Assistant Coach",
+        "email": "dgoodingjr@ut.edu",
+        "phone": "(813) 257-3781"
+      }
+    ],
+    "assistants": [
+      "Rob Boutote",
+      "Dexter Gooding"
+    ],
+    "email": "jrpayne@ut.edu",
+    "phone": "(813) 257-1734",
+    "athleticsUrl": "https://tampaspartans.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -27220,7 +29612,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -27688,12 +30080,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-70",
+    "id": "d2-212",
     "school": "Bemidji State",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "MN",
-    "headCoach": "Wyatt Morris",
+    "headCoach": "Ethan Walker",
     "staff": [
       {
         "name": "Mike Boschee",
@@ -27736,12 +30128,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-71",
+    "id": "d2-213",
     "school": "Concordia-St. Paul",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "MN",
-    "headCoach": "Kaleb Gutierrez",
+    "headCoach": "Tyrell Price",
     "staff": [
       {
         "name": "Ben Diers",
@@ -27773,12 +30165,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-72",
+    "id": "d2-214",
     "school": "MSU Moorhead",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "MN",
-    "headCoach": "Reed Harris",
+    "headCoach": "Sean Cruz",
     "staff": [
       {
         "name": "Chad Markuson",
@@ -27952,12 +30344,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-73",
+    "id": "d2-215",
     "school": "Northern State",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "SD",
-    "headCoach": "Malcolm Cruz",
+    "headCoach": "Anthony Martinez",
     "staff": [
       {
         "name": "Matt Wilber",
@@ -27995,12 +30387,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-74",
+    "id": "d2-216",
     "school": "Southwest Minnesota State",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "MN",
-    "headCoach": "Joel Lopez",
+    "headCoach": "Ian Moore",
     "staff": [
       {
         "name": "Allison Monson",
@@ -28112,12 +30504,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-75",
+    "id": "d2-217",
     "school": "Upper Iowa",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "IA",
-    "headCoach": "John Ortiz",
+    "headCoach": "Andrew Reyes",
     "staff": [
       {
         "name": "Casey Kasperbauer",
@@ -28160,12 +30552,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-76",
+    "id": "d2-218",
     "school": "Winona State",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "MN",
-    "headCoach": "Xavier Gomez",
+    "headCoach": "Hayden Nelson",
     "staff": [
       {
         "name": "Jen Flowers",
@@ -28281,12 +30673,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-77",
+    "id": "d2-219",
     "school": "Minnesota State Mankato",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "MN",
-    "headCoach": "Owen Torres",
+    "headCoach": "Marcus Cook",
     "staff": [
       {
         "name": "Matt Margenthaler",
@@ -28329,12 +30721,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-78",
+    "id": "d2-220",
     "school": "Mary",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "ND",
-    "headCoach": "Carlos Lee",
+    "headCoach": "Troy Perez",
     "staff": [
       {
         "name": "Darren Tighe",
@@ -28372,12 +30764,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-79",
+    "id": "d2-221",
     "school": "Minnesota Duluth",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "MN",
-    "headCoach": "Joel Ward",
+    "headCoach": "Mason Green",
     "staff": [
       {
         "name": "Justin Wieck",
@@ -28425,12 +30817,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-80",
+    "id": "d2-222",
     "school": "Sioux Falls",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "SD",
-    "headCoach": "Mason Evans",
+    "headCoach": "Corey Diaz",
     "staff": [
       {
         "name": "Chris Johnson",
@@ -28468,12 +30860,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-81",
+    "id": "d2-223",
     "school": "St. Cloud State",
     "division": "NCAA D2",
     "conference": "NSIC",
     "state": "MN",
-    "headCoach": "Victor Murphy",
+    "headCoach": "Sam Campbell",
     "staff": [
       {
         "name": "coachwaller",
@@ -28503,12 +30895,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-82",
+    "id": "d2-225",
     "school": "Colorado Christian",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "CO",
-    "headCoach": "Malcolm Gray",
+    "headCoach": "Keith Jones",
     "staff": [
       {
         "name": "Jon  Poag",
@@ -28618,12 +31010,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "d2-83",
+    "id": "d2-226",
     "school": "Colorado Mesa",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "CO",
-    "headCoach": "Donald Kelly",
+    "headCoach": "Sam Wood",
     "staff": [
       {
         "name": "248-1561\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t248-1561",
@@ -28658,12 +31050,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "d2-84",
+    "id": "d2-227",
     "school": "Montana State Billings",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "MT",
-    "headCoach": "Gary Nelson",
+    "headCoach": "Trevor Baker",
     "staff": [
       {
         "name": "Andrew Bonner",
@@ -28736,12 +31128,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "d2-85",
+    "id": "d2-228",
     "school": "New Mexico Highlands",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "NM",
-    "headCoach": "Edward Bailey",
+    "headCoach": "Paul Anderson",
     "staff": [
       {
         "name": "Zach Settembre",
@@ -28784,12 +31176,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
-    "id": "d2-86",
+    "id": "d2-229",
     "school": "Regis",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "CO",
-    "headCoach": "Omar Jimenez",
+    "headCoach": "Robert Phillips",
     "staff": [
       {
         "name": "Thomas Gilhooly",
@@ -28896,16 +31288,47 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "d2-87",
+    "id": "d2-230",
     "school": "South Dakota Mines",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "SD",
-    "headCoach": "Brandon Scott",
-    "staff": [],
+    "headCoach": "Ethan Chavez",
+    "staff": [
+      {
+        "name": "Michael Iseman",
+        "role": "605-355-3024",
+        "email": "michael.iseman@sdsmt.edu"
+      },
+      {
+        "name": "Dylan Backalar",
+        "role": "605-219-8254",
+        "email": "dylan.backalar@sdsmt.edu"
+      },
+      {
+        "name": "Christian DePollar",
+        "role": "Staff",
+        "email": "christian.depollar@sdsmt.edu"
+      },
+      {
+        "name": "Hannah  Wendel",
+        "role": "605-394-2351",
+        "email": "hannah.wendel@sdsmt.edu"
+      },
+      {
+        "name": "Garrett Snook",
+        "role": "Staff",
+        "email": "garrett.snook@sdsmt.edu"
+      },
+      {
+        "name": "Luke Kotcher",
+        "role": "605-394-2725",
+        "email": "luke.kotcher@sdsmt.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://hardrocksports.com",
+    "email": "michael.iseman@sdsmt.edu",
+    "athleticsUrl": "https://gorockers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -28919,16 +31342,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
-    "id": "d2-88",
+    "id": "d2-231",
     "school": "Western Colorado",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "CO",
-    "headCoach": "Reggie Harris",
+    "headCoach": "Jonathan Castillo",
     "staff": [
       {
         "name": "Zac Claus",
@@ -28971,12 +31394,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "d2-89",
+    "id": "d2-232",
     "school": "Black Hills State",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "SD",
-    "headCoach": "Hayden Chavez",
+    "headCoach": "Mark Martin",
     "staff": [
       {
         "name": "Ryan Thompson",
@@ -29019,12 +31442,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-90",
+    "id": "d2-233",
     "school": "Adams State",
     "division": "NCAA D2",
     "conference": "Rocky Mountain",
     "state": "CO",
-    "headCoach": "Ronald Thompson",
+    "headCoach": "Benjamin Thompson",
     "staff": [
       {
         "name": "Kenny Tripp",
@@ -29067,12 +31490,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "d2-91",
+    "id": "d2-236",
     "school": "Augusta",
     "division": "NCAA D2",
     "conference": "Peach Belt",
     "state": "GA",
-    "headCoach": "Gavin Kelly",
+    "headCoach": "Tyrell Carter",
     "staff": [
       {
         "name": "Dip Metress",
@@ -29105,12 +31528,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-92",
+    "id": "d2-237",
     "school": "Flagler",
     "division": "NCAA D2",
     "conference": "Peach Belt",
     "state": "FL",
-    "headCoach": "Max Richardson",
+    "headCoach": "Robert Wilson",
     "staff": [
       {
         "name": "Jud Damon",
@@ -29275,12 +31698,60 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-94",
+    "id": "d2-238",
+    "school": "Georgia Southwestern",
+    "division": "NCAA D2",
+    "conference": "Peach Belt",
+    "state": "GA",
+    "headCoach": "Sam Cook",
+    "staff": [
+      {
+        "name": "Kevin O'Connor",
+        "role": "(229) 931-2230",
+        "email": "kevin.oconnor@gsw.edu"
+      },
+      {
+        "name": "Marcus Faison",
+        "role": "(229) 931-2221",
+        "email": "james.faison@gsw.edu"
+      },
+      {
+        "name": "Trae Bryant",
+        "role": "(229) 931-2284",
+        "email": "tremayne.bryant@gsw.edu"
+      },
+      {
+        "name": "Wade Jackson",
+        "role": "Staff",
+        "email": "wade.jackson@gsw.edu"
+      }
+    ],
+    "assistants": [],
+    "email": "kevin.oconnor@gsw.edu",
+    "athleticsUrl": "https://gswcanes.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Partial",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "",
+    "region": "Southeast"
+  },
+  {
+    "id": "d2-239",
     "school": "Lander",
     "division": "NCAA D2",
     "conference": "Peach Belt",
     "state": "SC",
-    "headCoach": "Gary Alvarez",
+    "headCoach": "Jason Roberts",
     "staff": [
       {
         "name": "FH2 105",
@@ -29308,12 +31779,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-95",
+    "id": "d2-240",
     "school": "North Georgia",
     "division": "NCAA D2",
     "conference": "Peach Belt",
     "state": "GA",
-    "headCoach": "Dylan Wood",
+    "headCoach": "Anthony Patel",
     "staff": [
       {
         "name": "Dan Evans",
@@ -29356,12 +31827,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-96",
+    "id": "d2-241",
     "school": "Savannah State",
     "division": "NCAA D2",
     "conference": "Peach Belt",
     "state": "GA",
-    "headCoach": "Mark Lopez",
+    "headCoach": "Lane Rivera",
     "staff": [
       {
         "name": "Clevan Thompson",
@@ -29399,12 +31870,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-97",
+    "id": "d2-242",
     "school": "South Carolina Beaufort",
     "division": "NCAA D2",
     "conference": "Peach Belt",
     "state": "SC",
-    "headCoach": "Eric Mendoza",
+    "headCoach": "Jake Brown",
     "staff": [
       {
         "name": "Ron Fudala",
@@ -29442,12 +31913,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-98",
+    "id": "d2-243",
     "school": "Young Harris",
     "division": "NCAA D2",
     "conference": "Peach Belt",
     "state": "GA",
-    "headCoach": "Eddie Myers",
+    "headCoach": "Nolan Jimenez",
     "staff": [
       {
         "name": "Michael Ross",
@@ -29621,12 +32092,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-99",
+    "id": "d2-249",
     "school": "Adelphi",
     "division": "NCAA D2",
     "conference": "NE10",
     "state": "NY",
-    "headCoach": "Tyrell Jones",
+    "headCoach": "John Rogers",
     "staff": [
       {
         "name": "Dave Duke",
@@ -30078,10 +32549,41 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NE10",
     "state": "MA",
     "headCoach": "Thomas Hall",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Micky Burtnyk",
+        "role": "Staff",
+        "email": "burtnykm@merrimack.edu"
+      },
+      {
+        "name": "Jimmy  Langhurst",
+        "role": "Staff",
+        "email": "langhurste@merrimack.edu"
+      },
+      {
+        "name": "Juvaris  Hayes",
+        "role": "Staff",
+        "email": "hayesju@merrimack.edu"
+      },
+      {
+        "name": "Chris  Mohr",
+        "role": "Staff",
+        "email": "mohrc@merrimack.edu"
+      },
+      {
+        "name": "Jared  Czech",
+        "role": "Staff",
+        "email": "czechj@merrimack.edu"
+      },
+      {
+        "name": "978-837-5341",
+        "role": "/",
+        "email": "athletics@merrimack.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gomack.com",
+    "email": "burtnykm@merrimack.edu",
+    "athleticsUrl": "https://merrimackathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -30095,7 +32597,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -30150,171 +32652,34 @@ export const SEED_COACHES: Coach[] = [
     "headCoach": "Sean Flores",
     "staff": [
       {
-        "name": "Franco Bari",
-        "role": "Director of Intercollegiate Athletics",
-        "email": "athleticdirector@stlawu.edu",
-        "phone": "(315) 229-5790"
+        "name": "Trey Witter",
+        "role": "603-641-7805",
+        "email": "trwitter@anselm.edu"
       },
       {
-        "name": "Randy LaBrake",
-        "role": "Senior Associate Director of Athletics  (D-I Compliance)",
-        "email": "rlabrake@stlawu.edu",
-        "phone": "(315) 229-5466"
+        "name": "Chris King",
+        "role": "603-641-7806",
+        "email": "crking@anselm.edu"
       },
       {
-        "name": "Fran Grembowicz",
-        "role": "Associate Athletic Director/SWA/Coordinator of Academic Programs/Head Field Hockey Coach",
-        "email": "fgrembowicz@stlawu.edu",
-        "phone": "(315) 229-5780"
+        "name": "Colin Hoffman",
+        "role": "Staff",
+        "email": "choffman@anselm.edu"
       },
       {
-        "name": "Brian Atkins",
-        "role": "Associate Athletic Director for Health, Performance and Wellness  (D-III Compliance)",
-        "email": "batkins@stlawu.edu",
-        "phone": "(315) 229-5835"
+        "name": "Julie LePage",
+        "role": "603-641-7807",
+        "email": "jlepage@anselm.edu"
       },
       {
-        "name": "Mike Nellis",
-        "role": "Assistant Athletic Director for Communications and Marketing  (FB, VB, M/WXC, M/WBB, M/WSWIM, M/WT&F, SB)",
-        "email": "mnellis@stlawu.edu",
-        "phone": "(315) 229-5588"
-      },
-      {
-        "name": "Mike Mahoney",
-        "role": "Assistant Athletic Director for External Relations/Don Leet Head Men's Lacrosse Coach",
-        "email": "mmahoney@stlawu.edu",
-        "phone": "(315) 229-5786"
-      },
-      {
-        "name": "Meghan Nichols",
-        "role": "Assistant Sports Information Director  (WHKY, FH, M/WGOLF, M/WROW, ESPORTS, RIDING, M/WSKI, M/WLAX)",
-        "email": "mnichols@stlawu.edu",
-        "phone": "(315) 229-5986"
-      },
-      {
-        "name": "Isaac Beckstead",
-        "role": "Assistant Sports Information Director  (MHKY, M/WSOC, M/WSQ, M/WTEN, BSB)",
-        "email": "ibeckstead@stlawu.edu",
-        "phone": "(315) 229-5566"
-      },
-      {
-        "name": "Nikki Williams",
-        "role": "Associate Head Athletic Trainer",
-        "email": "nwilliams@stlawu.edu",
-        "phone": "(315) 229-5759"
-      },
-      {
-        "name": "Jon Lynch",
-        "role": "Stafford Fitness Center Director / Strength & Conditioning Coach",
-        "email": "jlynch@stlawu.edu",
-        "phone": "(315)229-5415"
-      },
-      {
-        "name": "Bill Bascom",
-        "role": "Equipment Operations Manager",
-        "email": "wbascom@stlawu.edu",
-        "phone": "(315) 229-5886"
-      },
-      {
-        "name": "Troy Holloway",
-        "role": "Equipment Manager",
-        "email": "tholloway@stlawu.edu",
-        "phone": "(315) 229-5796"
-      },
-      {
-        "name": "Jodi Canfield",
-        "role": "Interim Title IX Coordinator",
-        "email": "jcanfield@stlawu.edu",
-        "phone": "(315) 229-5334"
-      },
-      {
-        "name": "Aaron Todd",
-        "role": "Associate Director of Annual Athletics Giving",
-        "email": "atodd@stlawu.edu",
-        "phone": "(315) 229-5225"
-      },
-      {
-        "name": "Laura Lavoie",
-        "role": "Director of Wellness Education",
-        "email": "llavoie@stlawu.edu",
-        "phone": "(315) 229-5866"
-      },
-      {
-        "name": "Dominic Centofanti",
-        "role": "Defensive Coordinator, Defensive Line",
-        "email": "dcentofanti@stlawu.edu",
-        "phone": "(315) 229-5785"
-      },
-      {
-        "name": "Daniel Lawther",
-        "role": "Offensive Coordinator, Quarterbacks",
-        "email": "dlawther@stlawu.edu"
-      },
-      {
-        "name": "Trey Everson",
-        "role": "Recruiting Coordinator, Special Teams Coordinator, Defensive Backs",
-        "email": "teverson@stlawu.edu"
-      },
-      {
-        "name": "Tommy Hill",
-        "role": "Associate Head Men's Hockey Coach",
-        "email": "tmhill@stlawu.edu",
-        "phone": "(315) 229-1832"
-      },
-      {
-        "name": "Brendan Flanagan",
-        "role": "Coordinator of Hockey Operations",
-        "email": "bflanagan@stlawu.edu"
-      },
-      {
-        "name": "Ted Wisner",
-        "role": "Associate Head Women's Hockey Coach",
-        "email": "twisner@stlawu.edu",
-        "phone": "(315) 229-5850"
-      },
-      {
-        "name": "Mare MacDougall Bari",
-        "role": "Athletics Instructor / Associate Head Women’s Hockey Coach",
-        "email": "mmacdougall@stlawu.edu",
-        "phone": "(315) 229-5739"
-      },
-      {
-        "name": "Nick Hughes",
-        "role": "Director of Rowing, Head Women's Rowing Coach",
-        "email": "nhughes@stlawu.edu",
-        "phone": "(315) 229-5782"
-      },
-      {
-        "name": "George Repicky",
-        "role": "Associate Director of Rowing, Head Men's Rowing Coach",
-        "email": "grepicky@stlawu.edu",
-        "phone": "(315) 229-5941"
-      },
-      {
-        "name": "Rachel Curtiss",
-        "role": "Head Men's and Women's Swimming Coach, Aquatics Director",
-        "email": "rcurtiss@stlawu.edu",
-        "phone": "(315) 229-5884"
+        "name": "Matthew Williams",
+        "role": "603-641-7654",
+        "email": "mwilliams@anselm.edu"
       }
     ],
-    "assistants": [
-      "Randy LaBrake",
-      "Fran Grembowicz",
-      "Brian Atkins",
-      "Mike Nellis",
-      "Mike Mahoney",
-      "Meghan Nichols",
-      "Isaac Beckstead",
-      "Nikki Williams",
-      "Aaron Todd",
-      "Tommy Hill",
-      "Ted Wisner",
-      "Mare MacDougall Bari",
-      "George Repicky"
-    ],
-    "email": "athleticdirector@stlawu.edu",
-    "phone": "(315) 229-5790",
-    "athleticsUrl": "https://saintsathletics.com",
+    "assistants": [],
+    "email": "trwitter@anselm.edu",
+    "athleticsUrl": "https://saintanselmhawks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -30423,14 +32788,19 @@ export const SEED_COACHES: Coach[] = [
     "headCoach": "Sean King",
     "staff": [
       {
-        "name": "subscribe to our newsletter",
+        "name": "R.J. Evans",
         "role": "Staff",
-        "email": "info@aiathletics.com"
+        "email": "raymond.evans@aic.edu"
+      },
+      {
+        "name": "Dan Roibal",
+        "role": "(413) 205-3509",
+        "email": "dan.roibal@aic.edu"
       }
     ],
     "assistants": [],
-    "email": "info@aiathletics.com",
-    "athleticsUrl": "https://aiathletics.com",
+    "email": "raymond.evans@aic.edu",
+    "athleticsUrl": "https://aicyellowjackets.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -30821,7 +33191,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -30944,7 +33314,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -31211,7 +33581,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -31854,10 +34224,26 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Great American",
     "state": "OK",
     "headCoach": "Ronald Mendoza",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Daniel Wheeler",
+        "role": "(580) 559-5567",
+        "email": "lwheeler@ecok.edu"
+      },
+      {
+        "name": "Sam Kearns",
+        "role": "Staff",
+        "email": "skearns@ecok.edu"
+      },
+      {
+        "name": "Reese Glover",
+        "role": "Staff",
+        "email": "reeglo@email.ecok.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://ecusports.com",
+    "email": "lwheeler@ecok.edu",
+    "athleticsUrl": "https://ecutigers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -31871,7 +34257,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -33176,7 +35562,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://mcathletics.com",
+    "athleticsUrl": "https://mc.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -33217,7 +35603,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -33275,65 +35661,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-152",
-    "school": "Texas A&M Commerce",
-    "division": "NCAA D2",
-    "conference": "Lone Star",
-    "state": "TX",
-    "headCoach": "Anthony Jackson",
-    "staff": [
-      {
-        "name": "Jaret von Rosenberg",
-        "role": "(903) 886-5552",
-        "email": "trey.conrod@etamu.edu"
-      },
-      {
-        "name": "Coleman Furst",
-        "role": "(903) 468-3078",
-        "email": "coleman.furst@etamu.edu"
-      },
-      {
-        "name": "A.J. Holland",
-        "role": "(903) 468-3078",
-        "email": "aj.holland@etamu.edu"
-      },
-      {
-        "name": "Trey Conrod",
-        "role": "(903) 468-3078",
-        "email": "trey.conrod@etamu.edu"
-      },
-      {
-        "name": "Jared Kortsen",
-        "role": "(903) 468-3078",
-        "email": "jared.kortsen@etamu.edu"
-      },
-      {
-        "name": "Clif Carroll",
-        "role": "(903) 468-3078",
-        "email": "clifton.carroll@etamu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "trey.conrod@etamu.edu",
-    "athleticsUrl": "https://lionathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -33675,7 +36003,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -34430,7 +36758,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -34467,10 +36795,16 @@ export const SEED_COACHES: Coach[] = [
     "conference": "East Coast",
     "state": "NY",
     "headCoach": "Grant Edwards",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Shane Haley",
+        "role": "Staff",
+        "email": "shane.haley@dominican.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://dcpanthers.com",
+    "email": "shane.haley@dominican.edu",
+    "athleticsUrl": "https://dominicanathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -34484,7 +36818,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -35501,7 +37835,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://htathletics.com",
+    "athleticsUrl": "https://hustontillotson.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -35623,657 +37957,8 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-195",
-    "school": "Henderson State",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "AR",
-    "headCoach": "Chad Smith",
-    "staff": [
-      {
-        "name": "Jimmy Elgas",
-        "role": "870-230-5196",
-        "email": "elgasj@hsu.edu"
-      },
-      {
-        "name": "T'Chad McAlman",
-        "role": "Staff",
-        "email": "mcalmant@hsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "elgasj@hsu.edu",
-    "athleticsUrl": "https://hsusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-196",
-    "school": "Harding",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "AR",
-    "headCoach": "Hayden Walker",
-    "staff": [
-      {
-        "name": "Jeff Morgan",
-        "role": "Athletic Director",
-        "email": "jrmorgan@harding.edu",
-        "phone": "501-279-4305"
-      },
-      {
-        "name": "April Nix",
-        "role": "Assistant Athletic Director for Budgets, Tickets, and Game Administration",
-        "email": "adnix@harding.edu",
-        "phone": "501-279-4305"
-      },
-      {
-        "name": "Scott Goode",
-        "role": "Assistant Athletic Director for Sports Information",
-        "email": "sgoode@harding.edu",
-        "phone": "501-279-4760"
-      },
-      {
-        "name": "Nathan Looney",
-        "role": "Assistant Sports Information Director (W Soccer, Volleyball, W Basketball and Softball)",
-        "email": "nclooney@harding.edu",
-        "phone": "501-279-4760"
-      },
-      {
-        "name": "Tom Ritchie",
-        "role": "Director of Harding Recreation Programs",
-        "email": "tritchie@harding.edu",
-        "phone": "501-279-4972"
-      },
-      {
-        "name": "Dr. Eric Myers",
-        "role": "Coordinator of Sports Medicine (Football, Softball)",
-        "email": "emyers3@harding.edu",
-        "phone": "501-279-5965"
-      },
-      {
-        "name": "Reed Harrell",
-        "role": "Rehab Clinic Director (Track and Field, Soccer, Tennis and Golf)",
-        "email": "rharrell1@harding.edu",
-        "phone": "501-279-4165"
-      },
-      {
-        "name": "Alexis Bryant",
-        "role": "Athletics Insurance Coordinator",
-        "email": "ambryant@harding.edu",
-        "phone": "501-279-4763"
-      },
-      {
-        "name": "Corson Swan",
-        "role": "Assistant Strength and Conditioning Coach/Sports Science Coordinator (Volleyball, Football, Baseball)",
-        "email": "cswan@harding.edu",
-        "phone": "501-279-5388"
-      },
-      {
-        "name": "Zach Beasley",
-        "role": "Assistant Head Baseball Coach/Recruiting Coordinator",
-        "email": "zbeasley@harding.edu",
-        "phone": "501-279-5132"
-      },
-      {
-        "name": "Paul Simmons",
-        "role": "General Manager of Harding Football",
-        "email": "psimmons@harding.edu",
-        "phone": "501-279-5286"
-      },
-      {
-        "name": "Tre'von Biglow",
-        "role": "Co-Defensive Coordinator/Defensive Line Coach",
-        "email": "tbiglow@harding.edu",
-        "phone": "501-279-5714"
-      },
-      {
-        "name": "Bryce Bray",
-        "role": "Offensive Coordinator/Fullbacks & Tight Ends Coach",
-        "email": "bbray1@harding.edu",
-        "phone": "501-279-5074"
-      },
-      {
-        "name": "Eric Kelly",
-        "role": "Recruiting Coordinator/Slotbacks Coach",
-        "email": "ekelly@harding.edu",
-        "phone": "501-279-5388"
-      },
-      {
-        "name": "Luke Tribble",
-        "role": "Defensive Coordinator/Defensive Backs Coach",
-        "email": "lrtribble@harding.edu",
-        "phone": "501-279-4755"
-      },
-      {
-        "name": "Cameron Tucker",
-        "role": "Special Teams Coordinator/Wide Receivers Coach",
-        "email": "btucker7@harding.edu",
-        "phone": "501-279-5476"
-      }
-    ],
-    "assistants": [
-      "April Nix",
-      "Scott Goode",
-      "Nathan Looney",
-      "Corson Swan",
-      "Zach Beasley"
-    ],
-    "email": "jrmorgan@harding.edu",
-    "phone": "501-279-4305",
-    "athleticsUrl": "https://hardingsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-197",
-    "school": "Southern Nazarene",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "OK",
-    "headCoach": "Joshua Walker",
-    "staff": [
-      {
-        "name": "BJ Foster",
-        "role": "(405) 491-6623",
-        "email": "bfoster96@mail.snu.edu"
-      },
-      {
-        "name": "Julious Coleman",
-        "role": "(951) 205-9776",
-        "email": "jcoleman104@mail.snu.edu"
-      },
-      {
-        "name": "CJ White",
-        "role": "(228) 223-6758",
-        "email": "cwhite415@mail.snu.edu"
-      },
-      {
-        "name": "Dylan Faile",
-        "role": "Staff",
-        "email": "dfaile@mail.snu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "bfoster96@mail.snu.edu",
-    "athleticsUrl": "https://snuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
     "notes": "",
     "region": "Southwest"
-  },
-  {
-    "id": "d2-198",
-    "school": "Oklahoma Baptist",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "OK",
-    "headCoach": "Reggie Thompson",
-    "staff": [
-      {
-        "name": "Contact",
-        "role": "Staff",
-        "email": "tickets@okbu.edu"
-      },
-      {
-        "name": "Contact Us",
-        "role": "Staff",
-        "email": "athletics@okbu.edu"
-      },
-      {
-        "name": "Jason Eaker",
-        "role": "405.585.5310",
-        "email": "jason.eaker@okbu.edu"
-      },
-      {
-        "name": "MJ Smith",
-        "role": "Staff",
-        "email": "mark.smith@okbu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "tickets@okbu.edu",
-    "athleticsUrl": "https://obubison.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-199",
-    "school": "Southeastern Oklahoma State",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "OK",
-    "headCoach": "Jeffrey Hall",
-    "staff": [
-      {
-        "name": "Kelly Green",
-        "role": "580-745-2458",
-        "email": "kgreen@se.edu"
-      },
-      {
-        "name": "Ryan Quinn",
-        "role": "580-745-2644",
-        "email": "rquinn@se.edu"
-      },
-      {
-        "name": "Luke  Mattson",
-        "role": "Staff",
-        "email": "lmattson@se.edu"
-      },
-      {
-        "name": "Jason Byrd",
-        "role": "Staff",
-        "email": "jlbyrd@se.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "kgreen@se.edu",
-    "athleticsUrl": "https://gosoutheastern.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-200",
-    "school": "East Central",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "OK",
-    "headCoach": "Ronald Rodriguez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://ecusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-201",
-    "school": "Northwestern Oklahoma State",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "OK",
-    "headCoach": "Xavier Gonzalez",
-    "staff": [
-      {
-        "name": "Ty Danielson",
-        "role": "580-327-8467",
-        "email": "tjdanielson@nwosu.edu"
-      },
-      {
-        "name": "Brody Werner",
-        "role": "Staff",
-        "email": "bcwerner@nwosu.edu"
-      },
-      {
-        "name": "LJ Lampley",
-        "role": "Staff",
-        "email": "lmlampley@nwosu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "tjdanielson@nwosu.edu",
-    "athleticsUrl": "https://riderangersride.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-202",
-    "school": "Southwestern Oklahoma State",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "OK",
-    "headCoach": "Steven Robinson",
-    "staff": [
-      {
-        "name": "Todd Helton",
-        "role": "Athletic Director",
-        "email": "todd.helton@swosu.edu",
-        "phone": "580-774-3227"
-      },
-      {
-        "name": "Josh Collins",
-        "role": "Head Volleyball Coach /  Assistant Athletic Director for Gameday Operations",
-        "email": "josh.collins@swosu.edu",
-        "phone": "580-774-3050"
-      },
-      {
-        "name": "Edwin Detweiler",
-        "role": "Assistant Athletic Director for Sports Medicine (MA, ATC, PTA)",
-        "email": "edwin.detweiler@swosu.edu",
-        "phone": "580-774-3073"
-      },
-      {
-        "name": "Jon Chidester",
-        "role": "Assistant Athletic Director for Media Relations",
-        "email": "jonathan.chidester@swosu.edu",
-        "phone": "580-774-7162"
-      },
-      {
-        "name": "Pam Nichols",
-        "role": "Athletic Operations Manager / Cheer Sponsor",
-        "email": "pam.nichols@swosu.edu",
-        "phone": "580-774-3068"
-      },
-      {
-        "name": "Kait Bagwell",
-        "role": "Assistant Volleyball Coach / Compliance Coordinator / SWA",
-        "email": "kaitlyn.bagwell@swosu.edu",
-        "phone": "580-774-3701"
-      },
-      {
-        "name": "Colby Bryer",
-        "role": "Coordinator of Advancement/Athletic Media & Operations",
-        "email": "colby.bryer@swosu.edu",
-        "phone": "580-774-6551"
-      },
-      {
-        "name": "Aaron Jeffreys",
-        "role": "Assistant Director of Athletic Advancement",
-        "email": "aaron.jeffreys@swosu.edu",
-        "phone": "580-774-3122"
-      },
-      {
-        "name": "Cindi Albrightson",
-        "role": "Title IX Coordinator",
-        "email": "cindi.albrightson@swosu.edu",
-        "phone": "580-774-3108"
-      },
-      {
-        "name": "Jared Steward",
-        "role": "Athletic Assistant - Compliance, Sports Information, Operations",
-        "email": ""
-      },
-      {
-        "name": "Keegan Armas",
-        "role": "Assistant Coordinator for Gameday Operations",
-        "email": ""
-      },
-      {
-        "name": "Mike Lucas",
-        "role": "Assistant Football Coach / Defensive Coordinator, Linebackers",
-        "email": "michael.lucas@swosu.edu",
-        "phone": "580-774-6556"
-      },
-      {
-        "name": "Zach Allen",
-        "role": "Assistant Football Coach / Offensive Coordinator, Offensive Line",
-        "email": "zachary.allen@swosu.edu",
-        "phone": "580-774-7190"
-      },
-      {
-        "name": "Collin Leyden",
-        "role": "Assistant Football Coach / Special Teams Coordinator",
-        "email": "collin.leyden@swosu.edu",
-        "phone": "580-774-6556"
-      },
-      {
-        "name": "Duncan Margerum",
-        "role": "Athletic Assistant - Compliance, Sports Information, Operations",
-        "email": ""
-      },
-      {
-        "name": "Jada Permenter",
-        "role": "Athletic Assistant - Operations",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Josh Collins",
-      "Edwin Detweiler",
-      "Jon Chidester",
-      "Kait Bagwell",
-      "Aaron Jeffreys",
-      "Jared Steward",
-      "Keegan Armas",
-      "Mike Lucas",
-      "Zach Allen",
-      "Collin Leyden",
-      "Duncan Margerum",
-      "Jada Permenter"
-    ],
-    "email": "todd.helton@swosu.edu",
-    "phone": "580-774-3227",
-    "athleticsUrl": "https://swosuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-203",
-    "school": "Arkansas Tech",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "AR",
-    "headCoach": "Richard Ruiz",
-    "staff": [
-      {
-        "name": "dfos_3",
-        "role": "Graduate Assistant Men's Basketball Coach",
-        "email": "dfoster20@atu.edu"
-      },
-      {
-        "name": "Dusan032",
-        "role": "Graduate Assistant Men's Basketball Coach",
-        "email": "dradivojevic@atu.edu"
-      }
-    ],
-    "assistants": [
-      "dfos_3",
-      "Dusan032"
-    ],
-    "email": "dfoster20@atu.edu",
-    "athleticsUrl": "https://arkansastechsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-204",
-    "school": "Arkansas-Monticello",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "AR",
-    "headCoach": "Eric Stewart",
-    "staff": [
-      {
-        "name": "Chad Tapp",
-        "role": "870-460-1258",
-        "email": "tapp@uamont.edu"
-      },
-      {
-        "name": "Cole Anderson",
-        "role": "870-460-1604",
-        "email": "andersons@uamont.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "tapp@uamont.edu",
-    "athleticsUrl": "https://uamsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-205",
-    "school": "Ouachita Baptist",
-    "division": "NCAA D2",
-    "conference": "GAC",
-    "state": "AR",
-    "headCoach": "James Roberts",
-    "staff": [
-      {
-        "name": "Dennis Nutt",
-        "role": "870-245-5184",
-        "email": "nuttd@obu.edu"
-      },
-      {
-        "name": "Levin Thornton",
-        "role": "870-245-5339",
-        "email": "thorntonl@obu.edu"
-      },
-      {
-        "name": "Rashard Stringfield",
-        "role": "Staff",
-        "email": "stringfieldr@obu.edu"
-      },
-      {
-        "name": "Flash Wilson",
-        "role": "870-245-5306",
-        "email": "wilsond@obu.edu"
-      },
-      {
-        "name": "Baylee Burris",
-        "role": "870-245-5406",
-        "email": "burrisb@obu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "nuttd@obu.edu",
-    "athleticsUrl": "https://obutigers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
   },
   {
     "id": "d2-206",
@@ -36307,293 +37992,6 @@ export const SEED_COACHES: Coach[] = [
     "favorited": false,
     "notes": "",
     "region": "Southeast"
-  },
-  {
-    "id": "d2-207",
-    "school": "Missouri Southern",
-    "division": "NCAA D2",
-    "conference": "MIAA",
-    "state": "MO",
-    "headCoach": "Sam Wilson",
-    "staff": [
-      {
-        "name": "Rob Mallory",
-        "role": "Director of Athletics",
-        "email": "mallory-r@mssu.edu",
-        "phone": "417-625-9317"
-      },
-      {
-        "name": "Cori Reid",
-        "role": "Deputy Athletic Director - SWA",
-        "email": "reid-c@mssu.edu",
-        "phone": "417-625-3576"
-      },
-      {
-        "name": "John Moore",
-        "role": "Director of Athletic Event Management",
-        "email": "moore-john@mssu.edu",
-        "phone": "417-625-9815"
-      },
-      {
-        "name": "Megan McCollough",
-        "role": "Athletic Business Manager",
-        "email": "mccollough-m@mssu.edu",
-        "phone": "417-625-3502"
-      },
-      {
-        "name": "Dr. David  Mayes",
-        "role": "Dean of Students & Title IX Coordinator / Sexual Violence Policy Contact",
-        "email": "mayes-d@mssu.edu",
-        "phone": "417-625-3022"
-      },
-      {
-        "name": "Trinity Cargile",
-        "role": "Assistant Director of Athletic Communications",
-        "email": "cargile-t@mssu.edu",
-        "phone": "417-625-3113"
-      },
-      {
-        "name": "Joe Bettasso",
-        "role": "Defensive Coordinator",
-        "email": "bettasso-j@mssu.edu",
-        "phone": "417-625-3579"
-      },
-      {
-        "name": "Colton Meyers",
-        "role": "Offensive Coordinator/Quarterbacks",
-        "email": "meyers-c@mssu.edu",
-        "phone": "417-659-9689"
-      },
-      {
-        "name": "Derrick Catron",
-        "role": "Assistant Coach and Recruiting Coordinator",
-        "email": "catron-d@mssu.edu"
-      },
-      {
-        "name": "Jason Owens",
-        "role": "Assistant Coach",
-        "email": "owens-j@mssu.edu"
-      },
-      {
-        "name": "Trent Scheer",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Brent Worley",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Hayden Wilson",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Bryant Porter",
-        "role": "Associate Head Coach",
-        "email": "porter-b@mssu.edu",
-        "phone": "417-625-3540"
-      },
-      {
-        "name": "Rebekah Wendland",
-        "role": "Assistant Coach",
-        "email": "wendland-r@mssu.edu",
-        "phone": "417-625-9859"
-      },
-      {
-        "name": "Bryan Schiding",
-        "role": "Director of Cross Country/Track and Field - Horizontal Jumps/Pole Vault",
-        "email": "schiding-b@mssu.edu",
-        "phone": "417-659-5447"
-      },
-      {
-        "name": "Jason Francis",
-        "role": "Assistant Coach Men’s and Women’s Track and Field/Academic Coordinator – Sprints/Hurdles/Combined Events",
-        "email": "francis-j@mssu.edu",
-        "phone": "417-625-3189"
-      },
-      {
-        "name": "Ashlan  Burton",
-        "role": "Assistant Coach Men’s and Women’s Track and Field - Throws",
-        "email": "burton-a@mssu.edu"
-      },
-      {
-        "name": "Rajindra Campbell",
-        "role": "Volunteer Assistant Coach – Throws",
-        "email": ""
-      },
-      {
-        "name": "Lauren Fuller",
-        "role": "Assistant Coach",
-        "email": "fuller-l@mssu.edu"
-      },
-      {
-        "name": "Aidan Bilbao",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Wendy Louque",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Hannah Poynor",
-        "role": "Assistant Coach",
-        "email": "poynor-h@mssu.edu",
-        "phone": "417-625-3522"
-      }
-    ],
-    "assistants": [
-      "Trinity Cargile",
-      "Derrick Catron",
-      "Jason Owens",
-      "Trent Scheer",
-      "Brent Worley",
-      "Hayden Wilson",
-      "Bryant Porter",
-      "Rebekah Wendland",
-      "Jason Francis",
-      "Ashlan  Burton",
-      "Rajindra Campbell",
-      "Lauren Fuller",
-      "Aidan Bilbao",
-      "Wendy Louque",
-      "Hannah Poynor"
-    ],
-    "email": "mallory-r@mssu.edu",
-    "phone": "417-625-9317",
-    "athleticsUrl": "https://mssulions.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-208",
-    "school": "Southwest Baptist",
-    "division": "NCAA D2",
-    "conference": "MIAA",
-    "state": "MO",
-    "headCoach": "Ryan Cruz",
-    "staff": [
-      {
-        "name": "Tomas Brock",
-        "role": "Staff",
-        "email": "tomas.brock@sbuniv.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "tomas.brock@sbuniv.edu",
-    "athleticsUrl": "https://sbubearcats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-209",
-    "school": "Central Oklahoma",
-    "division": "NCAA D2",
-    "conference": "MIAA",
-    "state": "OK",
-    "headCoach": "Ethan Kelly",
-    "staff": [
-      {
-        "name": "Bob  Hoffman",
-        "role": "405-974-2145",
-        "email": "bhoffman4@uco.edu"
-      },
-      {
-        "name": "Matt Mossman",
-        "role": "405-974-2514",
-        "email": "mmossman@uco.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "bhoffman4@uco.edu",
-    "athleticsUrl": "https://bronchosports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-210",
-    "school": "Rogers State",
-    "division": "NCAA D2",
-    "conference": "MIAA",
-    "state": "OK",
-    "headCoach": "Eric Stewart",
-    "staff": [
-      {
-        "name": "Justin Barkley",
-        "role": "918-343-6804",
-        "email": "jbarkley@rsu.edu"
-      },
-      {
-        "name": "Cody Johnson",
-        "role": "918-343-6864",
-        "email": "cjohnson@rsu.edu"
-      },
-      {
-        "name": "Grant Gessert",
-        "role": "Staff",
-        "email": "sdgrantgessert@student.rsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jbarkley@rsu.edu",
-    "athleticsUrl": "https://rsuhillcats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
   },
   {
     "id": "d2-211",
@@ -36654,1502 +38052,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "d2-212",
-    "school": "Bemidji State",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Ethan Walker",
-    "staff": [
-      {
-        "name": "Mike Boschee",
-        "role": "(218) 755-2774",
-        "email": "michael.boschee@bemidjistate.edu"
-      },
-      {
-        "name": "Jake Masek",
-        "role": "218-755-2517",
-        "email": "jacob.masek@bemidjistate.edu"
-      },
-      {
-        "name": "Tristan Thompson",
-        "role": "Staff",
-        "email": "tristan.thompson@bemidjistate.edu"
-      },
-      {
-        "name": "Jaclyn Rudoni",
-        "role": "(218) 755-2769",
-        "email": "jaclyn.rudoni@bemidjistate.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "michael.boschee@bemidjistate.edu",
-    "athleticsUrl": "https://bsubeavers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-213",
-    "school": "Concordia-St. Paul",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Tyrell Price",
-    "staff": [
-      {
-        "name": "Ben Diers",
-        "role": "Associate Director of Athletic Communications (VB, MBB, M/W TF)",
-        "email": "diersb@csp.edu",
-        "phone": "651-603-6293"
-      }
-    ],
-    "assistants": [
-      "Ben Diers"
-    ],
-    "email": "diersb@csp.edu",
-    "phone": "651-603-6293",
-    "athleticsUrl": "https://cspgoldenbears.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-214",
-    "school": "MSU Moorhead",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Sean Cruz",
-    "staff": [
-      {
-        "name": "Chad Markuson",
-        "role": "Athletic Director",
-        "email": "chad.markuson@mnstate.edu",
-        "phone": "218-477-2622"
-      },
-      {
-        "name": "Donn Groth",
-        "role": "Director of Development - Athletics",
-        "email": "donn.groth@mnstate.edu",
-        "phone": "218-477-2143"
-      },
-      {
-        "name": "Trevor Barry",
-        "role": "Associate Head Track & Field Coach/Athletics Diversity & Inclusion Designee",
-        "email": "trevor.barry@mnstate.edu"
-      },
-      {
-        "name": "Kara Gravley-Stack",
-        "role": "Title IX Coordinator",
-        "email": "kara.gravleystack@mnstate.edu",
-        "phone": "218-477-4222"
-      },
-      {
-        "name": "Alex Nelson",
-        "role": "Broadcast Director",
-        "email": "nelsonale@mnstate.edu",
-        "phone": "218-477-2113"
-      },
-      {
-        "name": "Sean Suchomel",
-        "role": "Assistant Coach",
-        "email": "sean.suchomel@mnstate.edu"
-      },
-      {
-        "name": "Brennan Rigsby",
-        "role": "Assistant Coach",
-        "email": "brennan.rigsby@mnstate.edu"
-      },
-      {
-        "name": "Jackson Shelstad",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Krosby Aasness",
-        "role": "Head Student Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Sam Aga",
-        "role": "Student Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Boden Yoney",
-        "role": "Student Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Austin McCraven",
-        "role": "Student Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Allison Swenson",
-        "role": "Associate Head Women's Basketball Coach",
-        "email": "allison.swenson@mnstate.edu",
-        "phone": "218-477-2888"
-      },
-      {
-        "name": "DJ Davis",
-        "role": "Graduate Assistant Coach",
-        "email": "deja.davis@go.mnstate.edu"
-      },
-      {
-        "name": "Jesse Currier",
-        "role": "Defensive Coordinator/Defensive Line Coach",
-        "email": "jesse.currier@mnstate.edu"
-      },
-      {
-        "name": "Jersey Selzler",
-        "role": "Offensive Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Ashton Tjaden",
-        "role": "Defensive Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Richard Pearce",
-        "role": "Associate Head Soccer Coach",
-        "email": "richard.pearce@mnstate.edu"
-      },
-      {
-        "name": "Brando Erazo",
-        "role": "Performance Analyst",
-        "email": ""
-      },
-      {
-        "name": "Devin Bennett",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Richard Howard",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Anthony Spandl",
-        "role": "Assistant Coach - Pole Vault",
-        "email": "anthony.spandl@mnstate.edu"
-      },
-      {
-        "name": "Dawson Sedivec",
-        "role": "Assistant Coach - Throws",
-        "email": "dawson.sedivec@mnstate.edu"
-      },
-      {
-        "name": "Shyrone Kemp",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Adla Serrao",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Trevor Barry",
-      "Sean Suchomel",
-      "Brennan Rigsby",
-      "Jackson Shelstad",
-      "Krosby Aasness",
-      "Sam Aga",
-      "Boden Yoney",
-      "Austin McCraven",
-      "Allison Swenson",
-      "DJ Davis",
-      "Jersey Selzler",
-      "Ashton Tjaden",
-      "Richard Pearce",
-      "Devin Bennett",
-      "Richard Howard",
-      "Anthony Spandl",
-      "Dawson Sedivec",
-      "Shyrone Kemp",
-      "Adla Serrao"
-    ],
-    "email": "chad.markuson@mnstate.edu",
-    "phone": "218-477-2622",
-    "athleticsUrl": "https://msumdragons.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-215",
-    "school": "Northern State",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "SD",
-    "headCoach": "Anthony Martinez",
-    "staff": [
-      {
-        "name": "Matt Wilber",
-        "role": "605-626-3336",
-        "email": "matt.wilber@northern.edu"
-      },
-      {
-        "name": "Jack Nelson",
-        "role": "605-626-3336",
-        "email": "jack.m.nelson@northern.edu"
-      },
-      {
-        "name": "Terrell Newton",
-        "role": "605-626-3336",
-        "email": "terrell.newton@northern.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "matt.wilber@northern.edu",
-    "athleticsUrl": "https://nsuwolves.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-216",
-    "school": "Southwest Minnesota State",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Ian Moore",
-    "staff": [
-      {
-        "name": "Allison Monson",
-        "role": "Associate AD – Senior Woman Administrator/Compliance Officer/Director of Student-Athlete Academic Affairs",
-        "email": "allison.monson@smsu.edu",
-        "phone": "507-537-7133"
-      },
-      {
-        "name": "Kelly Loft",
-        "role": "Assistant AD - Communications / Assistant Development",
-        "email": "kelly.loft@smsu.edu",
-        "phone": "507-537-7177"
-      },
-      {
-        "name": "Sean  Howk",
-        "role": "Assistant AD - Event Operations & Ticketing",
-        "email": "sean.howk@smsu.edu",
-        "phone": "507-537-7224"
-      },
-      {
-        "name": "Mason Sellner",
-        "role": "Assistant AD - Development & Special Events",
-        "email": "mason.sellner@smsu.edu",
-        "phone": "507-537-6569"
-      },
-      {
-        "name": "Riley Kramolisch",
-        "role": "Director of Creative Content",
-        "email": "riley.kramolisch@smsu.edu"
-      },
-      {
-        "name": "Sean Devlin",
-        "role": "Assistant Director Athletic Communications",
-        "email": "sean.devlin@my.smsu.edu"
-      },
-      {
-        "name": "Brooke Wetterstrom",
-        "role": "Event Operations",
-        "email": ""
-      },
-      {
-        "name": "Aleksander Penkov",
-        "role": "Event Operations",
-        "email": "aleksander.penkov@my.smsu.edu"
-      },
-      {
-        "name": "Andrew Schulze",
-        "role": "Event Operations",
-        "email": "andrew.schulze@my.smsu.edu"
-      },
-      {
-        "name": "Devon Johns",
-        "role": "Director of Performance/Strength & Conditioning",
-        "email": "devon.johns@smsu.edu"
-      },
-      {
-        "name": "Megan Olsem",
-        "role": "Team Manager",
-        "email": ""
-      },
-      {
-        "name": "Brayden Thooft",
-        "role": "Team Manager",
-        "email": ""
-      },
-      {
-        "name": "Doug Patterson",
-        "role": "Co-Offensive Coordinator / Offensive Line",
-        "email": "douglas.patterson@smsu.edu",
-        "phone": "507-537-6655"
-      },
-      {
-        "name": "Levi  Bullerman",
-        "role": "Defensive Coordinator / Linebackers",
-        "email": "levi.bullerman@smsu.edu",
-        "phone": "507-537-6143"
-      },
-      {
-        "name": "Zac Cunha",
-        "role": "Co-Offensive Coordinator / Quarterbacks / Camp Coordinator",
-        "email": "zachary.cunha@smsu.edu",
-        "phone": "507-537-6574"
-      }
-    ],
-    "assistants": [
-      "Allison Monson",
-      "Kelly Loft",
-      "Sean  Howk",
-      "Mason Sellner",
-      "Sean Devlin"
-    ],
-    "email": "allison.monson@smsu.edu",
-    "phone": "507-537-7133",
-    "athleticsUrl": "https://smsumustangs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-217",
-    "school": "Upper Iowa",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "IA",
-    "headCoach": "Andrew Reyes",
-    "staff": [
-      {
-        "name": "Casey Kasperbauer",
-        "role": "563-425-5294",
-        "email": "kasperbauerc@uiu.edu"
-      },
-      {
-        "name": "Tanner Cooke",
-        "role": "563-425-5176",
-        "email": "cooket@uiu.edu"
-      },
-      {
-        "name": "Luke Carroll",
-        "role": "Staff",
-        "email": "carrolll@uiu.edu"
-      },
-      {
-        "name": "Matt Vargas",
-        "role": "563-425-5183",
-        "email": "vargasm92@uiu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "kasperbauerc@uiu.edu",
-    "athleticsUrl": "https://uiupeacocks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-218",
-    "school": "Winona State",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Hayden Nelson",
-    "staff": [
-      {
-        "name": "Jen Flowers",
-        "role": "Director of Athletics",
-        "email": "jflowers@winona.edu",
-        "phone": "507-457-5212"
-      },
-      {
-        "name": "Melanie Brunsdon",
-        "role": "Deputy Athletic Director/SWA",
-        "email": "melanie.brunsdon@winona.edu",
-        "phone": "507-457-2250"
-      },
-      {
-        "name": "Stacey  Czaplewski",
-        "role": "Associate Athletic Director",
-        "email": "sczaplewski@winona.edu",
-        "phone": "507-457-2333"
-      },
-      {
-        "name": "Justin Loehr",
-        "role": "Associate Athletic Director for Student-Athlete Services",
-        "email": "jloehr@winona.edu",
-        "phone": "507-457-2729"
-      },
-      {
-        "name": "Breana Larsen",
-        "role": "Associate Athletic Director for Compliance",
-        "email": "brlarsen@winona.edu",
-        "phone": "507-457-2921"
-      },
-      {
-        "name": "Danica Perner",
-        "role": "Assistant Athletic Director for Student-Athlete Services",
-        "email": "danica.perner@winona.edu",
-        "phone": "507-457-2757"
-      },
-      {
-        "name": "Joey Mueller",
-        "role": "Assistant Athletic Director for External Relations",
-        "email": "joseph.mueller@winona.edu",
-        "phone": "507-457-5576"
-      },
-      {
-        "name": "Lori Mikl",
-        "role": "Title IX Coordinator",
-        "email": "lmikl@winona.edu",
-        "phone": "507-457-2766"
-      },
-      {
-        "name": "Alayna Suprenand",
-        "role": "Academic Success Coordinator",
-        "email": "alayna.suprenand@go.winona.edu"
-      },
-      {
-        "name": "Nick Miller",
-        "role": "Asst. Football Coach | Offensive Coordinator/Quarterbacks",
-        "email": "nicholas.miller@winona.edu"
-      },
-      {
-        "name": "Kendrick Van Ackeren",
-        "role": "Asst. Football Coach | Defensive Coordinator/Defensive Backs",
-        "email": "kendrick.vanackeren@winona.edu"
-      },
-      {
-        "name": "Ryan Tuley",
-        "role": "Asst. Football Coach | Run Game Coordinator/Defensive Line",
-        "email": "ryan.tuley@winona.edu"
-      },
-      {
-        "name": "Nixon Heggie",
-        "role": "Asst. Football Coach | Special Teams Coordinator/Linebackers",
-        "email": "ronald.heggie@winona.edu"
-      },
-      {
-        "name": "Mason  Rebarchek",
-        "role": "Head Track & Field Coach/Director of Cross Country",
-        "email": "mrebarchek@winona.edu",
-        "phone": "507-457-5211"
-      },
-      {
-        "name": "Evan Perkins",
-        "role": "Assistant Track & Field Coach/Recruiting Coordinator",
-        "email": "eperkins@winona.edu",
-        "phone": "507-457-2707"
-      }
-    ],
-    "assistants": [
-      "Stacey  Czaplewski",
-      "Justin Loehr",
-      "Breana Larsen",
-      "Danica Perner",
-      "Joey Mueller",
-      "Evan Perkins"
-    ],
-    "email": "jflowers@winona.edu",
-    "phone": "507-457-5212",
-    "athleticsUrl": "https://winonastatewarriors.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-219",
-    "school": "Minnesota State Mankato",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Marcus Cook",
-    "staff": [
-      {
-        "name": "Matt Margenthaler",
-        "role": "507.389.2311",
-        "email": "matthew.margenthaler@mnsu.edu"
-      },
-      {
-        "name": "Mike Schott",
-        "role": "507.389.2624",
-        "email": "michael.schott@mnsu.edu"
-      },
-      {
-        "name": "Karson Arrenholz",
-        "role": "507.389.5724",
-        "email": "karson.arrenholz.2@mnsu.edu"
-      },
-      {
-        "name": "Isaac Fink",
-        "role": "Staff",
-        "email": "isaac.fink@mnsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "matthew.margenthaler@mnsu.edu",
-    "athleticsUrl": "https://msumavericks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-220",
-    "school": "Mary",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "ND",
-    "headCoach": "Troy Perez",
-    "staff": [
-      {
-        "name": "Darren Tighe",
-        "role": "701.355.8304",
-        "email": "dptighe@umary.edu"
-      },
-      {
-        "name": "Jacob  Leier",
-        "role": "218.688.3058",
-        "email": "jrleier@umary.edu"
-      },
-      {
-        "name": "Dallas C. Dowhanuik",
-        "role": "Staff",
-        "email": "dcdowhanuik@umary.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "dptighe@umary.edu",
-    "athleticsUrl": "https://goumary.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-221",
-    "school": "Minnesota Duluth",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Mason Green",
-    "staff": [
-      {
-        "name": "Justin Wieck",
-        "role": "218-726-7270",
-        "email": "jwieck@d.umn.edu"
-      },
-      {
-        "name": "Tyler  Peterson",
-        "role": "218-726-6199",
-        "email": "pet04769@d.umn.edu"
-      },
-      {
-        "name": "Joe Kramer",
-        "role": "Staff",
-        "email": "jmkramer@d.umn.edu"
-      },
-      {
-        "name": "Cory  Chapp",
-        "role": "Staff",
-        "email": "chapp103@d.umn.edu"
-      },
-      {
-        "name": "Cassidy  Pierce",
-        "role": "Staff",
-        "email": "chpierce@d.umn.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jwieck@d.umn.edu",
-    "athleticsUrl": "https://umdbulldogs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-222",
-    "school": "Sioux Falls",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "SD",
-    "headCoach": "Corey Diaz",
-    "staff": [
-      {
-        "name": "Chris Johnson",
-        "role": "605-331-6702",
-        "email": "chris.johnson@usiouxfalls.edu"
-      },
-      {
-        "name": "Drew  Guebert",
-        "role": "605-331-6812",
-        "email": "drew.guebert@usiouxfalls.edu"
-      },
-      {
-        "name": "Megan Ochsner",
-        "role": "605-331-6659",
-        "email": "megan.olson@usiouxfalls.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "chris.johnson@usiouxfalls.edu",
-    "athleticsUrl": "https://usfcougars.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-223",
-    "school": "St. Cloud State",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Sam Campbell",
-    "staff": [
-      {
-        "name": "coachwaller",
-        "role": "Associate Head Coach (Director of Recruiting)",
-        "email": "rwaller@scsu.edu"
-      }
-    ],
-    "assistants": [
-      "coachwaller"
-    ],
-    "email": "rwaller@scsu.edu",
-    "athleticsUrl": "https://scsuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-224",
-    "school": "Southwest Minnesota State",
-    "division": "NCAA D2",
-    "conference": "NSIC",
-    "state": "MN",
-    "headCoach": "Travis Hill",
-    "staff": [
-      {
-        "name": "Allison Monson",
-        "role": "Associate AD – Senior Woman Administrator/Compliance Officer/Director of Student-Athlete Academic Affairs",
-        "email": "allison.monson@smsu.edu",
-        "phone": "507-537-7133"
-      },
-      {
-        "name": "Kelly Loft",
-        "role": "Assistant AD - Communications / Assistant Development",
-        "email": "kelly.loft@smsu.edu",
-        "phone": "507-537-7177"
-      },
-      {
-        "name": "Sean  Howk",
-        "role": "Assistant AD - Event Operations & Ticketing",
-        "email": "sean.howk@smsu.edu",
-        "phone": "507-537-7224"
-      },
-      {
-        "name": "Mason Sellner",
-        "role": "Assistant AD - Development & Special Events",
-        "email": "mason.sellner@smsu.edu",
-        "phone": "507-537-6569"
-      },
-      {
-        "name": "Riley Kramolisch",
-        "role": "Director of Creative Content",
-        "email": "riley.kramolisch@smsu.edu"
-      },
-      {
-        "name": "Sean Devlin",
-        "role": "Assistant Director Athletic Communications",
-        "email": "sean.devlin@my.smsu.edu"
-      },
-      {
-        "name": "Brooke Wetterstrom",
-        "role": "Event Operations",
-        "email": ""
-      },
-      {
-        "name": "Aleksander Penkov",
-        "role": "Event Operations",
-        "email": "aleksander.penkov@my.smsu.edu"
-      },
-      {
-        "name": "Andrew Schulze",
-        "role": "Event Operations",
-        "email": "andrew.schulze@my.smsu.edu"
-      },
-      {
-        "name": "Devon Johns",
-        "role": "Director of Performance/Strength & Conditioning",
-        "email": "devon.johns@smsu.edu"
-      },
-      {
-        "name": "Megan Olsem",
-        "role": "Team Manager",
-        "email": ""
-      },
-      {
-        "name": "Brayden Thooft",
-        "role": "Team Manager",
-        "email": ""
-      },
-      {
-        "name": "Doug Patterson",
-        "role": "Co-Offensive Coordinator / Offensive Line",
-        "email": "douglas.patterson@smsu.edu",
-        "phone": "507-537-6655"
-      },
-      {
-        "name": "Levi  Bullerman",
-        "role": "Defensive Coordinator / Linebackers",
-        "email": "levi.bullerman@smsu.edu",
-        "phone": "507-537-6143"
-      },
-      {
-        "name": "Zac Cunha",
-        "role": "Co-Offensive Coordinator / Quarterbacks / Camp Coordinator",
-        "email": "zachary.cunha@smsu.edu",
-        "phone": "507-537-6574"
-      }
-    ],
-    "assistants": [
-      "Allison Monson",
-      "Kelly Loft",
-      "Sean  Howk",
-      "Mason Sellner",
-      "Sean Devlin"
-    ],
-    "email": "allison.monson@smsu.edu",
-    "phone": "507-537-7133",
-    "athleticsUrl": "https://smsumustangs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-225",
-    "school": "Colorado Christian",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "CO",
-    "headCoach": "Keith Jones",
-    "staff": [
-      {
-        "name": "Jon  Poag",
-        "role": "Athletic Director",
-        "email": "jpoag@ccu.edu",
-        "phone": "303-963-3089"
-      },
-      {
-        "name": "Christy  Hinch",
-        "role": "Associate Athletic Director | Compliance | SWA",
-        "email": "chinch@ccu.edu",
-        "phone": "303-963-3189"
-      },
-      {
-        "name": "Joel Ashor",
-        "role": "Sports Information Director",
-        "email": "jashor@ccu.edu",
-        "phone": "303-963-3085"
-      },
-      {
-        "name": "Grace McCartney",
-        "role": "Director of Operations and Event Management",
-        "email": "grmccartney@ccu.edu",
-        "phone": "303-963-3370"
-      },
-      {
-        "name": "Michael Mote",
-        "role": "Assistant SID & Event Manager",
-        "email": "mkmote@ccu.edu",
-        "phone": "303-963-3342"
-      },
-      {
-        "name": "Taylor Lange",
-        "role": "Director of Sports Performance",
-        "email": "talange@ccu.edu"
-      },
-      {
-        "name": "Joe Gimbel",
-        "role": "Assistant Coach",
-        "email": "jgimbel@ccu.edu"
-      },
-      {
-        "name": "Evan  Verbal",
-        "role": "Director of Cross Country and Track & Field",
-        "email": "evverbal@ccu.edu"
-      },
-      {
-        "name": "Mark Hull",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Davon Jackson",
-        "role": "Assistant Coach",
-        "email": "davjackson@ccu.edu"
-      },
-      {
-        "name": "Jack Dickhausen",
-        "role": "First Assistant Coach",
-        "email": "jdickhausen@ccu.edu"
-      },
-      {
-        "name": "Lourdes  Gonzalez",
-        "role": "Assistant Coach",
-        "email": "ligonzalez-valdes@ccu.edu"
-      },
-      {
-        "name": "Zoe Sims",
-        "role": "First Assistant Coach",
-        "email": "zoesims@ccu.edu"
-      },
-      {
-        "name": "Lydia Bartalo",
-        "role": "First Assistant Coach",
-        "email": "ccuvolleyball@ccu.edu",
-        "phone": "303-963-3183"
-      }
-    ],
-    "assistants": [
-      "Christy  Hinch",
-      "Michael Mote",
-      "Joe Gimbel",
-      "Mark Hull",
-      "Davon Jackson",
-      "Jack Dickhausen",
-      "Lourdes  Gonzalez",
-      "Zoe Sims",
-      "Lydia Bartalo"
-    ],
-    "email": "jpoag@ccu.edu",
-    "phone": "303-963-3089",
-    "athleticsUrl": "https://ccucougars.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-226",
-    "school": "Colorado Mesa",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "CO",
-    "headCoach": "Sam Wood",
-    "staff": [
-      {
-        "name": "248-1561\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t248-1561",
-        "role": "Assistant Men's Basketball Coach - Director of Player Development",
-        "email": "escott@coloradomesa.edu"
-      },
-      {
-        "name": "248-1031\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t248-1031",
-        "role": "Head Strength & Conditioning Coach",
-        "email": "mmryan@coloradomesa.edu"
-      }
-    ],
-    "assistants": [
-      "248-1561\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t248-1561"
-    ],
-    "email": "escott@coloradomesa.edu",
-    "athleticsUrl": "https://cmumavericks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-227",
-    "school": "Montana State Billings",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "MT",
-    "headCoach": "Trevor Baker",
-    "staff": [
-      {
-        "name": "Andrew Bonner",
-        "role": "Interim Director of Athletics",
-        "email": "andrew.bonner@msubillings.edu",
-        "phone": "406-657-2061"
-      },
-      {
-        "name": "Rebekah (Tsatsa) Gasner",
-        "role": "Associate Athletic Director for Compliance & Student-Athlete Services/Senior Woman Administrator",
-        "email": "rebekah.gasner@msubillings.edu",
-        "phone": "406-657-2282"
-      },
-      {
-        "name": "Hollie West",
-        "role": "Associate Athletic Director for Marketing & Events",
-        "email": "hollie.west@msubillings.edu",
-        "phone": "406-896-5934"
-      },
-      {
-        "name": "Denise Wynia",
-        "role": "Administrative Assistant - Business Operations",
-        "email": "dwynia@msubillings.edu",
-        "phone": "406-657-2369"
-      },
-      {
-        "name": "Logan Tracy",
-        "role": "Assistant Athletic Director for Communications (WSOC, M/W XC, WBB, M/W T&F, SB)",
-        "email": "logan.tracy@msubillings.edu",
-        "phone": "406-657-2130"
-      },
-      {
-        "name": "Hayden Foltz",
-        "role": "Assistant Athletic Director for Communications (VB, MBB, Baseball, M/W Golf)",
-        "email": "hayden.foltz@msubillings.edu",
-        "phone": "(406)-896-5917"
-      },
-      {
-        "name": "Alisha Breen",
-        "role": "Associate Head Women's Basketball Coach",
-        "email": "alisha.breen@msubillings.edu",
-        "phone": "406-657-2346"
-      }
-    ],
-    "assistants": [
-      "Rebekah (Tsatsa) Gasner",
-      "Hollie West",
-      "Denise Wynia",
-      "Logan Tracy",
-      "Hayden Foltz",
-      "Alisha Breen"
-    ],
-    "email": "andrew.bonner@msubillings.edu",
-    "phone": "406-657-2061",
-    "athleticsUrl": "https://msubsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-228",
-    "school": "New Mexico Highlands",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "NM",
-    "headCoach": "Paul Anderson",
-    "staff": [
-      {
-        "name": "Zach Settembre",
-        "role": "Staff",
-        "email": "zach@nmhu.edu"
-      },
-      {
-        "name": "Noah Breitenstein",
-        "role": "Staff",
-        "email": "noah.breitenstein@nmhu.edu"
-      },
-      {
-        "name": "Terrence Durham",
-        "role": "Staff",
-        "email": "terrence@nmhu.edu"
-      },
-      {
-        "name": "Ryan Aragon",
-        "role": "Staff",
-        "email": "raaragon@nmhu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "zach@nmhu.edu",
-    "athleticsUrl": "https://nmhuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-229",
-    "school": "Regis",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "CO",
-    "headCoach": "Robert Phillips",
-    "staff": [
-      {
-        "name": "Thomas Gilhooly",
-        "role": "Associate VP/Director of Athletics & Strategic Partnership",
-        "email": ""
-      },
-      {
-        "name": "Andy Wheeler",
-        "role": "Senior Deputy Director of Athletics for Finance & Administration",
-        "email": "wwheeler@regis.edu",
-        "phone": "303-964-6401"
-      },
-      {
-        "name": "Brian Loftus",
-        "role": "Deputy Director of Athletics for Marketing & Events",
-        "email": "bloftus@regis.edu",
-        "phone": "303-458-4368"
-      },
-      {
-        "name": "Department Interns",
-        "role": "Administrative Coordinators",
-        "email": "athletics@regis.edu",
-        "phone": "303-964-5106"
-      },
-      {
-        "name": "Masan Polk",
-        "role": "Director, Sports Information",
-        "email": "mpolk001@regis.edu",
-        "phone": "303-964-5452"
-      },
-      {
-        "name": "Philip Piech",
-        "role": "Assistant Athletic Director of Operations",
-        "email": "ppiech@regis.edu",
-        "phone": "303-458-3591"
-      },
-      {
-        "name": "Erin Taverna",
-        "role": "Assistant Athletic Director for Facilities and Equipment",
-        "email": "etaverna@regis.edu",
-        "phone": "303-964-3697"
-      },
-      {
-        "name": "Robin  Wheeler",
-        "role": "Deputy Director of Athletics for Performance & Student Success/ SWA / Head Athletic Trainer (M/W XC & T&F)",
-        "email": "rwheeler001@regis.edu",
-        "phone": "303-458-4339"
-      },
-      {
-        "name": "Spencer Bowersmith",
-        "role": "Assistant Athletic Director for Sports Performance (VB, WSOC, MBB, WLAX)",
-        "email": "sbowersmith@regis.edu",
-        "phone": "303-458-4972"
-      },
-      {
-        "name": "Clay Conn",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Andrew Regan",
-        "role": "Special Assistant",
-        "email": ""
-      },
-      {
-        "name": "Josh Dworsky",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Amy Watanabe",
-        "role": "Associate Head Volleyball Coach",
-        "email": "awatanabe@regis.edu",
-        "phone": "303-964-6105"
-      }
-    ],
-    "assistants": [
-      "Thomas Gilhooly",
-      "Philip Piech",
-      "Erin Taverna",
-      "Spencer Bowersmith",
-      "Clay Conn",
-      "Andrew Regan",
-      "Josh Dworsky",
-      "Amy Watanabe"
-    ],
-    "email": "wwheeler@regis.edu",
-    "phone": "303-964-6401",
-    "athleticsUrl": "https://regisrangers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-230",
-    "school": "South Dakota Mines",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "SD",
-    "headCoach": "Ethan Chavez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://hardrocksports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-231",
-    "school": "Western Colorado",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "CO",
-    "headCoach": "Jonathan Castillo",
-    "staff": [
-      {
-        "name": "Zac Claus",
-        "role": "Staff",
-        "email": "zclaus@western.edu"
-      },
-      {
-        "name": "Janine Pleau",
-        "role": "970-943-3168",
-        "email": "jpleau@western.edu"
-      },
-      {
-        "name": "Gabe Flory",
-        "role": "970-943-3256",
-        "email": "gflory@western.edu"
-      },
-      {
-        "name": "Gregg Petcoff",
-        "role": "970-943-2831",
-        "email": "gpetcoff@western.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "zclaus@western.edu",
-    "athleticsUrl": "https://gomountaineers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-232",
-    "school": "Black Hills State",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "SD",
-    "headCoach": "Mark Martin",
-    "staff": [
-      {
-        "name": "Ryan Thompson",
-        "role": "(605) 642-6607",
-        "email": "ryan.thompson@bhsu.edu"
-      },
-      {
-        "name": "Makaleb McInnis",
-        "role": "(605) 642-6959",
-        "email": "makaleb.mcinnis@bhsu.edu"
-      },
-      {
-        "name": "Nate Brown",
-        "role": "Staff",
-        "email": "nathan.brown@bhsu.edu"
-      },
-      {
-        "name": "Kellan Anderson",
-        "role": "Staff",
-        "email": "kellan.anderson@bhsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "ryan.thompson@bhsu.edu",
-    "athleticsUrl": "https://bhsuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-233",
-    "school": "Adams State",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "CO",
-    "headCoach": "Benjamin Thompson",
-    "staff": [
-      {
-        "name": "Kenny Tripp",
-        "role": "Staff",
-        "email": "ktripp@adams.edu"
-      },
-      {
-        "name": "Alexa Hardick Tripp",
-        "role": "Staff",
-        "email": "ahardick@adams.edu"
-      },
-      {
-        "name": "Isaiah Sampson",
-        "role": "Staff",
-        "email": "sampsoni@adams.edu"
-      },
-      {
-        "name": "Matt Gersick",
-        "role": "719-587-8252",
-        "email": "mjgersick@adams.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "ktripp@adams.edu",
-    "athleticsUrl": "https://asugrizzlies.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
     "id": "d2-234",
     "school": "Sul Ross State",
     "division": "NCAA D2",
@@ -38186,619 +38088,6 @@ export const SEED_COACHES: Coach[] = [
     "favorited": false,
     "notes": "",
     "region": "Southwest"
-  },
-  {
-    "id": "d2-235",
-    "school": "Western New Mexico",
-    "division": "NCAA D2",
-    "conference": "Rocky Mountain",
-    "state": "NM",
-    "headCoach": "Tyrell Taylor",
-    "staff": [
-      {
-        "name": "Mark Bunker",
-        "role": "(575) 538-6858",
-        "email": "mark.bunker@wnmu.edu"
-      },
-      {
-        "name": "Jacobe Julien",
-        "role": "(575) 538-6858",
-        "email": "jacobe.julien@wnmu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "mark.bunker@wnmu.edu",
-    "athleticsUrl": "https://wnmumustangs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-236",
-    "school": "Augusta",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "GA",
-    "headCoach": "Tyrell Carter",
-    "staff": [
-      {
-        "name": "Dip Metress",
-        "role": "706-667-4765",
-        "email": "dmetress@augusta.edu"
-      },
-      {
-        "name": "Zach Tinkham",
-        "role": "706-729-2449",
-        "email": "ztinkham@augusta.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "dmetress@augusta.edu",
-    "athleticsUrl": "https://augustajags.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-237",
-    "school": "Flagler",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "FL",
-    "headCoach": "Robert Wilson",
-    "staff": [
-      {
-        "name": "Jud Damon",
-        "role": "Director of Athletics",
-        "email": "jdamon@flagler.edu",
-        "phone": "(904) 819-6252"
-      },
-      {
-        "name": "Matt Green",
-        "role": "Deputy Director of Athletics",
-        "email": "mgreen@flagler.edu",
-        "phone": "(904) 819-6488"
-      },
-      {
-        "name": "Karen Hudgins",
-        "role": "Executive Assistant to the AD/SWA/Athletics Business Manager",
-        "email": "khudgins@flagler.edu",
-        "phone": "(904) 819-6252"
-      },
-      {
-        "name": "Austin Slough",
-        "role": "Assistant Athletics Director, Athletics Communications M/W Soccer, Men's Basketball, Baseball, M/W Golf",
-        "email": "aslough@flagler.edu"
-      },
-      {
-        "name": "Jared Holmes",
-        "role": "Assistant Director, Sports Information M/W Cross Country, Women's Basketball, M/W Tennis, M/W Lacrosse",
-        "email": "jholmes@flagler.edu",
-        "phone": "(904) 826-8723"
-      },
-      {
-        "name": "Laurel Plexico",
-        "role": "Athletics Communications Coordinator",
-        "email": "lplexico@flagler.edu",
-        "phone": "(904) 826-8727"
-      },
-      {
-        "name": "Peter DellaVecchia",
-        "role": "Athletics Operations and External Relations Coordinator",
-        "email": "pdellavecchia@flagler.edu",
-        "phone": "(904) 819-6455"
-      },
-      {
-        "name": "Conchi Sanchez",
-        "role": "Athletics Compliance Coordinator",
-        "email": "csanchezrecuero@flagler.edu",
-        "phone": "(904) 819-6725"
-      },
-      {
-        "name": "Alex Arnold",
-        "role": "Athletics Engagement Coordinator",
-        "email": "ateague@flagler.edu",
-        "phone": "(904) 826-8561"
-      },
-      {
-        "name": "Jason Dormois",
-        "role": "Game Operations and Facilities Coordinator",
-        "email": "jdormois@flagler.edu",
-        "phone": "(904) 826-8632"
-      },
-      {
-        "name": "Martin Fiorentino",
-        "role": "Game Operations Assistant",
-        "email": "mfiorentino@flagler.edu"
-      },
-      {
-        "name": "Tara McNeely",
-        "role": "Director of Sports Medicine/Insurance Coordinator    Women's Soccer, M/W Cross Country, M/W Track, Baseball",
-        "email": "tmcneely@flagler.edu",
-        "phone": "(904) 819-6361"
-      },
-      {
-        "name": "Hannah Leatiota",
-        "role": "Assistant Athletic Trainer/Drug Testing Coordinator  Men's Soccer, Women's Lacrosse",
-        "email": "hleatiota@flagler.edu",
-        "phone": "(904) 819-6493"
-      },
-      {
-        "name": "Connor Gettemy",
-        "role": "Director of Sports Performance   Men's Basketball, Volleyball, Women's Soccer, Women's Tennis, Women's Lacrosse",
-        "email": "cgettemy@flagler.edu",
-        "phone": "(904) 826-8681"
-      },
-      {
-        "name": "Gio Alfonzo",
-        "role": "Assistant Baseball Coach/Recruiting Coordinator",
-        "email": "galfonzo@flagler.edu",
-        "phone": "(904) 819-6203"
-      },
-      {
-        "name": "Cazzie Russell",
-        "role": "Special Assistant to the Head Coach",
-        "email": "crussell@flagler.edu"
-      },
-      {
-        "name": "Enola Savel",
-        "role": "Assistant Cross Country/Track Coach/Recruiting Coordinator",
-        "email": "esavel@flagler.edu",
-        "phone": "904 522 7751"
-      },
-      {
-        "name": "Santiago Cavanagh",
-        "role": "Director of Golf",
-        "email": "scavanagh@flagler.edu",
-        "phone": "(904) 819-6415"
-      }
-    ],
-    "assistants": [
-      "Karen Hudgins",
-      "Austin Slough",
-      "Jared Holmes",
-      "Martin Fiorentino",
-      "Hannah Leatiota",
-      "Gio Alfonzo",
-      "Cazzie Russell",
-      "Enola Savel"
-    ],
-    "email": "jdamon@flagler.edu",
-    "phone": "(904) 819-6252",
-    "athleticsUrl": "https://flaglerathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-238",
-    "school": "Georgia Southwestern",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "GA",
-    "headCoach": "Sam Cook",
-    "staff": [
-      {
-        "name": "Kevin O'Connor",
-        "role": "(229) 931-2230",
-        "email": "kevin.oconnor@gsw.edu"
-      },
-      {
-        "name": "Marcus Faison",
-        "role": "(229) 931-2221",
-        "email": "james.faison@gsw.edu"
-      },
-      {
-        "name": "Trae Bryant",
-        "role": "(229) 931-2284",
-        "email": "tremayne.bryant@gsw.edu"
-      },
-      {
-        "name": "Wade Jackson",
-        "role": "Staff",
-        "email": "wade.jackson@gsw.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "kevin.oconnor@gsw.edu",
-    "athleticsUrl": "https://gswcanes.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-239",
-    "school": "Lander",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "SC",
-    "headCoach": "Jason Roberts",
-    "staff": [
-      {
-        "name": "FH2 105",
-        "role": "Head Strength & Conditioning Coach (MBB, MLAX, WBB, WLAX, WREST)",
-        "email": "jjacobs@lander.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jjacobs@lander.edu",
-    "athleticsUrl": "https://landerbearcats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-240",
-    "school": "North Georgia",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "GA",
-    "headCoach": "Anthony Patel",
-    "staff": [
-      {
-        "name": "Dan Evans",
-        "role": "706-867-2808",
-        "email": "daniel.evans@ung.edu"
-      },
-      {
-        "name": "Ben Casanova",
-        "role": "706-867-2736",
-        "email": "benjamin.casanova@ung.edu"
-      },
-      {
-        "name": "Blake Stinson",
-        "role": "706-867-2751",
-        "email": "blake.stinson@ung.edu"
-      },
-      {
-        "name": "Joe Edwards",
-        "role": "Staff",
-        "email": "ryan.edwards@ung.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "daniel.evans@ung.edu",
-    "athleticsUrl": "https://ungathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-241",
-    "school": "Savannah State",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "GA",
-    "headCoach": "Lane Rivera",
-    "staff": [
-      {
-        "name": "Clevan Thompson",
-        "role": "Staff",
-        "email": "thompsoncl@savannahstate.edu"
-      },
-      {
-        "name": "Londen Berksteiner",
-        "role": "Staff",
-        "email": "berksteinerl@savannahstate.edu"
-      },
-      {
-        "name": "Randall  Moss",
-        "role": "Staff",
-        "email": "mossr@savannahstate.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "thompsoncl@savannahstate.edu",
-    "athleticsUrl": "https://ssuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-242",
-    "school": "South Carolina Beaufort",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "SC",
-    "headCoach": "Jake Brown",
-    "staff": [
-      {
-        "name": "Ron Fudala",
-        "role": "843.208.8064",
-        "email": "rfudala@uscb.edu"
-      },
-      {
-        "name": "Luke Dyer",
-        "role": "843.208.8063",
-        "email": "ldyer@uscb.edu"
-      },
-      {
-        "name": "Jaelen Flowers",
-        "role": "843.208.8063",
-        "email": "jaelenf@email.uscb.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "rfudala@uscb.edu",
-    "athleticsUrl": "https://uscbathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-243",
-    "school": "Young Harris",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "GA",
-    "headCoach": "Nolan Jimenez",
-    "staff": [
-      {
-        "name": "Michael Ross",
-        "role": "Director of Athletics",
-        "email": "maross@yhc.edu",
-        "phone": "706.379.5283"
-      },
-      {
-        "name": "Wayne McCullough",
-        "role": "Assistant Athletic Director for Facilities and Game Operations",
-        "email": "wmccullough@yhc.edu",
-        "phone": "706.379.5043"
-      },
-      {
-        "name": "Allie Craig Cruce",
-        "role": "Assistant Athletic Director for External Operations",
-        "email": "accruce@yhc.edu",
-        "phone": "706.379.5083"
-      },
-      {
-        "name": "Jamie Grodecki",
-        "role": "Associate Athletic Director for Compliance",
-        "email": "jmgrodecki@yhc.edu",
-        "phone": "706.379.5341"
-      },
-      {
-        "name": "Chandler Davis",
-        "role": "Assistant Director of Athletics for Sports Communications",
-        "email": "cdavis2@yhc.edu",
-        "phone": "706.379.5371"
-      },
-      {
-        "name": "Jared Sandler",
-        "role": "Insurance Coordinator",
-        "email": "jssandler@yhc.edu"
-      },
-      {
-        "name": "Wil Standard",
-        "role": "Assistant Director of Media & Communications",
-        "email": "wpstandard1@yhc.edu"
-      },
-      {
-        "name": "Crystal McCullough",
-        "role": "Director of Sports Performance",
-        "email": "cmccullough@yhc.edu",
-        "phone": "706.379.5159"
-      },
-      {
-        "name": "Mark Castle",
-        "role": "Assistant Coach",
-        "email": "mcastle@yhc.edu"
-      },
-      {
-        "name": "Torrence Lathon",
-        "role": "Assistant Coach",
-        "email": "tlathon@yhc.edu"
-      },
-      {
-        "name": "Jelani Johnson",
-        "role": "Assistant Coach",
-        "email": "jajohnson1@yhc.edu"
-      },
-      {
-        "name": "Teal Davis",
-        "role": "Assistant Coach",
-        "email": "sdavis1@yhc.edu"
-      },
-      {
-        "name": "Helen Tau",
-        "role": "Assistant Coach",
-        "email": "hfonyitau@yhc.edu"
-      },
-      {
-        "name": "John Lichtenwalner",
-        "role": "Director of Golf",
-        "email": "jlichtenwalner@yhc.edu"
-      },
-      {
-        "name": "Sam Scoba",
-        "role": "Assistant Coach/Recruiting Coordinator",
-        "email": "spscoba@yhc.edu",
-        "phone": "706.379.5081"
-      },
-      {
-        "name": "Jacob Haas",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Rachel Robb",
-        "role": "Assistant Coach",
-        "email": "rrobb@yhc.edu",
-        "phone": "205-470-3672"
-      },
-      {
-        "name": "Belle Hardwick",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Cameron Armer",
-        "role": "Assistant Coach",
-        "email": "cparmer@yhc.edu"
-      },
-      {
-        "name": "Jon Krieger",
-        "role": "Assistant Coach (GK)",
-        "email": ""
-      },
-      {
-        "name": "Matt Morton",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Sam Davis",
-        "role": "Assistant Coach",
-        "email": "sdavis@yhc.edu",
-        "phone": "706.379.5179"
-      },
-      {
-        "name": "Marcy O'Connor",
-        "role": "Director of Men's and Women's Tennis",
-        "email": "mhoconnor@yhc.edu",
-        "phone": "706.379.5257"
-      },
-      {
-        "name": "Roberto Bustillo",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Wayne McCullough",
-      "Allie Craig Cruce",
-      "Jamie Grodecki",
-      "Chandler Davis",
-      "Wil Standard",
-      "Mark Castle",
-      "Torrence Lathon",
-      "Jelani Johnson",
-      "Teal Davis",
-      "Helen Tau",
-      "Sam Scoba",
-      "Jacob Haas",
-      "Rachel Robb",
-      "Belle Hardwick",
-      "Cameron Armer",
-      "Jon Krieger",
-      "Matt Morton",
-      "Sam Davis",
-      "Roberto Bustillo"
-    ],
-    "email": "maross@yhc.edu",
-    "phone": "706.379.5283",
-    "athleticsUrl": "https://yhcathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
   },
   {
     "id": "d2-244",
@@ -38998,49 +38287,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-247",
-    "school": "USC Aiken",
-    "division": "NCAA D2",
-    "conference": "Peach Belt",
-    "state": "SC",
-    "headCoach": "Damon Gomez",
-    "staff": [
-      {
-        "name": "Mark Vanderslice",
-        "role": "803-641-3438",
-        "email": "markv@usca.edu"
-      },
-      {
-        "name": "T.J. Knight",
-        "role": "803-643-6864",
-        "email": "tj.knight@usca.edu"
-      },
-      {
-        "name": "Isaiah Campbell",
-        "role": "Staff",
-        "email": "isaiah.campbell@usca.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "markv@usca.edu",
-    "athleticsUrl": "https://pacersports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
     "id": "d2-248",
     "school": "UNC Pembroke",
     "division": "NCAA D2",
@@ -39076,860 +38322,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-249",
-    "school": "Adelphi",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "NY",
-    "headCoach": "John Rogers",
-    "staff": [
-      {
-        "name": "Dave Duke",
-        "role": "(516) 877-4239",
-        "email": "dduke@adelphi.edu"
-      },
-      {
-        "name": "Nick Stanton",
-        "role": "(516) 877-4239",
-        "email": "nstanton@adelphi.edu"
-      },
-      {
-        "name": "Mike Claxton",
-        "role": "(516) 877-4239",
-        "email": "mclaxton@adelphi.edu"
-      },
-      {
-        "name": "Tony Taber",
-        "role": "(516) 877-4239",
-        "email": "ataber@adelphi.edu"
-      },
-      {
-        "name": "Justin  Forest",
-        "role": "516-877-4667",
-        "email": "jforest@adelphi.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "dduke@adelphi.edu",
-    "athleticsUrl": "https://aupanthers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-250",
-    "school": "Assumption",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "MA",
-    "headCoach": "Ryan Roberts",
-    "staff": [
-      {
-        "name": "Scott Faucher",
-        "role": "(508) 767-7330",
-        "email": "sa.faucher@assumption.edu"
-      },
-      {
-        "name": "Andrew Bronstein",
-        "role": "Staff",
-        "email": "andrew.bronstein@assumption.edu"
-      },
-      {
-        "name": "Brandon Wright",
-        "role": "Staff",
-        "email": "b.wright@assumption.edu"
-      },
-      {
-        "name": "Corey Chiappone",
-        "role": "Staff",
-        "email": "corey.chiappone@assumption.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "sa.faucher@assumption.edu",
-    "athleticsUrl": "https://assumptiongreyhounds.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-251",
-    "school": "Bentley",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "MA",
-    "headCoach": "Benjamin Allen",
-    "staff": [
-      {
-        "name": "Vaughn Williams",
-        "role": "Director of Athletics",
-        "email": "vwilliams@bentley.edu",
-        "phone": "781-891-2256"
-      },
-      {
-        "name": "Courtney Finn",
-        "role": "Senior Associate Athletic Director, Internal Operations / SWA",
-        "email": "cfinn1@bentley.edu",
-        "phone": "781-891-2368"
-      },
-      {
-        "name": "Kevin Loftus",
-        "role": "Associate Athletic Director, External Operations",
-        "email": "kloftus@bentley.edu",
-        "phone": "781-891-2196"
-      },
-      {
-        "name": "Catie Noons",
-        "role": "Assistant Athletic Director, Compliance & Academics",
-        "email": "cnoons@bentley.edu",
-        "phone": "781-891-2218"
-      },
-      {
-        "name": "Dana Trivigno",
-        "role": "Assistant Athletic Director, Recreation & Competitive Sports",
-        "email": "dtrivigno@bentley.edu",
-        "phone": "781-891-2190"
-      },
-      {
-        "name": "Mark Andrick",
-        "role": "Assistant Athletic Director, Marketing & Promotions",
-        "email": "mandrick@bentley.edu",
-        "phone": "781-891-2791"
-      },
-      {
-        "name": "Gregor Walz",
-        "role": "Director of Athletic Communications (FB, VB, XC, MBB, WBB, BSB, SB, T&F, GLF)",
-        "email": "gwalz@bentley.edu",
-        "phone": "781-891-2074"
-      },
-      {
-        "name": "Julia Walsh",
-        "role": "Manager of Athletic Administration",
-        "email": "jwalsh@bentley.edu",
-        "phone": "781-891-2535"
-      },
-      {
-        "name": "Nicholas Sardina",
-        "role": "Manager, Arena Operations",
-        "email": "nsardina@bentley.edu",
-        "phone": "781-891-7112"
-      },
-      {
-        "name": "Ralph White",
-        "role": "Assistant Manager, Arena Operations",
-        "email": "rwhite@bentley.edu",
-        "phone": "781-891-2693"
-      },
-      {
-        "name": "Kurtis Knight",
-        "role": "Equipment Manager",
-        "email": "kknight@bentley.edu",
-        "phone": "781-891-2992"
-      },
-      {
-        "name": "Kyle Mack",
-        "role": "Assistant Director of Athletic Communications (MSOC, WSOC, FH, S&D, HKY, WLAX, MLAX)",
-        "email": "kmack@bentley.edu",
-        "phone": "781-891-2417"
-      },
-      {
-        "name": "Dick Lipe",
-        "role": "Sports Information Director Emeritus",
-        "email": "rlipe@bentley.edu",
-        "phone": "781-891-2334"
-      },
-      {
-        "name": "Felicia Korte",
-        "role": "Manager of Athletic Diversity & Inclusion | Senior Assistant Director of Fitness & Competitive Sports",
-        "email": "fkorte@bentley.edu",
-        "phone": "781-891-3401"
-      },
-      {
-        "name": "Trevon Samuels",
-        "role": "Senior Assistant Director of Intramural and Competitive Sports",
-        "email": "tsamuels@bentley.edu",
-        "phone": "781-891-3401"
-      },
-      {
-        "name": "Sam Edge",
-        "role": "Manager of Athletic Events and Marketing Promotions",
-        "email": "sedge@bentley.edu",
-        "phone": "781-891-2096"
-      },
-      {
-        "name": "Michael Dance",
-        "role": "Director of Athletic Performance",
-        "email": "mdance@bentley.edu"
-      },
-      {
-        "name": "Grace Carter",
-        "role": "Manager for Student Athlete Development",
-        "email": "gracecarter@bentley.edu",
-        "phone": "781-891-2936"
-      },
-      {
-        "name": "Ann McInerney",
-        "role": "Associate Women's Basketball Head Coach",
-        "email": "amcinerney@bentley.edu",
-        "phone": "781-891-2996"
-      },
-      {
-        "name": "Russ Antonevich",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Adam Griggs",
-        "role": "Associate Head Coach & Offensive Line Coach",
-        "email": "agriggs@bentley.edu",
-        "phone": "781-891-2338"
-      },
-      {
-        "name": "Jeff Moore",
-        "role": "Defensive Coordinator & Cornerbacks Coach",
-        "email": "jeffmoore@bentley.edu",
-        "phone": "781-216-7141"
-      },
-      {
-        "name": "Osho Omoyeni",
-        "role": "Defensive Line Coach & Recruiting Coordinator",
-        "email": "oomoyeni@bentley.edu"
-      },
-      {
-        "name": "Brendan  Smith",
-        "role": "Special Teams Coordinator & Safeties Coach",
-        "email": "brendansmith@bentley.edu"
-      },
-      {
-        "name": "Colin Stevens",
-        "role": "Director of Goaltending",
-        "email": ""
-      },
-      {
-        "name": "Kevin  Walsh",
-        "role": "Aquatics Director | Head Swimming and Diving Coach",
-        "email": "kevinwalsh@bentley.edu"
-      }
-    ],
-    "assistants": [
-      "Courtney Finn",
-      "Kevin Loftus",
-      "Catie Noons",
-      "Dana Trivigno",
-      "Mark Andrick",
-      "Ralph White",
-      "Kyle Mack",
-      "Felicia Korte",
-      "Trevon Samuels",
-      "Ann McInerney",
-      "Russ Antonevich",
-      "Adam Griggs"
-    ],
-    "email": "vwilliams@bentley.edu",
-    "phone": "781-891-2256",
-    "athleticsUrl": "https://bentleyfalcons.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-252",
-    "school": "Franklin Pierce",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "NH",
-    "headCoach": "Daniel Sanchez",
-    "staff": [
-      {
-        "name": "Mike Ruane",
-        "role": "(603) 899-4011",
-        "email": "ruanem@franklinpierce.edu"
-      },
-      {
-        "name": "Art Luptowski",
-        "role": "Staff",
-        "email": "luptowskia@franklinpierce.edu"
-      },
-      {
-        "name": "Jackson Brown",
-        "role": "Staff",
-        "email": "brownj25@live.franklinpierce.edu"
-      },
-      {
-        "name": "Nick Carter",
-        "role": "(603) 899-1143",
-        "email": "cartern@franklinpierce.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "ruanem@franklinpierce.edu",
-    "athleticsUrl": "https://fpuravens.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-253",
-    "school": "Le Moyne",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "NY",
-    "headCoach": "Thomas Alvarez",
-    "staff": [
-      {
-        "name": "Tim Fenton",
-        "role": "Deputy Athletic Director",
-        "email": "fentontl@lemoyne.edu",
-        "phone": "(315) 445-5478"
-      },
-      {
-        "name": "Eric MacCaull",
-        "role": "Senior Associate Athletics Director for Internal Support Services",
-        "email": "maccauej@lemoyne.edu",
-        "phone": "(315) 445-4487"
-      },
-      {
-        "name": "Liza Frank '16, M '18",
-        "role": "Associate Athletic Director for Student-Athlete Success and NCAA Compliance/SWA",
-        "email": "hilleglm@lemoyne.edu",
-        "phone": "(315) 445-4412"
-      },
-      {
-        "name": "Scott Peterson '94 MPH, MS, LAT, ATC",
-        "role": "Associate Athletics Director for Sports Medicine",
-        "email": "peterssm@lemoyne.edu",
-        "phone": "(315) 445-4686"
-      },
-      {
-        "name": "Craig Lane '07",
-        "role": "Assistant Athletics Director for Athletic Communications",
-        "email": "lanect@lemoyne.edu",
-        "phone": "(315) 445-4687"
-      },
-      {
-        "name": "Gianna Cooper",
-        "role": "Assistant Athletic Director for Marketing",
-        "email": "dixegf@lemoyne.edu",
-        "phone": "(315) 445-4422"
-      },
-      {
-        "name": "Brian Nolasco",
-        "role": "Assistant Athletics Director for NCAA Compliance",
-        "email": "nolascb@lemoyne.edu",
-        "phone": "(315) 445-4295"
-      },
-      {
-        "name": "Mike Robinson",
-        "role": "Assistant Director of Athletic Communications",
-        "email": "robinmit@lemoyne.edu",
-        "phone": "(315) 445-4423"
-      },
-      {
-        "name": "Cassidy Barrett '22, M '23",
-        "role": "Athletics Office Coordinator",
-        "email": "barretcj@lemoyne.edu",
-        "phone": "(315) 445-4450"
-      },
-      {
-        "name": "Matt Palumb",
-        "role": "Athletics Operations Coordinator",
-        "email": "palumbmh@lemoyne.edu",
-        "phone": "(315) 445-5495"
-      },
-      {
-        "name": "Madison Kaifas-Steiner",
-        "role": "Assistant Athletic Director for Recreation/Club Sports and Head Spirit Coach",
-        "email": "kaifasmp@lemoyne.edu",
-        "phone": "(315) 445-4257"
-      },
-      {
-        "name": "John Martin",
-        "role": "Assistant Athletic Director for Recreation and Head Women's Bowling Coach",
-        "email": "martijoe@lemoyne.edu"
-      }
-    ],
-    "assistants": [
-      "Eric MacCaull",
-      "Liza Frank '16, M '18",
-      "Scott Peterson '94 MPH, MS, LAT, ATC",
-      "Craig Lane '07",
-      "Gianna Cooper",
-      "Brian Nolasco",
-      "Mike Robinson",
-      "Madison Kaifas-Steiner",
-      "John Martin"
-    ],
-    "email": "fentontl@lemoyne.edu",
-    "phone": "(315) 445-5478",
-    "athleticsUrl": "https://lemoynedolphins.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-254",
-    "school": "Merrimack",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "MA",
-    "headCoach": "Mason Ramos",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gomack.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-255",
-    "school": "Pace",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "NY",
-    "headCoach": "Carson Gonzalez",
-    "staff": [
-      {
-        "name": "Matt Healing",
-        "role": "914-773-3273",
-        "email": "mhealing@pace.edu"
-      },
-      {
-        "name": "Tray Alexander",
-        "role": "914-773-3274",
-        "email": "talexander3@pace.edu"
-      },
-      {
-        "name": "Sean Rigothi",
-        "role": "Staff",
-        "email": "srigothi@pace.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "mhealing@pace.edu",
-    "athleticsUrl": "https://paceuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-256",
-    "school": "Saint Anselm",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "NH",
-    "headCoach": "Carson Morris",
-    "staff": [
-      {
-        "name": "Franco Bari",
-        "role": "Director of Intercollegiate Athletics",
-        "email": "athleticdirector@stlawu.edu",
-        "phone": "(315) 229-5790"
-      },
-      {
-        "name": "Randy LaBrake",
-        "role": "Senior Associate Director of Athletics  (D-I Compliance)",
-        "email": "rlabrake@stlawu.edu",
-        "phone": "(315) 229-5466"
-      },
-      {
-        "name": "Fran Grembowicz",
-        "role": "Associate Athletic Director/SWA/Coordinator of Academic Programs/Head Field Hockey Coach",
-        "email": "fgrembowicz@stlawu.edu",
-        "phone": "(315) 229-5780"
-      },
-      {
-        "name": "Brian Atkins",
-        "role": "Associate Athletic Director for Health, Performance and Wellness  (D-III Compliance)",
-        "email": "batkins@stlawu.edu",
-        "phone": "(315) 229-5835"
-      },
-      {
-        "name": "Mike Nellis",
-        "role": "Assistant Athletic Director for Communications and Marketing  (FB, VB, M/WXC, M/WBB, M/WSWIM, M/WT&F, SB)",
-        "email": "mnellis@stlawu.edu",
-        "phone": "(315) 229-5588"
-      },
-      {
-        "name": "Mike Mahoney",
-        "role": "Assistant Athletic Director for External Relations/Don Leet Head Men's Lacrosse Coach",
-        "email": "mmahoney@stlawu.edu",
-        "phone": "(315) 229-5786"
-      },
-      {
-        "name": "Meghan Nichols",
-        "role": "Assistant Sports Information Director  (WHKY, FH, M/WGOLF, M/WROW, ESPORTS, RIDING, M/WSKI, M/WLAX)",
-        "email": "mnichols@stlawu.edu",
-        "phone": "(315) 229-5986"
-      },
-      {
-        "name": "Isaac Beckstead",
-        "role": "Assistant Sports Information Director  (MHKY, M/WSOC, M/WSQ, M/WTEN, BSB)",
-        "email": "ibeckstead@stlawu.edu",
-        "phone": "(315) 229-5566"
-      },
-      {
-        "name": "Nikki Williams",
-        "role": "Associate Head Athletic Trainer",
-        "email": "nwilliams@stlawu.edu",
-        "phone": "(315) 229-5759"
-      },
-      {
-        "name": "Jon Lynch",
-        "role": "Stafford Fitness Center Director / Strength & Conditioning Coach",
-        "email": "jlynch@stlawu.edu",
-        "phone": "(315)229-5415"
-      },
-      {
-        "name": "Bill Bascom",
-        "role": "Equipment Operations Manager",
-        "email": "wbascom@stlawu.edu",
-        "phone": "(315) 229-5886"
-      },
-      {
-        "name": "Troy Holloway",
-        "role": "Equipment Manager",
-        "email": "tholloway@stlawu.edu",
-        "phone": "(315) 229-5796"
-      },
-      {
-        "name": "Jodi Canfield",
-        "role": "Interim Title IX Coordinator",
-        "email": "jcanfield@stlawu.edu",
-        "phone": "(315) 229-5334"
-      },
-      {
-        "name": "Aaron Todd",
-        "role": "Associate Director of Annual Athletics Giving",
-        "email": "atodd@stlawu.edu",
-        "phone": "(315) 229-5225"
-      },
-      {
-        "name": "Laura Lavoie",
-        "role": "Director of Wellness Education",
-        "email": "llavoie@stlawu.edu",
-        "phone": "(315) 229-5866"
-      },
-      {
-        "name": "Dominic Centofanti",
-        "role": "Defensive Coordinator, Defensive Line",
-        "email": "dcentofanti@stlawu.edu",
-        "phone": "(315) 229-5785"
-      },
-      {
-        "name": "Daniel Lawther",
-        "role": "Offensive Coordinator, Quarterbacks",
-        "email": "dlawther@stlawu.edu"
-      },
-      {
-        "name": "Trey Everson",
-        "role": "Recruiting Coordinator, Special Teams Coordinator, Defensive Backs",
-        "email": "teverson@stlawu.edu"
-      },
-      {
-        "name": "Tommy Hill",
-        "role": "Associate Head Men's Hockey Coach",
-        "email": "tmhill@stlawu.edu",
-        "phone": "(315) 229-1832"
-      },
-      {
-        "name": "Brendan Flanagan",
-        "role": "Coordinator of Hockey Operations",
-        "email": "bflanagan@stlawu.edu"
-      },
-      {
-        "name": "Ted Wisner",
-        "role": "Associate Head Women's Hockey Coach",
-        "email": "twisner@stlawu.edu",
-        "phone": "(315) 229-5850"
-      },
-      {
-        "name": "Mare MacDougall Bari",
-        "role": "Athletics Instructor / Associate Head Women’s Hockey Coach",
-        "email": "mmacdougall@stlawu.edu",
-        "phone": "(315) 229-5739"
-      },
-      {
-        "name": "Nick Hughes",
-        "role": "Director of Rowing, Head Women's Rowing Coach",
-        "email": "nhughes@stlawu.edu",
-        "phone": "(315) 229-5782"
-      },
-      {
-        "name": "George Repicky",
-        "role": "Associate Director of Rowing, Head Men's Rowing Coach",
-        "email": "grepicky@stlawu.edu",
-        "phone": "(315) 229-5941"
-      },
-      {
-        "name": "Rachel Curtiss",
-        "role": "Head Men's and Women's Swimming Coach, Aquatics Director",
-        "email": "rcurtiss@stlawu.edu",
-        "phone": "(315) 229-5884"
-      }
-    ],
-    "assistants": [
-      "Randy LaBrake",
-      "Fran Grembowicz",
-      "Brian Atkins",
-      "Mike Nellis",
-      "Mike Mahoney",
-      "Meghan Nichols",
-      "Isaac Beckstead",
-      "Nikki Williams",
-      "Aaron Todd",
-      "Tommy Hill",
-      "Ted Wisner",
-      "Mare MacDougall Bari",
-      "George Repicky"
-    ],
-    "email": "athleticdirector@stlawu.edu",
-    "phone": "(315) 229-5790",
-    "athleticsUrl": "https://saintsathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-257",
-    "school": "Saint Michael's",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "VT",
-    "headCoach": "Lane Lopez",
-    "staff": [
-      {
-        "name": "t_bask",
-        "role": "Associate Head Coach",
-        "email": "tbaskin@smcvt.edu"
-      }
-    ],
-    "assistants": [
-      "t_bask"
-    ],
-    "email": "tbaskin@smcvt.edu",
-    "athleticsUrl": "https://smcathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-258",
-    "school": "Southern Connecticut State",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "CT",
-    "headCoach": "Kyle Johnson",
-    "staff": [
-      {
-        "name": "Scott Burrell",
-        "role": "203-392-6017",
-        "email": "fogelm1@southernct.edu"
-      },
-      {
-        "name": "Mark Fogel",
-        "role": "203-392-6017",
-        "email": "fogelm1@southernct.edu"
-      },
-      {
-        "name": "Jessica Case",
-        "role": "203-392-5412",
-        "email": "casej5@southernct.edu"
-      },
-      {
-        "name": "Sam Trumbley",
-        "role": "Staff",
-        "email": "trumbleys1@southernct.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "fogelm1@southernct.edu",
-    "athleticsUrl": "https://scsuowls.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-259",
-    "school": "American International",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "MA",
-    "headCoach": "Matthew Taylor",
-    "staff": [
-      {
-        "name": "subscribe to our newsletter",
-        "role": "Staff",
-        "email": "info@aiathletics.com"
-      }
-    ],
-    "assistants": [],
-    "email": "info@aiathletics.com",
-    "athleticsUrl": "https://aiathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-260",
-    "school": "Saint Rose",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "NY",
-    "headCoach": "Grant Alvarez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://saintroseathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
     "id": "d2-261",
     "school": "New Haven",
     "division": "NCAA D2",
@@ -39957,1203 +38349,16 @@ export const SEED_COACHES: Coach[] = [
     "region": "Northeast"
   },
   {
-    "id": "d2-262",
-    "school": "Barton",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "NC",
-    "headCoach": "Robert Green",
-    "staff": [
-      {
-        "name": "Joel Zimmerman",
-        "role": "(252) 399-6511",
-        "email": "jdzimmerman@barton.edu"
-      },
-      {
-        "name": "Mike Baez",
-        "role": "Staff",
-        "email": "mabaez@barton.edu"
-      },
-      {
-        "name": "Jawann Baker",
-        "role": "Staff",
-        "email": "jbaker@barton.edu"
-      },
-      {
-        "name": "Francesca Harvey",
-        "role": "(252) 399-6610",
-        "email": "faharvey@barton.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jdzimmerman@barton.edu",
-    "athleticsUrl": "https://bartonbulldogs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-263",
-    "school": "Chowan",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "NC",
-    "headCoach": "John Jones",
-    "staff": [
-      {
-        "name": "Rob Burke",
-        "role": "(252) 398-6284",
-        "email": "rjburke@chowan.edu"
-      },
-      {
-        "name": "Alex  Lewis",
-        "role": "(252) 398-6286",
-        "email": "aclewis@chowan.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "rjburke@chowan.edu",
-    "athleticsUrl": "https://gocuhawks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-264",
-    "school": "Emmanuel",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "NC",
-    "headCoach": "Gavin Ramos",
-    "staff": [
-      {
-        "name": "TJ Rosene",
-        "role": "706-245-2856",
-        "email": "trosene@ec.edu"
-      },
-      {
-        "name": "Graham Maxwell",
-        "role": "706-680-0739",
-        "email": "gmaxwell@ec.edu"
-      },
-      {
-        "name": "Trey Garey",
-        "role": "Staff",
-        "email": "trey.garey@ec.edu"
-      },
-      {
-        "name": "Ethan  Morris",
-        "role": "770-846-6338",
-        "email": "ethan.morris@ec.edu"
-      },
-      {
-        "name": "John Kenoye",
-        "role": "Staff",
-        "email": "keno31798@ec.edu"
-      },
-      {
-        "name": "Jack Muller",
-        "role": "912-224-9836",
-        "email": "jack.muller@ec.edu"
-      },
-      {
-        "name": "Jordan Lane",
-        "role": "423-381-9116",
-        "email": "jordan.lane@ec.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "trosene@ec.edu",
-    "athleticsUrl": "https://goeulions.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-265",
-    "school": "Erskine",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "SC",
-    "headCoach": "Donald Gomez",
-    "staff": [
-      {
-        "name": "Mark Peeler",
-        "role": "Director of Athletics",
-        "email": "mlp@erskine.edu",
-        "phone": "864-379-8850"
-      },
-      {
-        "name": "Drew Wallace",
-        "role": "Deputy Director of Athletics",
-        "email": "dwallace@erskine.edu",
-        "phone": "864-379-8829"
-      },
-      {
-        "name": "Thomas Holland",
-        "role": "Associate Athletic Director for Compliance and Fundraising",
-        "email": "tholland@erskine.edu",
-        "phone": "864-379-8859"
-      },
-      {
-        "name": "Ben Auten",
-        "role": "Associate Athletic Director for Media Relations & Broadcasting",
-        "email": "auten@erskine.edu"
-      },
-      {
-        "name": "Patrick Davenport",
-        "role": "Associate Athletic Director for Operations & Events",
-        "email": "patrick.davenport@erskine.edu"
-      },
-      {
-        "name": "Lora  Greenway",
-        "role": "Assistant Athletic Director for Marketing & Athletic Insurance",
-        "email": "greenway@erskine.edu"
-      },
-      {
-        "name": "Maddie Proffitt",
-        "role": "Assistant Athletic Director for Internal Operations",
-        "email": "madison.proffitt@erskine.edu"
-      },
-      {
-        "name": "Shap Boyd",
-        "role": "Associate Athletic Director for Facility Planning",
-        "email": "",
-        "phone": "864-379-8852"
-      },
-      {
-        "name": "Carly Rogers",
-        "role": "Athletic Recruiting Coordinator - Admissions",
-        "email": "carly.rogers@erskine.edu",
-        "phone": "864-379-8710"
-      },
-      {
-        "name": "Jamie Wolff",
-        "role": "Athletic Recruiting Coordinator - Admissions",
-        "email": "wolff@erskine.edu"
-      },
-      {
-        "name": "Dylan Truslow",
-        "role": "Head Football Athletic Trainer (FB, CHEER, DANCE, FLAG) / Strength & Conditioning Coach",
-        "email": "truslow@erskine.edu"
-      },
-      {
-        "name": "Thomas Wheeler",
-        "role": "Assistant Baseball Coach / Recruiting Coordinator",
-        "email": "wheeler@erskine.edu"
-      },
-      {
-        "name": "Tyler Wheeler",
-        "role": "Assistant Baseball Coach / Head Developmental Coach",
-        "email": "twheeler@erskine.edu"
-      },
-      {
-        "name": "Jake Driggers",
-        "role": "Assistant Baseball Coach / Developmental Pitching Coach",
-        "email": "driggers@erskine.edu"
-      },
-      {
-        "name": "Hannah Bateman",
-        "role": "Director of Sport Performance - Baseball",
-        "email": ""
-      },
-      {
-        "name": "Jeremy Heinold",
-        "role": "Director of Cross Country / Track & Field",
-        "email": "heinold@erskine.edu"
-      },
-      {
-        "name": "Drew  Wallace",
-        "role": "Director of Flag Football",
-        "email": "dwallace@erskine.edu"
-      },
-      {
-        "name": "Terry Anton",
-        "role": "Offensive Coordinator",
-        "email": "terry.anton@erskine.edu"
-      },
-      {
-        "name": "Dez Hopkins",
-        "role": "Cornerbacks Coach / Social Media Coordinator / Video Coordinator",
-        "email": "dez.hopkins@erskine.edu"
-      },
-      {
-        "name": "Chris Williams",
-        "role": "Linebackers Coach / Special Teams Coordinator / Recruiting Coordinator",
-        "email": "chris.williams@erskine.edu"
-      },
-      {
-        "name": "Jason Allen",
-        "role": "Director of Golf / Head Women's Golf Coach",
-        "email": "allen@erskine.edu",
-        "phone": "864-379-8706"
-      },
-      {
-        "name": "DJ Freese",
-        "role": "Men's Golf Assistant Coach",
-        "email": "freese@erskine.edu"
-      },
-      {
-        "name": "Caleb Coker",
-        "role": "Men's Golf Assistant Coach",
-        "email": "coker@erskine.edu"
-      },
-      {
-        "name": "Bradley Kirby-Brisley",
-        "role": "Men's Soccer Assistant Coach",
-        "email": "kirby-brisley@erskine.edu"
-      },
-      {
-        "name": "Connor Hutto",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Thomas Holland",
-      "Ben Auten",
-      "Patrick Davenport",
-      "Lora  Greenway",
-      "Maddie Proffitt",
-      "Shap Boyd",
-      "Thomas Wheeler",
-      "Tyler Wheeler",
-      "Jake Driggers",
-      "DJ Freese",
-      "Caleb Coker",
-      "Bradley Kirby-Brisley",
-      "Connor Hutto"
-    ],
-    "email": "mlp@erskine.edu",
-    "phone": "864-379-8850",
-    "athleticsUrl": "https://erskinesports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-266",
-    "school": "King",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "TN",
-    "headCoach": "Carlos Martinez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://kingathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-267",
-    "school": "Lees-McRae",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "NC",
-    "headCoach": "Larry Myers",
-    "staff": [
-      {
-        "name": "Desean Motley",
-        "role": "(828) 898-8747",
-        "email": "motleyd@lmc.edu"
-      },
-      {
-        "name": "Alex Biggerstaff",
-        "role": "(828) 898-8855",
-        "email": "biggerstaffa@lmc.edu"
-      },
-      {
-        "name": "Kevin Phillips",
-        "role": "(828) 898-8944",
-        "email": "phillipsk@lmc.edu"
-      },
-      {
-        "name": "Trent Burleson",
-        "role": "(828) 898-2438",
-        "email": "burlesont@lmc.edu"
-      },
-      {
-        "name": "Lucas Carson",
-        "role": "(828) 898-8868",
-        "email": "carsonl@lmc.edu"
-      },
-      {
-        "name": "Blake Smith",
-        "role": "(828) 898-8725",
-        "email": "smithn@lmc.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "motleyd@lmc.edu",
-    "athleticsUrl": "https://lmcbobcats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-268",
-    "school": "Mount Olive",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "NC",
-    "headCoach": "Bobby Flores",
-    "staff": [
-      {
-        "name": "Zach Grant",
-        "role": "919-658-1665",
-        "email": "zgrant@umo.edu"
-      },
-      {
-        "name": "Dylan Gottuso",
-        "role": "Staff",
-        "email": "dcg7360@umo.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "zgrant@umo.edu",
-    "athleticsUrl": "https://umotrojans.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-269",
-    "school": "North Greenville",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "SC",
-    "headCoach": "Kenny Patel",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://ngathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-270",
-    "school": "Southern Wesleyan",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "SC",
-    "headCoach": "Richard Clark",
-    "staff": [
-      {
-        "name": "Mike Gillespie",
-        "role": "Deputy Athletic Director / Director of Compliance",
-        "email": "mgillespie@swu.edu",
-        "phone": "864-644-5304"
-      },
-      {
-        "name": "Lindsey Schneider",
-        "role": "Head Lacrosse Coach / Assistant Athletic Director / Senior Woman Administrator",
-        "email": "lschneider@swu.edu",
-        "phone": "864-644-5309"
-      },
-      {
-        "name": "Emily Germain",
-        "role": "Athletics Business Coordinator",
-        "email": "egermain@swu.edu"
-      },
-      {
-        "name": "Melissa Frazier",
-        "role": "Title IX Coordinator",
-        "email": "mfrazier@swu.edu",
-        "phone": "864-644-5483"
-      },
-      {
-        "name": "Grace Eckert",
-        "role": "Sports Information Director",
-        "email": "geckert@swu.edu",
-        "phone": "404-955-6965"
-      },
-      {
-        "name": "Sydney Bellamy",
-        "role": "Assistant Volleyball Coach / Athletic Operations and Facilities Manager",
-        "email": "sbellamy@swu.edu"
-      },
-      {
-        "name": "Gabrielle Salazar Balon",
-        "role": "Athletic Academic Coordinator",
-        "email": "gsalazar@swu.edu"
-      },
-      {
-        "name": "Jackson DeJohn",
-        "role": "Assistant Coach / Recruiting Coordinator / Catching Coach",
-        "email": "jdejohn@swu.edu"
-      },
-      {
-        "name": "Nolan Evatt",
-        "role": "Graduate Assistant Coach",
-        "email": "n163400evatt@mail.swu.edu"
-      },
-      {
-        "name": "Peyton Starkey",
-        "role": "Graduate Assistant Coach",
-        "email": "pstarkey6928@mail.swu.edu"
-      },
-      {
-        "name": "Emileigh Swords",
-        "role": "Baseball Operations Manager",
-        "email": ""
-      },
-      {
-        "name": "JaVon Summers",
-        "role": "Associate Head Coach",
-        "email": "jsummers@swu.edu"
-      },
-      {
-        "name": "Ryan Breazeale",
-        "role": "Assistant Coach",
-        "email": "rbreazeale@swu.edu"
-      },
-      {
-        "name": "Logan Hockaday",
-        "role": "Assistant Coach",
-        "email": "lhockaday@swu.edu"
-      },
-      {
-        "name": "Noah Nicholson",
-        "role": "Student Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Bryant Hedgeman",
-        "role": "Assistant Coach",
-        "email": "bhedgeman@swu.edu"
-      },
-      {
-        "name": "Jesse Sauve",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Adrian Guzman",
-        "role": "Assistant Coach / Goalkeeper Coach",
-        "email": "aguzman@swu.edu",
-        "phone": "678-910-5149"
-      },
-      {
-        "name": "Oker Hernandez",
-        "role": "Assistant Coach",
-        "email": "ohernandez@swu.edu"
-      },
-      {
-        "name": "Jon-Luke Rodriguez",
-        "role": "Assistant Coach",
-        "email": "jrodriguez@swu.edu",
-        "phone": "908-418-7148"
-      },
-      {
-        "name": "Karen Meneses",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Nicole Meneses",
-        "role": "Social Media Manager",
-        "email": ""
-      },
-      {
-        "name": "Maddie McClurie",
-        "role": "Team Manager",
-        "email": ""
-      },
-      {
-        "name": "Kari Dean",
-        "role": "Team Manager",
-        "email": ""
-      },
-      {
-        "name": "Marquasha Myers",
-        "role": "Assistant Track & Field Coach / Recruiting Coordinator",
-        "email": "mmyers@swu.edu"
-      }
-    ],
-    "assistants": [
-      "Lindsey Schneider",
-      "Sydney Bellamy",
-      "Jackson DeJohn",
-      "Nolan Evatt",
-      "Peyton Starkey",
-      "JaVon Summers",
-      "Ryan Breazeale",
-      "Logan Hockaday",
-      "Noah Nicholson",
-      "Bryant Hedgeman",
-      "Jesse Sauve",
-      "Adrian Guzman",
-      "Oker Hernandez",
-      "Jon-Luke Rodriguez",
-      "Karen Meneses",
-      "Marquasha Myers"
-    ],
-    "email": "mgillespie@swu.edu",
-    "phone": "864-644-5304",
-    "athleticsUrl": "https://swuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-271",
-    "school": "Belmont Abbey",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "NC",
-    "headCoach": "Justin Sanders",
-    "staff": [
-      {
-        "name": "David Belfield",
-        "role": "Staff",
-        "email": "davidbelfield@bac.edu"
-      },
-      {
-        "name": "Riley McGillan",
-        "role": "Staff",
-        "email": "rileymcgillan@bac.edu"
-      },
-      {
-        "name": "Tyrell McDowell",
-        "role": "Staff",
-        "email": "tyrellmcdowell@bac.edu"
-      },
-      {
-        "name": "Arlo Washington",
-        "role": "Staff",
-        "email": "arlowashington@bac.edu"
-      },
-      {
-        "name": "Jason Zielinski",
-        "role": "Staff",
-        "email": "jasonzielinski@abbey.bac.edu"
-      },
-      {
-        "name": "Dan Rohan",
-        "role": "Staff",
-        "email": "danielrohan@bac.edu"
-      },
-      {
-        "name": "Jim Stephan",
-        "role": "704-461-5049",
-        "email": "jimstephan@bac.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "davidbelfield@bac.edu",
-    "athleticsUrl": "https://abbeyathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-272",
-    "school": "Chowan",
-    "division": "NCAA D2",
-    "conference": "Conference Carolinas",
-    "state": "NC",
-    "headCoach": "Curtis Garcia",
-    "staff": [
-      {
-        "name": "Rob Burke",
-        "role": "(252) 398-6284",
-        "email": "rjburke@chowan.edu"
-      },
-      {
-        "name": "Alex  Lewis",
-        "role": "(252) 398-6286",
-        "email": "aclewis@chowan.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "rjburke@chowan.edu",
-    "athleticsUrl": "https://gocuhawks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-273",
-    "school": "Alaska Anchorage",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "AK",
-    "headCoach": "Joseph Gutierrez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://uaaathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d2-274",
-    "school": "Alaska Fairbanks",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "AK",
-    "headCoach": "Quincy Lewis",
-    "staff": [
-      {
-        "name": "Frank Ostanik",
-        "role": "907-474-5937",
-        "email": "fsostanik@alaska.edu"
-      },
-      {
-        "name": "Jamayne Potts",
-        "role": "Staff",
-        "email": "jwpotts@alaska.edu"
-      },
-      {
-        "name": "Terrell Peter",
-        "role": "Staff",
-        "email": "tjpeter4@alaska.edu"
-      },
-      {
-        "name": "Thomas Malone",
-        "role": "907-474-6801",
-        "email": "tamalone@alaska.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "fsostanik@alaska.edu",
-    "athleticsUrl": "https://alaskananooks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-275",
-    "school": "Central Washington",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "WA",
-    "headCoach": "Tyrell Myers",
-    "staff": [
-      {
-        "name": "Lewis-Clark State, 2013",
-        "role": "Associate Head Men's Basketball Coach",
-        "email": "drew.church@cwu.edu"
-      },
-      {
-        "name": "Central Washington",
-        "role": "Assistant Coach",
-        "email": "cade.schindele@cwu.edu"
-      },
-      {
-        "name": "Pacific Lutheran, 2012",
-        "role": "Director of Strength & Conditioning",
-        "email": "erik.hoium@cwu.edu",
-        "phone": "509-963-2021"
-      }
-    ],
-    "assistants": [
-      "Lewis-Clark State, 2013",
-      "Central Washington"
-    ],
-    "email": "drew.church@cwu.edu",
-    "phone": "509-963-2021",
-    "athleticsUrl": "https://wildcatsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-276",
-    "school": "Northwest Nazarene",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "ID",
-    "headCoach": "Kyle Cooper",
-    "staff": [
-      {
-        "name": "Jon Hawkins",
-        "role": "208-467-8858",
-        "email": "mensbasketball@nnu.edu"
-      },
-      {
-        "name": "Chris Dendinger",
-        "role": "208-467-8304",
-        "email": "cdendinger@nnu.edu"
-      },
-      {
-        "name": "Greg Hawkins",
-        "role": "Staff",
-        "email": "mensbasketball@nnu.edu"
-      },
-      {
-        "name": "Aaron Cufr",
-        "role": "Staff",
-        "email": "acufr@nnu.edu"
-      },
-      {
-        "name": "Levi Wenrich",
-        "role": "Staff",
-        "email": "mensbasketball@nnu.edu"
-      },
-      {
-        "name": "Andrew Anawalt",
-        "role": "Staff",
-        "email": "mensbasketball@nnu.edu"
-      },
-      {
-        "name": "Todd Johnston",
-        "role": "208-467-8860",
-        "email": "toddjohnston@nnu.edu"
-      },
-      {
-        "name": "Josh Heidegger",
-        "role": "Staff",
-        "email": "jheidegger@nnu.edu"
-      },
-      {
-        "name": "Jarod Gonzales",
-        "role": "Staff",
-        "email": "jarodgonzales@my.nnu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "mensbasketball@nnu.edu",
-    "athleticsUrl": "https://nnusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-277",
-    "school": "Saint Martin's",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "WA",
-    "headCoach": "Ethan Torres",
-    "staff": [
-      {
-        "name": "Aaron Landon",
-        "role": "360-438-4551",
-        "email": "alandon@stmartin.edu"
-      },
-      {
-        "name": "Tyler Velasquez",
-        "role": "Staff",
-        "email": "tvelasquez@stmartin.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "alandon@stmartin.edu",
-    "athleticsUrl": "https://smusaints.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-278",
-    "school": "Seattle Pacific",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "WA",
-    "headCoach": "Jake Mitchell",
-    "staff": [
-      {
-        "name": "Keffrey Fazio",
-        "role": "(206) 281-2989",
-        "email": "faziok@spu.edu"
-      },
-      {
-        "name": "Donald Rollman",
-        "role": "Staff",
-        "email": "rollmand@spu.edu"
-      },
-      {
-        "name": "David Choi",
-        "role": "Staff",
-        "email": "dchoi@spu.edu"
-      },
-      {
-        "name": "George Parker",
-        "role": "Staff",
-        "email": "parkeg@spu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "faziok@spu.edu",
-    "athleticsUrl": "https://spufalcons.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-279",
-    "school": "Western Oregon",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "OR",
-    "headCoach": "Ian Watson",
-    "staff": [
-      {
-        "name": "Ryan Orton",
-        "role": "503-751-4030",
-        "email": "ortonr@wou.edu"
-      },
-      {
-        "name": "Chris Reeves",
-        "role": "503-838-9489",
-        "email": "reevesc@wou.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "ortonr@wou.edu",
-    "athleticsUrl": "https://wouwolves.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-280",
-    "school": "Montana Tech",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "MT",
-    "headCoach": "Trevor Garcia",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://mtechathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "d2-281",
-    "school": "Montana State Billings",
-    "division": "NCAA D2",
-    "conference": "Great Northwest",
-    "state": "MT",
-    "headCoach": "Kenny Wright",
-    "staff": [
-      {
-        "name": "Andrew Bonner",
-        "role": "Interim Director of Athletics",
-        "email": "andrew.bonner@msubillings.edu",
-        "phone": "406-657-2061"
-      },
-      {
-        "name": "Rebekah (Tsatsa) Gasner",
-        "role": "Associate Athletic Director for Compliance & Student-Athlete Services/Senior Woman Administrator",
-        "email": "rebekah.gasner@msubillings.edu",
-        "phone": "406-657-2282"
-      },
-      {
-        "name": "Hollie West",
-        "role": "Associate Athletic Director for Marketing & Events",
-        "email": "hollie.west@msubillings.edu",
-        "phone": "406-896-5934"
-      },
-      {
-        "name": "Denise Wynia",
-        "role": "Administrative Assistant - Business Operations",
-        "email": "dwynia@msubillings.edu",
-        "phone": "406-657-2369"
-      },
-      {
-        "name": "Logan Tracy",
-        "role": "Assistant Athletic Director for Communications (WSOC, M/W XC, WBB, M/W T&F, SB)",
-        "email": "logan.tracy@msubillings.edu",
-        "phone": "406-657-2130"
-      },
-      {
-        "name": "Hayden Foltz",
-        "role": "Assistant Athletic Director for Communications (VB, MBB, Baseball, M/W Golf)",
-        "email": "hayden.foltz@msubillings.edu",
-        "phone": "(406)-896-5917"
-      },
-      {
-        "name": "Alisha Breen",
-        "role": "Associate Head Women's Basketball Coach",
-        "email": "alisha.breen@msubillings.edu",
-        "phone": "406-657-2346"
-      }
-    ],
-    "assistants": [
-      "Rebekah (Tsatsa) Gasner",
-      "Hollie West",
-      "Denise Wynia",
-      "Logan Tracy",
-      "Hayden Foltz",
-      "Alisha Breen"
-    ],
-    "email": "andrew.bonner@msubillings.edu",
-    "phone": "406-657-2061",
-    "athleticsUrl": "https://msubsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
     "id": "d2-282",
     "school": "Simon Fraser",
     "division": "NCAA D2",
     "conference": "Great Northwest",
     "state": "BC",
     "headCoach": "Finn Peterson",
-    "staff": [
-      {
-        "name": "Luke McConnell",
-        "role": "814-472-3277",
-        "email": "lukemcconnell@francis.edu"
-      },
-      {
-        "name": "Taylor Johns",
-        "role": "814-472-3762",
-        "email": "tjohns@francis.edu"
-      }
-    ],
+    "staff": [],
     "assistants": [],
-    "email": "lukemcconnell@francis.edu",
-    "athleticsUrl": "https://sfuathletics.com",
+    "email": "",
+    "athleticsUrl": "https://www.sfu.ca",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -41167,467 +38372,8 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Other"
-  },
-  {
-    "id": "d2-283",
-    "school": "Post",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "CT",
-    "headCoach": "Malcolm Ruiz",
-    "staff": [
-      {
-        "name": "Marc Kuntz",
-        "role": "203-596-8335",
-        "email": "mkuntz@post.edu"
-      },
-      {
-        "name": "Mark Carbone",
-        "role": "Staff",
-        "email": "mark.carbone@post.edu"
-      },
-      {
-        "name": "Zack Penn",
-        "role": "Staff",
-        "email": "zachary.penn@post.edu"
-      },
-      {
-        "name": "Chris Tipton",
-        "role": "Staff",
-        "email": "ctipton@post.edu"
-      },
-      {
-        "name": "Julie Meyer-Jones",
-        "role": "203-568-1614",
-        "email": "jmeyer@post.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "mkuntz@post.edu",
-    "athleticsUrl": "https://posteagles.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-284",
-    "school": "St. Thomas Aquinas",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "NY",
-    "headCoach": "Cole Hughes",
-    "staff": [
-      {
-        "name": "D'Vonne Trumbo",
-        "role": "Men's Basketball Associate Head Coach & Recruiting Coordinator",
-        "email": "dtrumbo@stac.edu",
-        "phone": "845-398-4056"
-      },
-      {
-        "name": "Connor Birchard",
-        "role": "Men's Basketball Assistant - Player Development",
-        "email": "cbirchar@stac.edu",
-        "phone": "845-398-4056"
-      }
-    ],
-    "assistants": [
-      "D'Vonne Trumbo",
-      "Connor Birchard"
-    ],
-    "email": "dtrumbo@stac.edu",
-    "phone": "845-398-4056",
-    "athleticsUrl": "https://stacathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-285",
-    "school": "Daemen",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "NY",
-    "headCoach": "Trevor Gutierrez",
-    "staff": [
-      {
-        "name": "Ryan Grandits",
-        "role": "(716) 839-8380",
-        "email": "rgrandit@daemen.edu"
-      },
-      {
-        "name": "Chance Wright",
-        "role": "716-839-7358",
-        "email": "cwright1@daemen.edu"
-      },
-      {
-        "name": "Traci Murphy",
-        "role": "(716) 839-8346",
-        "email": "tmurphy@daemen.edu"
-      },
-      {
-        "name": "Jeff Sage",
-        "role": "(716) 839-8220",
-        "email": "jsage@daemen.edu"
-      },
-      {
-        "name": "Mary Margaret Johnson",
-        "role": "(716) 839-7698",
-        "email": "mmjohnso@daemen.edu"
-      },
-      {
-        "name": "TJ LaVigne",
-        "role": "Staff",
-        "email": "tlavigne@daemen.edu"
-      },
-      {
-        "name": "Nicole Sheehan",
-        "role": "Staff",
-        "email": "nsheeha1@daemen.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "rgrandit@daemen.edu",
-    "athleticsUrl": "https://daemenwildcats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-286",
-    "school": "Molloy",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "NY",
-    "headCoach": "Damon Perez",
-    "staff": [
-      {
-        "name": "Joe Conefry",
-        "role": "516-323-3612",
-        "email": "jconefry@molloy.edu"
-      },
-      {
-        "name": "Joseph Mantesta",
-        "role": "Staff",
-        "email": "jmantesta@molloy.edu"
-      },
-      {
-        "name": "AJ Allen",
-        "role": "Staff",
-        "email": "aallen2@molloy.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jconefry@molloy.edu",
-    "athleticsUrl": "https://molloylions.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-287",
-    "school": "D'Youville",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "NY",
-    "headCoach": "Kyle Flores",
-    "staff": [
-      {
-        "name": "Andy Stark",
-        "role": "Staff",
-        "email": "starka@dyu.edu"
-      },
-      {
-        "name": "Adam Bartley",
-        "role": "Staff",
-        "email": "bartleya@dyu.edu"
-      },
-      {
-        "name": "Jake Sweeney",
-        "role": "Staff",
-        "email": "sweeneyj@dyu.edu"
-      },
-      {
-        "name": "Ona Halladay",
-        "role": "(716) 829-8304",
-        "email": "halladay@dyu.edu"
-      },
-      {
-        "name": "Michael Plandowski",
-        "role": "Staff",
-        "email": "plandowm@dyu.edu"
-      },
-      {
-        "name": "Andrew Lanphere",
-        "role": "Staff",
-        "email": "lanphera@dyu.edu"
-      },
-      {
-        "name": "Andy Rogacki",
-        "role": "(585) 813-9612",
-        "email": "rogackia@dyu.edu"
-      },
-      {
-        "name": "Jacob Kopasz",
-        "role": "Staff",
-        "email": "kopaszj@dyu.edu"
-      },
-      {
-        "name": "Bob Neumann",
-        "role": "(716)829-7555",
-        "email": "neumannr@dyu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "starka@dyu.edu",
-    "athleticsUrl": "https://dyusaints.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-288",
-    "school": "Goldey-Beacom",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "DE",
-    "headCoach": "Nolan Smith",
-    "staff": [
-      {
-        "name": "Jeremy Benoit",
-        "role": "Director of Athletics",
-        "email": "benoit@gbc.edu",
-        "phone": "302-225-6213"
-      },
-      {
-        "name": "Derek Crudele",
-        "role": "Sports Information Director",
-        "email": "crudele@gbc.edu",
-        "phone": "302-225-6330"
-      },
-      {
-        "name": "Matt Trate",
-        "role": "Associate Head Baseball Coach",
-        "email": "trate@gbc.edu"
-      },
-      {
-        "name": "James Toe",
-        "role": "Associate Head Men's Soccer Coach",
-        "email": ""
-      },
-      {
-        "name": "Yosef Weiss",
-        "role": "Men's Soccer Manager/Director of Analytics",
-        "email": "weissy@gbc.edu"
-      },
-      {
-        "name": "Juli Greep",
-        "role": "Director of Softball Operations/Pitching Coach",
-        "email": "greepj@gbc.edu"
-      }
-    ],
-    "assistants": [
-      "Matt Trate",
-      "James Toe"
-    ],
-    "email": "benoit@gbc.edu",
-    "phone": "302-225-6213",
-    "athleticsUrl": "https://gbcathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-289",
-    "school": "Holy Family",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "PA",
-    "headCoach": "Andrew Brown",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://holyfamilyathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-290",
-    "school": "Georgian Court",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "NJ",
-    "headCoach": "Kyle Myers",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gcathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-291",
-    "school": "Dominican",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "NY",
-    "headCoach": "Jamal Scott",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://dcpanthers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-292",
-    "school": "Chestnut Hill",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "PA",
-    "headCoach": "Dylan Sanders",
-    "staff": [
-      {
-        "name": "Andrew Radomicki",
-        "role": "215-248-7060",
-        "email": "radomickia@chc.edu"
-      },
-      {
-        "name": "Omar Jackson",
-        "role": "Staff",
-        "email": "jacksono@chc.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "radomickia@chc.edu",
-    "athleticsUrl": "https://griffinathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
   },
   {
     "id": "d2-293",
@@ -41874,499 +38620,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Northeast"
   },
   {
-    "id": "d2-295",
-    "school": "Virginia Union",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "VA",
-    "headCoach": "Jonathan Collins",
-    "staff": [
-      {
-        "name": "A.J. English",
-        "role": "Staff",
-        "email": "ajenglish@vuu.edu"
-      },
-      {
-        "name": "Jerome  Furtado",
-        "role": "804-257-5479",
-        "email": "jdfurtado@vuu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "ajenglish@vuu.edu",
-    "athleticsUrl": "https://vuusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-296",
-    "school": "Virginia State",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "VA",
-    "headCoach": "Ethan Castillo",
-    "staff": [
-      {
-        "name": "Lonnie Blow, Jr.",
-        "role": "804-524-5029",
-        "email": "lblow@vsu.edu"
-      },
-      {
-        "name": "Ricardo  Marsh",
-        "role": "804-524-5390",
-        "email": "rmarsh@vsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "lblow@vsu.edu",
-    "athleticsUrl": "https://govsutrojans.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-297",
-    "school": "Bowie State",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "MD",
-    "headCoach": "Victor Scott",
-    "staff": [
-      {
-        "name": "Room 109",
-        "role": "Associate Head Coach",
-        "email": "bwilson@bowiestate.edu",
-        "phone": "(301) 860-3898"
-      }
-    ],
-    "assistants": [
-      "Room 109"
-    ],
-    "email": "bwilson@bowiestate.edu",
-    "phone": "(301) 860-3898",
-    "athleticsUrl": "https://bsubulldogs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-298",
-    "school": "Fayetteville State",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "NC",
-    "headCoach": "Gavin Myers",
-    "staff": [
-      {
-        "name": "Anthony Bennett",
-        "role": "Director of Athletics",
-        "email": ""
-      },
-      {
-        "name": "Michael King",
-        "role": "Sr. Associate AD for Marketing, Development, and Operations",
-        "email": ""
-      },
-      {
-        "name": "Adrian Ferguson",
-        "role": "Asst. AD for Media Relations/Sports Information Director",
-        "email": ""
-      },
-      {
-        "name": "Justin Malloy",
-        "role": "Athletics Academic Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Myles White",
-        "role": "Director of Football Operations",
-        "email": ""
-      },
-      {
-        "name": "Brandon Owens",
-        "role": "Ticket Manager",
-        "email": ""
-      },
-      {
-        "name": "Cleopas Dunigan",
-        "role": "Assistant Facilities Manager",
-        "email": ""
-      },
-      {
-        "name": "Derrick Buckner",
-        "role": "Assistant Facilities Manager",
-        "email": ""
-      },
-      {
-        "name": "Vionte Pigford",
-        "role": "Assistant Strength & Conditioning / Throwers Coach",
-        "email": ""
-      },
-      {
-        "name": "Lyric Nason",
-        "role": "Assistant Strength & Conditioning Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Isiah Gill",
-        "role": "Associate Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Desmond Freeman",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Charnissa Chillers",
-        "role": "Associate Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Morgan Graham",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Jocindra Glee",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Kienus Boulware",
-        "role": "Associate Head Coach | Defensive Coord. | Linebackers",
-        "email": ""
-      },
-      {
-        "name": "Michael Cohen",
-        "role": "Defensive Analyst | Outside Linebackers",
-        "email": ""
-      },
-      {
-        "name": "Jacqueline Evans",
-        "role": "Offensive Analyst",
-        "email": ""
-      },
-      {
-        "name": "Tamarah  Lowery",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "V'Aira Harris",
-        "role": "Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Michael King",
-      "Cleopas Dunigan",
-      "Derrick Buckner",
-      "Vionte Pigford",
-      "Lyric Nason",
-      "Isiah Gill",
-      "Desmond Freeman",
-      "Charnissa Chillers",
-      "Morgan Graham",
-      "Jocindra Glee",
-      "Kienus Boulware",
-      "Tamarah  Lowery",
-      "V'Aira Harris"
-    ],
-    "email": "",
-    "athleticsUrl": "https://fsubroncos.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-299",
-    "school": "Winston-Salem State",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "NC",
-    "headCoach": "Cole Cox",
-    "staff": [
-      {
-        "name": "Jay Butler",
-        "role": "Staff",
-        "email": "butlerll@wssu.edu"
-      },
-      {
-        "name": "Tony Jones",
-        "role": "336-750-3359",
-        "email": "jonesja@wssu.edu"
-      },
-      {
-        "name": "Maddy McGrath",
-        "role": "336-750-2597",
-        "email": "mcgrathmm@wssu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "butlerll@wssu.edu",
-    "athleticsUrl": "https://wssurams.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-300",
-    "school": "Shaw",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "NC",
-    "headCoach": "Kaleb Carter",
-    "staff": [
-      {
-        "name": "Wykevin Bazemore",
-        "role": "(919) 646-5659",
-        "email": "wykevin.bazemore@shawu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "wykevin.bazemore@shawu.edu",
-    "athleticsUrl": "https://shawbears.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-301",
-    "school": "Johnson C. Smith",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "NC",
-    "headCoach": "Andrew King",
-    "staff": [
-      {
-        "name": "Antwain  Banks",
-        "role": "Staff",
-        "email": "abanks@jcsu.edu"
-      },
-      {
-        "name": "Trevin  Parks",
-        "role": "704-378-1277",
-        "email": "tparks@jcsu.edu"
-      },
-      {
-        "name": "Oralia Washington",
-        "role": "704-378-1118",
-        "email": "owashington@jcsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "abanks@jcsu.edu",
-    "athleticsUrl": "https://goldenbullsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-302",
-    "school": "Livingstone",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "NC",
-    "headCoach": "John Price",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://livingstoneathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-303",
-    "school": "Saint Augustine's",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "NC",
-    "headCoach": "Andrew Rodriguez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://saufalconsnest.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-304",
-    "school": "Elizabeth City State",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "NC",
-    "headCoach": "Wyatt Garcia",
-    "staff": [
-      {
-        "name": "John Richardson III",
-        "role": "252-335-8772",
-        "email": "jwrichardson@ecsu.edu"
-      },
-      {
-        "name": "Anquell McCollum",
-        "role": "Staff",
-        "email": "admccollum@ecsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jwrichardson@ecsu.edu",
-    "athleticsUrl": "https://ecsuvikings.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-305",
-    "school": "Lincoln (PA)",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "PA",
-    "headCoach": "Edward Young",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://lincolnathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
     "id": "d2-306",
     "school": "Claflin",
     "division": "NCAA D2",
@@ -42388,683 +38641,6 @@ export const SEED_COACHES: Coach[] = [
     "assistants": [],
     "email": "bdunlap@claflin.edu",
     "athleticsUrl": "https://athletics.claflin.edu",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-307",
-    "school": "CSU Pueblo",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "CO",
-    "headCoach": "Robert Nguyen",
-    "staff": [
-      {
-        "name": "Zach Ruebesam",
-        "role": "(719) 549-2545",
-        "email": "zach.ruebesam@csupueblo.edu"
-      },
-      {
-        "name": "Ben Beauchamp",
-        "role": "Staff",
-        "email": "ben.beauchamp@csupueblo.edu"
-      },
-      {
-        "name": "Landen Dvorsky",
-        "role": "Staff",
-        "email": "la.dvorsky@pack.csupueblo.edu"
-      },
-      {
-        "name": "Sam  Howery",
-        "role": "Staff",
-        "email": "sg.howery@pack.csupueblo.edu"
-      },
-      {
-        "name": "Ben Greenberg",
-        "role": "(719) 549-2022",
-        "email": "ben.greenberg@csupueblo.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "zach.ruebesam@csupueblo.edu",
-    "athleticsUrl": "https://gothunderwolves.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "d2-308",
-    "school": "Chadron State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "NE",
-    "headCoach": "Isaiah Miller",
-    "staff": [
-      {
-        "name": "Chris Francis",
-        "role": "308-432-6348",
-        "email": "cfrancis@csc.edu"
-      },
-      {
-        "name": "Carter Devine",
-        "role": "Staff",
-        "email": "cdevinebillen@csc.edu"
-      },
-      {
-        "name": "Collin Shoemaker, MS, LAT, ATC",
-        "role": "(308) 432-7013",
-        "email": "cshoemaker@csc.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "cfrancis@csc.edu",
-    "athleticsUrl": "https://chadroneagles.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-309",
-    "school": "Dakota State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "SD",
-    "headCoach": "Richard Thomas",
-    "staff": [
-      {
-        "name": "Bud Postma",
-        "role": "Athletics Director",
-        "email": "bud.postma@dsu.edu",
-        "phone": "605-256-5229"
-      },
-      {
-        "name": "Nick Huntimer",
-        "role": "Sports Information Director",
-        "email": "nick.huntimer@dsu.edu",
-        "phone": "605-270-3998"
-      },
-      {
-        "name": "Aidan DeBoer",
-        "role": "Athletics Multimedia Coordinator",
-        "email": "aidan.deboer@dsu.edu",
-        "phone": "605-553-4048"
-      }
-    ],
-    "assistants": [],
-    "email": "bud.postma@dsu.edu",
-    "phone": "605-256-5229",
-    "athleticsUrl": "https://dsuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-310",
-    "school": "Oklahoma Panhandle State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "OK",
-    "headCoach": "Reggie Patel",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://opsuaggies.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-311",
-    "school": "Texas College",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Kareem Martinez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://tcsteersathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-312",
-    "school": "Paul Quinn",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Edward Reyes",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://paulquinnathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-313",
-    "school": "Huston-Tillotson",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Nicholas Rogers",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://htathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-314",
-    "school": "Our Lady of the Lake",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Samuel Gomez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://ollusaintsathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-315",
-    "school": "Jarvis Christian",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Wade Nguyen",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://jcubulldogs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-316",
-    "school": "Southwestern Adventist",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "James Lopez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://swauknights.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-317",
-    "school": "Tusculum",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TN",
-    "headCoach": "Derek Bennett",
-    "staff": [
-      {
-        "name": "Dom Donnelly",
-        "role": "Associate Athletic Director for Communications (FB, MBB, BSB, GOLF)",
-        "email": "ddonnelly@tusculum.edu",
-        "phone": "(423) 636-7326"
-      },
-      {
-        "name": "Justin Chartrand",
-        "role": "Associate Head Men's Basketball Coach",
-        "email": "jchartrand@tusculum.edu",
-        "phone": "(423) 636-7300"
-      }
-    ],
-    "assistants": [
-      "Dom Donnelly",
-      "Justin Chartrand"
-    ],
-    "email": "ddonnelly@tusculum.edu",
-    "phone": "(423) 636-7326",
-    "athleticsUrl": "https://tusculumpioneers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-318",
-    "school": "Lenoir-Rhyne",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "NC",
-    "headCoach": "Paul Cox",
-    "staff": [
-      {
-        "name": "Brent Owen",
-        "role": "Staff",
-        "email": "brent.owen@lr.edu"
-      },
-      {
-        "name": "Tyrone  Grady",
-        "role": "Staff",
-        "email": "kenneth.grady@lr.edu"
-      },
-      {
-        "name": "Cesar Lujan-Flores",
-        "role": "Staff",
-        "email": "cesar.lujanflores@lr.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "brent.owen@lr.edu",
-    "athleticsUrl": "https://lrbears.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-319",
-    "school": "Newberry",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "SC",
-    "headCoach": "Ian Taylor",
-    "staff": [
-      {
-        "name": "Marcus  Kirkland",
-        "role": "Staff",
-        "email": "marcus.kirkland@newberry.edu"
-      },
-      {
-        "name": "Jelani Johnson",
-        "role": "Staff",
-        "email": "jelani.johnson@newberry.edu"
-      },
-      {
-        "name": "Brian Hewitt",
-        "role": "Staff",
-        "email": "brian.hewitt@newberry.edu"
-      },
-      {
-        "name": "Luke Seals",
-        "role": "Staff",
-        "email": "luke.seals@newberry.edu"
-      },
-      {
-        "name": "Heather  Hamilton",
-        "role": "803.321.5187",
-        "email": "heather.hamilton@newberry.edu"
-      },
-      {
-        "name": "Peggy  Dominguez",
-        "role": "803-321-5277",
-        "email": "peggy.dominguez@newberry.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "marcus.kirkland@newberry.edu",
-    "athleticsUrl": "https://newberrywolves.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-320",
-    "school": "Anderson (SC)",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "SC",
-    "headCoach": "Edward Jimenez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://andersonTrojans.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-321",
-    "school": "Wingate",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "NC",
-    "headCoach": "Keith Jones",
-    "staff": [
-      {
-        "name": "Brian Good",
-        "role": "704-233-8171",
-        "email": "b.good@wingate.edu"
-      },
-      {
-        "name": "Ali Parvaz",
-        "role": "Staff",
-        "email": "a.parvaz@wingate.edu"
-      },
-      {
-        "name": "Miles Leathers",
-        "role": "Staff",
-        "email": "m.leathers@wingate.edu"
-      },
-      {
-        "name": "Jordan Blakeney",
-        "role": "Staff",
-        "email": "j.blakeney@wingate.edu"
-      },
-      {
-        "name": "Joshua Patterson",
-        "role": "Staff",
-        "email": "jo.patterson738@wingate.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "b.good@wingate.edu",
-    "athleticsUrl": "https://wingatebulldogs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-322",
-    "school": "Carson-Newman",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TN",
-    "headCoach": "Chad Morris",
-    "staff": [
-      {
-        "name": "Adam Cavalier",
-        "role": "Associate Athletics Director for Media Relations and External Operations",
-        "email": "acavalier@cn.edu",
-        "phone": "865-471-3513"
-      },
-      {
-        "name": "Kelsey Petz",
-        "role": "Associate Athletic Director of Sports Medicine/Senior Woman Administrator",
-        "email": "kpetz@cn.edu",
-        "phone": "865-471-3368"
-      }
-    ],
-    "assistants": [
-      "Adam Cavalier",
-      "Kelsey Petz"
-    ],
-    "email": "acavalier@cn.edu",
-    "phone": "865-471-3513",
-    "athleticsUrl": "https://cneagles.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-323",
-    "school": "Coker",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "SC",
-    "headCoach": "Hunter Campbell",
-    "staff": [
-      {
-        "name": "Owen Horn",
-        "role": "Graduate Assistant for Media Relations (MSOC, WSOC, MBB, WRES, SB, MTEN, WTEN)",
-        "email": "owen.horn@coker.edu"
-      }
-    ],
-    "assistants": [
-      "Owen Horn"
-    ],
-    "email": "owen.horn@coker.edu",
-    "athleticsUrl": "https://cokercobras.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-324",
-    "school": "Mars Hill",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "NC",
-    "headCoach": "Malcolm Cox",
-    "staff": [
-      {
-        "name": "Isaiah Sulack",
-        "role": "Assistant Coach",
-        "email": "isaiah_sulack@mhu.edu"
-      },
-      {
-        "name": "Drew Cox",
-        "role": "Assistant Coach",
-        "email": "robert_cox@mhu.edu"
-      }
-    ],
-    "assistants": [
-      "Isaiah Sulack",
-      "Drew Cox"
-    ],
-    "email": "isaiah_sulack@mhu.edu",
-    "athleticsUrl": "https://marshilllions.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -43144,33 +38720,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-327",
-    "school": "Tuskegee",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "AL",
-    "headCoach": "George Cook",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://tuskegeeathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -43397,3228 +38946,6 @@ export const SEED_COACHES: Coach[] = [
     "favorited": false,
     "notes": "",
     "region": "Southeast"
-  },
-  {
-    "id": "d2-330",
-    "school": "Bethune-Cookman",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "FL",
-    "headCoach": "Damon Long",
-    "staff": [
-      {
-        "name": "Patrick Eberhart",
-        "role": "Staff",
-        "email": "eberhartp@cookman.edu"
-      },
-      {
-        "name": "Billy Garrett",
-        "role": "Staff",
-        "email": "garrettw@cookman.edu"
-      },
-      {
-        "name": "Richard Grant",
-        "role": "Staff",
-        "email": "grantr@cookman.edu"
-      },
-      {
-        "name": "Ambrose Mosley",
-        "role": "Staff",
-        "email": "mosleyam@cookman.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "eberhartp@cookman.edu",
-    "athleticsUrl": "https://bcuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-331",
-    "school": "Florida A&M",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "FL",
-    "headCoach": "Leon Robinson",
-    "staff": [
-      {
-        "name": "Jarrod Lazarus",
-        "role": "Staff",
-        "email": "jarrod.lazarus@famu.edu"
-      },
-      {
-        "name": "Rob Lewis",
-        "role": "Staff",
-        "email": "rob.lewis@famu.edu"
-      },
-      {
-        "name": "Sebastian Aguilar",
-        "role": "Staff",
-        "email": "sebastian.aguilar@famu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jarrod.lazarus@famu.edu",
-    "athleticsUrl": "https://famuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-332",
-    "school": "Hampton",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "VA",
-    "headCoach": "Ian Thompson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://hamptonsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-333",
-    "school": "Howard",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "DC",
-    "headCoach": "Larry Howard",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://howardbison.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-334",
-    "school": "Norfolk State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "VA",
-    "headCoach": "Thomas Bailey",
-    "staff": [
-      {
-        "name": "koachjamalbrown",
-        "role": "Associate Head Men's Basketball Coach",
-        "email": "gbrown@nsu.edu",
-        "phone": "(757) 823-8441"
-      }
-    ],
-    "assistants": [
-      "koachjamalbrown"
-    ],
-    "email": "gbrown@nsu.edu",
-    "phone": "(757) 823-8441",
-    "athleticsUrl": "https://nsuspartans.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-335",
-    "school": "North Carolina A&T",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "NC",
-    "headCoach": "Edward Morales",
-    "staff": [
-      {
-        "name": "Monté Ross",
-        "role": "Staff",
-        "email": "eross2@ncat.edu"
-      },
-      {
-        "name": "Ricky  Moore",
-        "role": "336-285-3611",
-        "email": "rsmoore2@ncat.edu"
-      },
-      {
-        "name": "Dorian Long",
-        "role": "336-285-3610",
-        "email": "dllong1@ncat.edu"
-      },
-      {
-        "name": "Colin  Daly",
-        "role": "Staff",
-        "email": "cjdaly@ncat.edu"
-      },
-      {
-        "name": "Zaida Hall",
-        "role": "Staff",
-        "email": "zchall@ncat.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "eross2@ncat.edu",
-    "athleticsUrl": "https://ncataggies.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-336",
-    "school": "South Carolina State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "SC",
-    "headCoach": "Christopher Adams",
-    "staff": [
-      {
-        "name": "coachwaller",
-        "role": "Associate Head Coach (Director of Recruiting)",
-        "email": "rwaller@scsu.edu"
-      }
-    ],
-    "assistants": [
-      "coachwaller"
-    ],
-    "email": "rwaller@scsu.edu",
-    "athleticsUrl": "https://scsuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-337",
-    "school": "Delaware State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "DE",
-    "headCoach": "Robert Brown",
-    "staff": [
-      {
-        "name": "Stan Waterman",
-        "role": "302-857-6139",
-        "email": "swaterman@desu.edu"
-      },
-      {
-        "name": "Vernon Dupree, Jr.",
-        "role": "302-857-7507",
-        "email": "vdupree@desu.edu"
-      },
-      {
-        "name": "Horace Owens",
-        "role": "302-857-7449",
-        "email": "howens@desu.edu"
-      },
-      {
-        "name": "Shahid Perkins",
-        "role": "302-857-7461",
-        "email": "sperkins@desu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "swaterman@desu.edu",
-    "athleticsUrl": "https://dsuhornets.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-338",
-    "school": "Morgan State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MD",
-    "headCoach": "Reed Sanders",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://morgansports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-339",
-    "school": "Coppin State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MD",
-    "headCoach": "Gary Foster",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://eaglepride.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-340",
-    "school": "Maryland Eastern Shore",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MD",
-    "headCoach": "Nicholas White",
-    "staff": [
-      {
-        "name": "Cleo Hill, Jr.",
-        "role": "Staff",
-        "email": "chill2@umes.edu"
-      },
-      {
-        "name": "Lance Beckwith",
-        "role": "Staff",
-        "email": "labeckwith@umes.edu"
-      },
-      {
-        "name": "Chuck Ellis",
-        "role": "Staff",
-        "email": "egindraw@umes.edu"
-      },
-      {
-        "name": "Delorian Heard",
-        "role": "Staff",
-        "email": "dcheard@umes.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "chill2@umes.edu",
-    "athleticsUrl": "https://easternshorehawks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Northeast"
-  },
-  {
-    "id": "d2-341",
-    "school": "Jackson State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MS",
-    "headCoach": "Jamal Edwards",
-    "staff": [
-      {
-        "name": "Terrence McGrew",
-        "role": "Director of Basketball Operations",
-        "email": "terrence.l.mcgrew@jsums.edu"
-      },
-      {
-        "name": "Katrina  Howard",
-        "role": "Director of Basketball Operations",
-        "email": "katrina.a.howard@jsums.edu",
-        "phone": "601-979-2291"
-      }
-    ],
-    "assistants": [],
-    "email": "terrence.l.mcgrew@jsums.edu",
-    "phone": "601-979-2291",
-    "athleticsUrl": "https://jsutigers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-342",
-    "school": "Alcorn State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MS",
-    "headCoach": "Quincy Ortiz",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://alcorn.edu",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-343",
-    "school": "Grambling State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "LA",
-    "headCoach": "Darius Turner",
-    "staff": [
-      {
-        "name": "Chuck Terrell",
-        "role": "Executive Director of Basketball Operations and Player Management",
-        "email": ""
-      },
-      {
-        "name": "Steve Gephardt",
-        "role": "Director of Strength and Conditioning (Men's Basketball)",
-        "email": ""
-      },
-      {
-        "name": "Kelly German",
-        "role": "Assistant Director of Sports Medicine (Men's Basketball)",
-        "email": ""
-      },
-      {
-        "name": "Liberty Crayton Del Rosario",
-        "role": "Director of Basketball Operations",
-        "email": ""
-      },
-      {
-        "name": "Liz Ryan",
-        "role": "Associate Director (Men's Basketball, Golf, Football Credentials)",
-        "email": ""
-      },
-      {
-        "name": "Brandon Wagner",
-        "role": "Director - Ticket Operations (Men's Basketball, External Events)",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Kelly German",
-      "Liz Ryan"
-    ],
-    "email": "",
-    "athleticsUrl": "https://gsuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-344",
-    "school": "Southern",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "LA",
-    "headCoach": "Dylan Roberts",
-    "staff": [
-      {
-        "name": "225-771-\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771-",
-        "role": "Assistant Coach",
-        "email": "phillip.shumpert@sus.edu"
-      },
-      {
-        "name": "225-771\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771",
-        "role": "Director of Strength & Conditioning",
-        "email": "laramie.immel@sus.edu"
-      }
-    ],
-    "assistants": [
-      "225-771-\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t225-771-"
-    ],
-    "email": "phillip.shumpert@sus.edu",
-    "athleticsUrl": "https://gojagsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-345",
-    "school": "Texas Southern",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Michael Collins",
-    "staff": [
-      {
-        "name": "Nolan Smith",
-        "role": "615-963-4931",
-        "email": "nsmit118@tnstate.edu"
-      },
-      {
-        "name": "Vince Taylor",
-        "role": "Staff",
-        "email": "vtaylo15@tnstate.edu"
-      },
-      {
-        "name": "DerMarr Johnson",
-        "role": "Staff",
-        "email": "djohn430@tnstate.edu"
-      },
-      {
-        "name": "Dalonte Hill",
-        "role": "Staff",
-        "email": "dhill90@tnstate.edu"
-      },
-      {
-        "name": "Brandon Lockridge",
-        "role": "615-963-4931",
-        "email": "wlockridge01@tnstate.edu"
-      },
-      {
-        "name": "Rivers Bulich",
-        "role": "Staff",
-        "email": "rbulich@tnstate.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "nsmit118@tnstate.edu",
-    "athleticsUrl": "https://tsutigers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-346",
-    "school": "Prairie View A&M",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Wesley Morales",
-    "staff": [
-      {
-        "name": "Anton Goff",
-        "role": "Director of Athletics",
-        "email": "askthead@pvamu.edu",
-        "phone": "(936) 261-9100"
-      },
-      {
-        "name": "Alicia Pete",
-        "role": "Senior Associate Athletic Director / Senior Woman Administrator",
-        "email": "alpete@pvamu.edu",
-        "phone": "(936) 261-9100"
-      },
-      {
-        "name": "Anitra  Addison",
-        "role": "Senior Associate Athletic Director, Business Operations",
-        "email": "adaddison@pvamu.edu",
-        "phone": "(936) 261-9162"
-      },
-      {
-        "name": "Elizabeth Ramsey",
-        "role": "Associate Athletic Director for Athletic Compliance",
-        "email": ""
-      },
-      {
-        "name": "Megan Reed",
-        "role": "Director of Development/Executive Director of Panther Athletic Fund",
-        "email": "mmreed@pvamu.edu"
-      },
-      {
-        "name": "Anton Calvin",
-        "role": "General Manager of Sponsorship & Ticket Sales",
-        "email": "adcalvin@pvamu.edu",
-        "phone": "(936) 261-9163"
-      },
-      {
-        "name": "Alicia Thomas",
-        "role": "Business Coordinator",
-        "email": "arthomas@pvamu.edu",
-        "phone": "(936) 261-9142"
-      },
-      {
-        "name": "LaTonia Thirston",
-        "role": "Director of Athletic Communications - All Sports",
-        "email": "ldthirston@pvamu.edu",
-        "phone": "(936) 261-9106"
-      },
-      {
-        "name": "Mylene Cannon",
-        "role": "Assistant Director of Athletic Communications - Soccer, Men's & Women's Track & Field/Cross Country, Bowling, Men's & Women's Golf",
-        "email": "mtcannon@pvamu.edu"
-      },
-      {
-        "name": "Narleski Wyrick",
-        "role": "Director of Academics",
-        "email": "ngwyrick@pvamu.edu",
-        "phone": "(936) 261-1063"
-      },
-      {
-        "name": "Dakaylon Senegal",
-        "role": "Athletic Equipment Manager",
-        "email": "djsenegal@pvamu.edu",
-        "phone": "936-261-9150"
-      },
-      {
-        "name": "Camille Malone",
-        "role": "Assistant Equipment Manager",
-        "email": "cdmalone@pvamu.edu"
-      },
-      {
-        "name": "Alan  Villavasso",
-        "role": "Director, Athletics Facilities",
-        "email": "alvillavasso@pvamu.edu",
-        "phone": "(936) 261-3976"
-      },
-      {
-        "name": "Nilaja Williams",
-        "role": "Director of Sports Medicine (Football, Men's Basketball)",
-        "email": "nawilliams@pvamu.edu",
-        "phone": "(936) 261-9138"
-      },
-      {
-        "name": "Tommie Moore",
-        "role": "Director of Football Performance",
-        "email": "tomoore@pvamu.edu"
-      },
-      {
-        "name": "Cameron Young",
-        "role": "Director of Ticket Sales",
-        "email": "",
-        "phone": "936-261-3970"
-      },
-      {
-        "name": "Spencer Robertson",
-        "role": "Associate Head Men's Basketball Coach",
-        "email": "sprobertson@pvamu.edu",
-        "phone": "(936) 261-9100"
-      },
-      {
-        "name": "Todd Shelton",
-        "role": "Director of Men's Basketball Operations",
-        "email": "gtshelton@pvamu.edu"
-      },
-      {
-        "name": "Bria Patterson",
-        "role": "Director of Basketball Operations",
-        "email": ""
-      },
-      {
-        "name": "Trent Earley",
-        "role": "Associate Head Coach | Co-Defensive Coordinator",
-        "email": "football@pvamu.edu"
-      },
-      {
-        "name": "Brandon Andersen",
-        "role": "Defensive Coordinator",
-        "email": "bjandersen@pvamu.edu"
-      },
-      {
-        "name": "Christopher Buckner",
-        "role": "Offensive Coordinator",
-        "email": "cdbuckner@pvamu.edu"
-      },
-      {
-        "name": "Jackson Hadley",
-        "role": "Special Teams Coordinator",
-        "email": "jrhadley@pvamu.edu"
-      },
-      {
-        "name": "Manny Martinez",
-        "role": "Offensive Line Coach | Run Game Coordinator",
-        "email": "maamartinez@pvamu.edu"
-      },
-      {
-        "name": "Shay Taylor",
-        "role": "Football Assistant General Manager",
-        "email": "srtaylor@pvamu.edu"
-      },
-      {
-        "name": "Dr. Christopher Williams",
-        "role": "Football General Manager",
-        "email": "cwwilliams@pvamu.edu"
-      },
-      {
-        "name": "Allan Baugh",
-        "role": "Football Analyst",
-        "email": ""
-      },
-      {
-        "name": "Chayse Todd",
-        "role": "Offensive Analyst | Offensive Line",
-        "email": ""
-      },
-      {
-        "name": "Celestino Albarran",
-        "role": "Associate Head Women's Soccer Coach",
-        "email": "cealbarran@pvamu.edu",
-        "phone": "(936) 261-9129"
-      },
-      {
-        "name": "Keona Hunter",
-        "role": "Director of Softball Operations",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Alicia Pete",
-      "Anitra  Addison",
-      "Elizabeth Ramsey",
-      "Mylene Cannon",
-      "Camille Malone",
-      "Spencer Robertson",
-      "Trent Earley",
-      "Shay Taylor",
-      "Celestino Albarran"
-    ],
-    "email": "askthead@pvamu.edu",
-    "phone": "(936) 261-9100",
-    "athleticsUrl": "https://pvpanthers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-347",
-    "school": "Alabama A&M",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "AL",
-    "headCoach": "Brian Flores",
-    "staff": [
-      {
-        "name": "CoachKJones_30",
-        "role": "Associate Head Coach",
-        "email": "kyle.jones@aamu.edu"
-      },
-      {
-        "name": "CoachDWalker3",
-        "role": "Assistant Coach",
-        "email": "devarus.walker@aamu.edu"
-      },
-      {
-        "name": "coachcalic",
-        "role": "Special Assistant to the Head Coach",
-        "email": "roosevelt.cochra@aamu.edu"
-      }
-    ],
-    "assistants": [
-      "CoachKJones_30",
-      "CoachDWalker3",
-      "coachcalic"
-    ],
-    "email": "kyle.jones@aamu.edu",
-    "athleticsUrl": "https://aamusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-348",
-    "school": "Alabama State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "AL",
-    "headCoach": "Isaiah Wilson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://asuhornets.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-349",
-    "school": "Mississippi Valley State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MS",
-    "headCoach": "Terrence Roberts",
-    "staff": [
-      {
-        "name": "Dr. Alecia Shields-Gadson",
-        "role": "Director of Athletics",
-        "email": "alecia.gadson@mvsu.edu"
-      },
-      {
-        "name": "Robert Raines",
-        "role": "Deputy Athletic Director",
-        "email": "robert.raines@mvsu.edu",
-        "phone": "662-254-3552"
-      },
-      {
-        "name": "Dr. Darlene Moore",
-        "role": "Senior Associate Athletic Director for Compliance / Academics & Student-Athlete Services / SWA / Interim Cheerleading Coach",
-        "email": "darlene.moore@mvsu.edu",
-        "phone": "662-254-8379"
-      },
-      {
-        "name": "Demetrius Howse",
-        "role": "Senior Associate Athletic Director for External Operations",
-        "email": "dhowse@mvsu.edu",
-        "phone": "601-747-3471"
-      },
-      {
-        "name": "Steve Hayes",
-        "role": "Assistant Athletic Director for Internal Operations",
-        "email": "steve.hayes2@mvsu.edu",
-        "phone": "662-228-0279"
-      },
-      {
-        "name": "CJ Bilbrey",
-        "role": "Assistant Athletic Director for External Engagement / Head Coach",
-        "email": "curtis.bilbrey@mvsu.edu"
-      },
-      {
-        "name": "Jeremy Lockhart",
-        "role": "Athletic Business Operations Manager",
-        "email": "jeremy.lockhart@mvsu.edu",
-        "phone": "662-254-3009"
-      },
-      {
-        "name": "Angela Amos",
-        "role": "Executive Assistant to Director of Athletics",
-        "email": "angela.amos@mvsu.edu",
-        "phone": "662-254-3550"
-      },
-      {
-        "name": "Shawn Waller",
-        "role": "Director of Sports Performance",
-        "email": "shawn.waller@mvsu.edu"
-      },
-      {
-        "name": "Steve Thompson",
-        "role": "Director of Sports Medicine",
-        "email": "sportsmed@mvsu.edu"
-      },
-      {
-        "name": "Antanecia Kinds",
-        "role": "Sports Medicine Coordinator",
-        "email": "antanecia.kinds@mvsu.edu"
-      },
-      {
-        "name": "Grant  Simms",
-        "role": "Associate Head Coach | Offensive Coordinator | Wide Receivers",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Deondri Clark",
-        "role": "Assistant Head Coach | Defensive Line",
-        "email": "deondril.clark@mvsu.edu"
-      },
-      {
-        "name": "Leroy Frederick",
-        "role": "Special Assistant to Head Coach | Tight Ends",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Karl  Morgan",
-        "role": "Senior Defensive Analyst",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Kelvin Smith",
-        "role": "Defensive Coordinator | Co-Special Teams | Linebackers",
-        "email": "kelvin.smith@mvsu.edu"
-      },
-      {
-        "name": "Arlo Henderson",
-        "role": "Special Teams Coordinator | Running Backs | Head Flag Football Coach",
-        "email": "arlo.henderson@mvsu.edu"
-      },
-      {
-        "name": "Frank Sutton",
-        "role": "Offensive Line | Run Game Coordinator",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Jalil Kilpatrick",
-        "role": "Quarterbacks | Passing Game Coordinator",
-        "email": "jalil.kilpatrick@mvsu.edu"
-      },
-      {
-        "name": "Demetri  Wilson",
-        "role": "Recruiting Coordinator | Player Development",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Atavis Campbell",
-        "role": "Assistant Coach",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Arionna Johnson",
-        "role": "Assistant Football Operations",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Jake Maggio",
-        "role": "Special Teams Analyst",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Isaiah Paddock",
-        "role": "Graduate Assistant",
-        "email": "mvsufootball@mvsu.edu"
-      },
-      {
-        "name": "Mike Davis Jr.",
-        "role": "Associate Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Bobby Gonzalez",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Stevie Taylor",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Josh Townsend",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Ashley  Shields",
-        "role": "Associate Head Coach",
-        "email": "ashley.shields@mvsu.edu",
-        "phone": "662-254-3010"
-      },
-      {
-        "name": "Jada Terry",
-        "role": "Assistant Coach",
-        "email": "jada.terry@mvsu.edu",
-        "phone": "662-254-3102"
-      },
-      {
-        "name": "Drew Millwood",
-        "role": "Recruiting Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Jack Early",
-        "role": "Player Development",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Dr. Darlene Moore",
-      "Demetrius Howse",
-      "Steve Hayes",
-      "CJ Bilbrey",
-      "Angela Amos",
-      "Grant  Simms",
-      "Deondri Clark",
-      "Leroy Frederick",
-      "Atavis Campbell",
-      "Arionna Johnson",
-      "Isaiah Paddock",
-      "Mike Davis Jr.",
-      "Bobby Gonzalez",
-      "Stevie Taylor",
-      "Josh Townsend",
-      "Ashley  Shields",
-      "Jada Terry"
-    ],
-    "email": "alecia.gadson@mvsu.edu",
-    "phone": "662-254-3552",
-    "athleticsUrl": "https://mvsusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-350",
-    "school": "Arkansas-Pine Bluff",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "AR",
-    "headCoach": "Oscar Morales",
-    "staff": [
-      {
-        "name": "Solomon  Bozeman",
-        "role": "(870)575-8657",
-        "email": "bozemane@uapb.edu"
-      },
-      {
-        "name": "Jeremiah  Bozeman",
-        "role": "(870) 575-8659",
-        "email": "bozemanj@uapb.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "bozemane@uapb.edu",
-    "athleticsUrl": "https://uapblionsroar.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "d2-351",
-    "school": "Texas A&M-Commerce",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Carson Flores",
-    "staff": [
-      {
-        "name": "Jaret von Rosenberg",
-        "role": "(903) 886-5552",
-        "email": "trey.conrod@etamu.edu"
-      },
-      {
-        "name": "Coleman Furst",
-        "role": "(903) 468-3078",
-        "email": "coleman.furst@etamu.edu"
-      },
-      {
-        "name": "A.J. Holland",
-        "role": "(903) 468-3078",
-        "email": "aj.holland@etamu.edu"
-      },
-      {
-        "name": "Trey Conrod",
-        "role": "(903) 468-3078",
-        "email": "trey.conrod@etamu.edu"
-      },
-      {
-        "name": "Jared Kortsen",
-        "role": "(903) 468-3078",
-        "email": "jared.kortsen@etamu.edu"
-      },
-      {
-        "name": "Clif Carroll",
-        "role": "(903) 468-3078",
-        "email": "clifton.carroll@etamu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "trey.conrod@etamu.edu",
-    "athleticsUrl": "https://lionathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-352",
-    "school": "Lubbock Christian",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Eddie Martin",
-    "staff": [
-      {
-        "name": "Andrew  Sorrells",
-        "role": "Director of Athletics",
-        "email": "andrew.sorrells@lcu.edu",
-        "phone": "806-720-7266"
-      },
-      {
-        "name": "Austin Weyant",
-        "role": "Deputy Athletic Director / Director of Compliance",
-        "email": "austin.weyant@lcu.edu",
-        "phone": "806-720-7278"
-      },
-      {
-        "name": "Chris Due",
-        "role": "Associate Athletics Director - Communications (SID Contact: M/W - Tennis, Softball, W-Basketball, Volleyball)",
-        "email": "chris.due@lcu.edu",
-        "phone": "806-720-7283"
-      },
-      {
-        "name": "Oliver Houston IV",
-        "role": "Assistant Athletic Director / Director of Athletic Performance",
-        "email": "oliver.houston@lcu.edu"
-      },
-      {
-        "name": "Kim Wheeler",
-        "role": "Director of Athletic Engagement",
-        "email": "kim.wheeler@lcu.edu",
-        "phone": "806-720-7264"
-      },
-      {
-        "name": "Gino Saucedo",
-        "role": "Director of Operations",
-        "email": "gino.saucedo@lcu.edu",
-        "phone": "806-720-7280"
-      },
-      {
-        "name": "Blair Bowen",
-        "role": "Assistant to the Director of Athletics",
-        "email": "blair.bowen@lcu.edu"
-      },
-      {
-        "name": "Everett  Corder",
-        "role": "Sports Information Director (SID Contact: Baseball, Men’s Basketball, Men’s & Women’s Soccer)",
-        "email": "everett.corder@lcu.edu",
-        "phone": "806-720-7278"
-      },
-      {
-        "name": "Tom Tisdale",
-        "role": "Director of Sports Medicine",
-        "email": "tom.tisdale@lcu.edu",
-        "phone": "806-720-7284"
-      },
-      {
-        "name": "Darion Love",
-        "role": "Graduate Assistant",
-        "email": "dlove.ga@lcu.edu"
-      },
-      {
-        "name": "Jakobe Morgan",
-        "role": "Graduate Assistant",
-        "email": "jmorgan.ga@lcu.edu"
-      },
-      {
-        "name": "Jermaine Van Buren",
-        "role": "Assistant Coach / Pitching Coach",
-        "email": "jermaine.vanburen@lcu.edu",
-        "phone": "806-720-7286"
-      },
-      {
-        "name": "Brandon Walker",
-        "role": "Assistant Coach / Hitting Coach",
-        "email": "brandon.walker@lcu.edu",
-        "phone": "806-720-7281"
-      },
-      {
-        "name": "Jaxson Edwards",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Andrew Duran",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Jason Imes",
-        "role": "Assistant Coach",
-        "email": "jason.imes@lcu.edu",
-        "phone": "806-720-7277"
-      },
-      {
-        "name": "Sam Reaves",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Kolton Trimmier",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Kaycie Wilson",
-        "role": "Assistant Coach",
-        "email": "kaycie.wilson@lcu.edu",
-        "phone": "806-720-7269"
-      },
-      {
-        "name": "Landon Gomez",
-        "role": "Assistant Coach",
-        "email": "landon.gomez@lcu.edu",
-        "phone": "806-720-7282"
-      },
-      {
-        "name": "Caden Gilbreath",
-        "role": "Graduate Assistant Coach",
-        "email": "cgilbreath8599@lcu.edu"
-      },
-      {
-        "name": "Julio Pacheco",
-        "role": "Volunteer Assistant Coach",
-        "email": "julio.pacheco@lcu.edu"
-      },
-      {
-        "name": "Kolby Kersten",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Jaycie Willer",
-        "role": "Graduate Assistant (Cheer)",
-        "email": ""
-      },
-      {
-        "name": "Tyree Gailes",
-        "role": "Director Cross Country/Track & Field",
-        "email": "tyree.gailes@lcu.edu"
-      },
-      {
-        "name": "Sebastian Koran",
-        "role": "Graduate Assistant (XC/Track)",
-        "email": ""
-      },
-      {
-        "name": "Clement Catteau",
-        "role": "Graduate Assistant (Golf)",
-        "email": "ccatteau.ga@lcu.edu"
-      },
-      {
-        "name": "Duvan  Canchila",
-        "role": "Assistant Coach",
-        "email": "duvan.canchila@lcu.edu"
-      },
-      {
-        "name": "Dean Mushambangabo",
-        "role": "Director of Discipleship",
-        "email": ""
-      },
-      {
-        "name": "Houston Fralick",
-        "role": "Assistant Coach",
-        "email": "houston.fralick@lcu.edu"
-      },
-      {
-        "name": "Olivia Weider",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Brooke Makemson",
-        "role": "Assistant Coach",
-        "email": "brooke.makemson@lcu.edu"
-      },
-      {
-        "name": "Nathaniel Blakesley",
-        "role": "Graduate Assistant",
-        "email": "nblakesley8684@lcu.edu"
-      },
-      {
-        "name": "Ken Wearden",
-        "role": "Assistant Coach",
-        "email": "ken.wearden@lcu.edu"
-      },
-      {
-        "name": "Sofia Kostirko",
-        "role": "Graduate Assistant Coach (Women's Tennis)",
-        "email": "skostirko8537@lcu.edu"
-      },
-      {
-        "name": "Bryce Spencer",
-        "role": "Graduate Assistant (Throws)",
-        "email": ""
-      },
-      {
-        "name": "Sydney Jones",
-        "role": "Assistant Coach (Sprints)",
-        "email": ""
-      },
-      {
-        "name": "Kevin Washington",
-        "role": "Graduate Assistant (Jumps)",
-        "email": ""
-      },
-      {
-        "name": "Levi Savage",
-        "role": "Assistant Coach",
-        "email": "levi.savage@lcu.edu",
-        "phone": "806-720-7279"
-      }
-    ],
-    "assistants": [
-      "Chris Due",
-      "Oliver Houston IV",
-      "Blair Bowen",
-      "Darion Love",
-      "Jakobe Morgan",
-      "Jermaine Van Buren",
-      "Brandon Walker",
-      "Jaxson Edwards",
-      "Andrew Duran",
-      "Jason Imes",
-      "Sam Reaves",
-      "Kolton Trimmier",
-      "Kaycie Wilson",
-      "Landon Gomez",
-      "Caden Gilbreath",
-      "Julio Pacheco",
-      "Kolby Kersten",
-      "Jaycie Willer",
-      "Sebastian Koran",
-      "Clement Catteau",
-      "Duvan  Canchila",
-      "Houston Fralick",
-      "Olivia Weider",
-      "Brooke Makemson",
-      "Nathaniel Blakesley",
-      "Ken Wearden",
-      "Sofia Kostirko",
-      "Bryce Spencer",
-      "Sydney Jones",
-      "Kevin Washington",
-      "Levi Savage"
-    ],
-    "email": "andrew.sorrells@lcu.edu",
-    "phone": "806-720-7266",
-    "athleticsUrl": "https://lcuchaps.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-353",
-    "school": "St. Mary's (TX)",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Damon Edwards",
-    "staff": [
-      {
-        "name": "Bubba Meyer",
-        "role": "210-431-8039",
-        "email": "hmeyer1@stmarytx.edu"
-      },
-      {
-        "name": "David Lewis",
-        "role": "281-728-0873",
-        "email": "dlewis15@stmarytx.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "hmeyer1@stmarytx.edu",
-    "athleticsUrl": "https://rattlerathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-354",
-    "school": "St. Edward's",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Carlos Long",
-    "staff": [
-      {
-        "name": "Andre Cook",
-        "role": "Staff",
-        "email": "andrec@stedwards.edu"
-      },
-      {
-        "name": "Nelson Terroba",
-        "role": "Staff",
-        "email": "nterroba@stedwards.edu"
-      },
-      {
-        "name": "Gavino Ramos",
-        "role": "Staff",
-        "email": "gramos7@stedwards.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "andrec@stedwards.edu",
-    "athleticsUrl": "https://gohilltoppers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-355",
-    "school": "Dallas Baptist",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Hayden Gomez",
-    "staff": [
-      {
-        "name": "Dr. Blake Flickner",
-        "role": "214-333-5259",
-        "email": "blakef@dbu.edu"
-      },
-      {
-        "name": "Ryan Glenney",
-        "role": "214-333-5514",
-        "email": "ryan@dbu.edu"
-      },
-      {
-        "name": "Nathan Ghavidel",
-        "role": "Staff",
-        "email": "nghavidel9790@dbu.edu"
-      },
-      {
-        "name": "Parris Massey",
-        "role": "Staff",
-        "email": "pmassey7838@dbu.edu"
-      },
-      {
-        "name": "Jackson McQueen",
-        "role": "214-333-5324",
-        "email": "jacksonm@dbu.edu"
-      },
-      {
-        "name": "Dave Trevino",
-        "role": "214-333-5699",
-        "email": "david@dbu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "blakef@dbu.edu",
-    "athleticsUrl": "https://dbupatriots.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-356",
-    "school": "Angelo State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Mark Patel",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://angeloathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-357",
-    "school": "West Texas A&M",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Joseph Hill",
-    "staff": [
-      {
-        "name": "(FB)",
-        "role": "Director of Sports Medicine",
-        "email": "lkasper@wtamu.edu",
-        "phone": "806-651-3644"
-      }
-    ],
-    "assistants": [],
-    "email": "lkasper@wtamu.edu",
-    "phone": "806-651-3644",
-    "athleticsUrl": "https://gobuffsgo.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-358",
-    "school": "Texas A&M Kingsville",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Omar Rivera",
-    "staff": [
-      {
-        "name": "Michael Salinas",
-        "role": "Executive Director of Athletics",
-        "email": "michael.salinas@tamuk.edu",
-        "phone": "361-593-2585"
-      },
-      {
-        "name": "Ruben Cantu",
-        "role": "Senior Associate Athletic Director / Head Athletic Trainer (FB, SB, Golf)",
-        "email": "ruben.cantu@tamuk.edu",
-        "phone": "361-593-2493"
-      },
-      {
-        "name": "Hanna Lantz",
-        "role": "Associate Athletic Director, Academics & Compliance / SWA",
-        "email": "hanna.lantz@tamuk.edu",
-        "phone": "361-593-2155"
-      },
-      {
-        "name": "Alan Harwell",
-        "role": "Assistant Athletic Director for External Relations",
-        "email": "alan.harwell@tamuk.edu",
-        "phone": "361-593-2692"
-      },
-      {
-        "name": "Mason Anderson",
-        "role": "Director of Athletic Communications (FB, MBB, BSB, BVB, WGolf)",
-        "email": "mason.anderson@tamuk.edu"
-      },
-      {
-        "name": "Tarrah Bisch",
-        "role": "Director of Student-Athlete Services",
-        "email": "tarrah.bisch@tamuk.edu",
-        "phone": "361-593-4268"
-      },
-      {
-        "name": "Jamison Bisch",
-        "role": "Director of Facilities and Event Operations",
-        "email": "jamison.bisch@tamuk.edu"
-      },
-      {
-        "name": "Matt Garza",
-        "role": "Financial Analyst",
-        "email": "matthew.garza@tamuk.edu",
-        "phone": "361-593-4787"
-      },
-      {
-        "name": "David Brock",
-        "role": "Athletics Assistant / Home Track & Field Meet Director",
-        "email": "david.brock@tamuk.edu",
-        "phone": "361-593-2500"
-      },
-      {
-        "name": "Fred Nuesch",
-        "role": "Coordinator for External Relations",
-        "email": "frederick.nuesch@tamuk.edu",
-        "phone": "361-593-3908"
-      },
-      {
-        "name": "Devan Muller",
-        "role": "Assistant Director of Athletic Communications (VB, XC, WBB, SB, T&F)",
-        "email": "devan.muller@tamuk.edu"
-      },
-      {
-        "name": "Chris Brown",
-        "role": "Marquee Coordinator",
-        "email": "",
-        "phone": "361-593-4876"
-      },
-      {
-        "name": "Jeremy Pick",
-        "role": "Director of Sport Performance",
-        "email": "jeremy.pick@tamuk.edu"
-      },
-      {
-        "name": "Ninfa  Aza",
-        "role": "Assistant Strength and Conditioning Coach",
-        "email": "ninfa.aza@.tamuk.edu"
-      },
-      {
-        "name": "Anthony Caudillo",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Mikey Bielamowicz",
-        "role": "Assistant Coach/Recruiting Coordinator",
-        "email": "patrick.bielamowicz@tamuk.edu"
-      },
-      {
-        "name": "Mike Davila",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Kiara Amigon",
-        "role": "Graduate Assistant",
-        "email": "kiara.amigon@students.tamuk.edu"
-      },
-      {
-        "name": "Zachary Hall",
-        "role": "Assistant Coach - Distance and Cross Country",
-        "email": "zachary.hall@tamuk.edu",
-        "phone": "361-593-2424"
-      },
-      {
-        "name": "Cortez Carter",
-        "role": "Defensive Coordinator",
-        "email": "cortez.carter@tamuk.edu"
-      },
-      {
-        "name": "Gerard Wilcher",
-        "role": "Speacial Teams Coordinator/DB's Coach",
-        "email": "gerard.wilcher@tamuk.edu"
-      },
-      {
-        "name": "Jordan Moore",
-        "role": "Recruiting Coordinator/WR Coach",
-        "email": "jordan.moore@tamuk.edu"
-      },
-      {
-        "name": "Derek Alleman",
-        "role": "Assistant Coach",
-        "email": "derek.alleman@tamuk.edu"
-      },
-      {
-        "name": "Sam Casey",
-        "role": "Assistant Coach",
-        "email": "sam.casey@tamuk.edu"
-      },
-      {
-        "name": "Katie Lemanski",
-        "role": "Assistant Coach",
-        "email": "kathleen.lemanski@tamuk.edu"
-      },
-      {
-        "name": "Corky Gallegos",
-        "role": "Assistant Coach",
-        "email": "cornelius.gallegos@tamuk.edu"
-      },
-      {
-        "name": "Orlando Salinas Jr.",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Claudia Santana",
-        "role": "Graduate Assistant",
-        "email": "claudia.santana_aquino@students.tamuk.edu"
-      },
-      {
-        "name": "Ryan Petrocchi",
-        "role": "Assistant Coach - Throws",
-        "email": "ryan.petrocchi@tamuk.edu",
-        "phone": "361-593-2424"
-      },
-      {
-        "name": "Gene Alderman",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Dean Wallace",
-        "role": "Assistant Coach",
-        "email": "dean.wallace@tamuk.edu"
-      },
-      {
-        "name": "Eugene Dall",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Roel DeLeon",
-        "role": "Graduate Assistant",
-        "email": "roel.de_leon@students.tamuk.edu"
-      },
-      {
-        "name": "Elisa Carli",
-        "role": "Graduate Assistant",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Ruben Cantu",
-      "Hanna Lantz",
-      "Alan Harwell",
-      "David Brock",
-      "Devan Muller",
-      "Ninfa  Aza",
-      "Anthony Caudillo",
-      "Mikey Bielamowicz",
-      "Mike Davila",
-      "Kiara Amigon",
-      "Zachary Hall",
-      "Derek Alleman",
-      "Sam Casey",
-      "Katie Lemanski",
-      "Corky Gallegos",
-      "Orlando Salinas Jr.",
-      "Claudia Santana",
-      "Ryan Petrocchi",
-      "Gene Alderman",
-      "Dean Wallace",
-      "Eugene Dall",
-      "Roel DeLeon",
-      "Elisa Carli"
-    ],
-    "email": "michael.salinas@tamuk.edu",
-    "phone": "361-593-2585",
-    "athleticsUrl": "https://javelinaathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-359",
-    "school": "Eastern New Mexico",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "NM",
-    "headCoach": "Larry Diaz",
-    "staff": [
-      {
-        "name": "Cam Parker",
-        "role": "(575) 562-2978",
-        "email": "cam.parker@enmu.edu"
-      },
-      {
-        "name": "Lloyd Daniels",
-        "role": "Staff",
-        "email": "lloyd.daniels@enmu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "cam.parker@enmu.edu",
-    "athleticsUrl": "https://goeasternathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-360",
-    "school": "Midwestern State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Thomas Morales",
-    "staff": [
-      {
-        "name": "397-4775\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t397-4775",
-        "role": "Men's Basketball Assistant Coach",
-        "email": "samuel.coleman@msutexas.edu"
-      }
-    ],
-    "assistants": [
-      "397-4775\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t397-4775"
-    ],
-    "email": "samuel.coleman@msutexas.edu",
-    "athleticsUrl": "https://msumustangs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "d2-361",
-    "school": "Central Missouri",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MO",
-    "headCoach": "Ian Lopez",
-    "staff": [
-      {
-        "name": "Adam Bohac",
-        "role": "660-543-4251",
-        "email": "bohac@ucmo.edu"
-      },
-      {
-        "name": "Charlie  Wilson",
-        "role": "660-543-4249",
-        "email": "cfwilson@ucmo.edu"
-      },
-      {
-        "name": "Tyler Davis",
-        "role": "660-543-8547",
-        "email": "tdavis@ucmo.edu"
-      },
-      {
-        "name": "Jason Ketz",
-        "role": "660-543-4080",
-        "email": "ketz@ucmo.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "bohac@ucmo.edu",
-    "athleticsUrl": "https://ucmathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-362",
-    "school": "Emporia State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Brandon White",
-    "staff": [
-      {
-        "name": "Steve Rodecap",
-        "role": "Athletic Director",
-        "email": "srodecap@emporia.edu"
-      },
-      {
-        "name": "Zach Fief",
-        "role": "Associate Athletic Director, External Relations",
-        "email": "zfief@emporia.edu",
-        "phone": "620-341-5349"
-      },
-      {
-        "name": "April Rosales",
-        "role": "Associate Athletic Director, Internal Operations/SWA",
-        "email": "ahuddles@emporia.edu"
-      },
-      {
-        "name": "Lee Smith",
-        "role": "Associate Athletic Director, Athletic Operations + Event Management",
-        "email": "lsmith42@emporia.edu",
-        "phone": "620-341-5023"
-      },
-      {
-        "name": "Don Weast",
-        "role": "Associate Athletic Director, Media Relations",
-        "email": "dweast@emporia.edu",
-        "phone": "620-344-6190"
-      },
-      {
-        "name": "Harris  Kossover",
-        "role": "Director of Athletic Strategic Initiatives",
-        "email": "hkossove@emporia.edu"
-      },
-      {
-        "name": "Dusty Eubanks",
-        "role": "Athletic Fiscal Manager",
-        "email": "deubanks@emporia.edu",
-        "phone": "620-341-5925"
-      },
-      {
-        "name": "Ashley Foraker",
-        "role": "Executive Assistant to the Athletic Director",
-        "email": "aforaker@emporia.edu",
-        "phone": "620-341-5349"
-      },
-      {
-        "name": "Brittany Weakley",
-        "role": "Athletic Business Manager Assistant",
-        "email": "bweakley@emporia.edu"
-      },
-      {
-        "name": "Jiangping Wang",
-        "role": "Director of Compliance",
-        "email": "jwang@emporia.edu",
-        "phone": "620-341-6185"
-      },
-      {
-        "name": "Jason  Santangelo",
-        "role": "Associate Director for Athletic Development",
-        "email": "jsantang@emporia.edu",
-        "phone": "620-341-6480"
-      },
-      {
-        "name": "Levi Ashmore",
-        "role": "Assistant Director of Athletic Development",
-        "email": "lashmore@emporia.edu"
-      },
-      {
-        "name": "Cole Taylor",
-        "role": "Director of Athletic Marketing/Media Relations",
-        "email": "ntaylor3@emporia.edu"
-      },
-      {
-        "name": "Garrett Meyer",
-        "role": "Director of Videography",
-        "email": "gmeyer@emporia.edu"
-      },
-      {
-        "name": "Tyler Kitzman",
-        "role": "Assistant Athletic Director, Strength + Conditioning",
-        "email": "tkitzman@emporia.edu"
-      },
-      {
-        "name": "Ty Barclay",
-        "role": "Assistant Coach",
-        "email": "tbarclay@emporia.edu"
-      },
-      {
-        "name": "Casey Schlatter",
-        "role": "Associate Head Coach",
-        "email": "cschlatt@emporia.edu"
-      },
-      {
-        "name": "Justin Tabor",
-        "role": "Assistant Coach",
-        "email": "jtabor@emporia.edu"
-      },
-      {
-        "name": "Josh Boland",
-        "role": "Assistant Coach",
-        "email": "jboland@emporia.edu"
-      },
-      {
-        "name": "Taylor Jones",
-        "role": "Assistant Coach",
-        "email": "tjones33@emporia.edu"
-      },
-      {
-        "name": "Jace McDown",
-        "role": "Defensive Coordinator/Defensive Backs",
-        "email": "jmcdown@emporia.edu"
-      },
-      {
-        "name": "Bryce Chavis",
-        "role": "Passing Game Coordinator/Wide Receivers",
-        "email": "bchavis@emporia.edu"
-      },
-      {
-        "name": "Trip Shannon",
-        "role": "Football Operations/Alumni Relations Coordinator",
-        "email": "jshannon@emporia.edu"
-      },
-      {
-        "name": "Josue Rivas",
-        "role": "Assistant Coach",
-        "email": "jrivas3@emporia.edu"
-      },
-      {
-        "name": "Dustin Snyder",
-        "role": "Assistant Coach",
-        "email": "dsnyder4@emporia.edu",
-        "phone": "620-341-6164"
-      },
-      {
-        "name": "John Blackburn",
-        "role": "Director of Tennis",
-        "email": "jblackbu@emporia.edu"
-      },
-      {
-        "name": "Harrison Brown",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Kellsey Trimble",
-        "role": "Assistant Coach-Throws",
-        "email": "ktrimbl1@emporia.edu",
-        "phone": "620-341-5938"
-      },
-      {
-        "name": "Payson Maydew",
-        "role": "Assistant Coach - Combined Events",
-        "email": "pmaydew@emporia.edu",
-        "phone": "620-341-6481"
-      },
-      {
-        "name": "Henry Jones",
-        "role": "Assistant Coach - Cross Country",
-        "email": ""
-      },
-      {
-        "name": "Tim Byers",
-        "role": "Assistant Coach - Sprints/Jumps",
-        "email": "tbyers2@emporia.edu"
-      },
-      {
-        "name": "Jeff Grove",
-        "role": "Associate Head Coach",
-        "email": "jgrove1@emporia.edu"
-      }
-    ],
-    "assistants": [
-      "Zach Fief",
-      "April Rosales",
-      "Lee Smith",
-      "Don Weast",
-      "Ashley Foraker",
-      "Brittany Weakley",
-      "Jason  Santangelo",
-      "Levi Ashmore",
-      "Tyler Kitzman",
-      "Ty Barclay",
-      "Casey Schlatter",
-      "Justin Tabor",
-      "Josh Boland",
-      "Taylor Jones",
-      "Josue Rivas",
-      "Dustin Snyder",
-      "Harrison Brown",
-      "Kellsey Trimble",
-      "Payson Maydew",
-      "Henry Jones",
-      "Tim Byers",
-      "Jeff Grove"
-    ],
-    "email": "srodecap@emporia.edu",
-    "phone": "620-341-5349",
-    "athleticsUrl": "https://esuhornets.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-363",
-    "school": "Fort Hays State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Michael Carter",
-    "staff": [
-      {
-        "name": "Dr. Lisa Goddard McGuirk",
-        "role": "Director of Athletics",
-        "email": "ldgoddardmcguirk@fhsu.edu",
-        "phone": "(785) 628-4050"
-      },
-      {
-        "name": "Brad Haynes",
-        "role": "Associate Athletic Director for Revenue Innovation & Advancement",
-        "email": "behaynes@fhsu.edu",
-        "phone": "(785) 628-5288"
-      },
-      {
-        "name": "Anjelica Maestas",
-        "role": "Associate Athletic Director for Budget & Planning/Chief Operating Officer",
-        "email": "ammaestas2@fhsu.edu",
-        "phone": "(785) 628-4429"
-      },
-      {
-        "name": "Dixie Balman",
-        "role": "Associate Athletic Director/SWA/Compliance",
-        "email": "dbalman@fhsu.edu",
-        "phone": "(785) 628-4372"
-      },
-      {
-        "name": "Ryan Prickett",
-        "role": "Assistant Athletic Director for Strategic Communications",
-        "email": "rmprickett@fhsu.edu",
-        "phone": "(785) 628-5903"
-      },
-      {
-        "name": "Leigha Limbach",
-        "role": "Assistant Athletic Director for Sports Medicine & Sports Performance - MS/LAT/ATC",
-        "email": "lnlimbach@fhsu.edu",
-        "phone": "(785) 628-5285"
-      },
-      {
-        "name": "Jordan Flegler",
-        "role": "Assistant Athletic Director for Event & Facility Operations",
-        "email": "j_flegler@fhsu.edu",
-        "phone": "(785) 628-4199"
-      },
-      {
-        "name": "Noah Beckett",
-        "role": "Assistant Athletic Director for Internal Operations",
-        "email": "njbeckett@fhsu.edu",
-        "phone": "(785) 628-4613"
-      },
-      {
-        "name": "Darby Sager",
-        "role": "Assistant Athletic Director for Business Operations & Administration",
-        "email": "djsager@fhsu.edu",
-        "phone": "(785) 628-4050"
-      },
-      {
-        "name": "Ashley Moore",
-        "role": "Director of Student-Athlete Academic Services",
-        "email": "anparrott@fhsu.edu",
-        "phone": "(785) 628-5350"
-      },
-      {
-        "name": "Kyle Hull",
-        "role": "Assistant Director of External Relations (Ticket Operations)",
-        "email": "kshull@fhsu.edu",
-        "phone": "(785) 628-5472"
-      },
-      {
-        "name": "Seth Kincaid",
-        "role": "Director of Athletic Media Relations",
-        "email": "sckincaid@fhsu.edu",
-        "phone": "(785) 628-4785"
-      },
-      {
-        "name": "Madyson Schliep",
-        "role": "Director of Creative Content and New Media",
-        "email": "mdschliep@fhsu.edu",
-        "phone": "(785) 628-4394"
-      },
-      {
-        "name": "Jose Gonzalez",
-        "role": "Athletic Event & Facility Operations Assistant Director",
-        "email": "jjgonzalez@fhsu.edu",
-        "phone": "(785) 628-4199"
-      },
-      {
-        "name": "Lily Fritsch-Sale",
-        "role": "Event & Facility Operations Manager",
-        "email": "llsale@fhsu.edu",
-        "phone": "(785) 628-4199"
-      },
-      {
-        "name": "Michele Gallagher",
-        "role": "Event & Facility Operations Manager",
-        "email": "mlgallagher@fhsu.edu",
-        "phone": "(785) 628-4199"
-      },
-      {
-        "name": "Mike Berens",
-        "role": "Event & Facility Operations Coordinator",
-        "email": "mlberens@fhsu.edu",
-        "phone": "(785) 628-4199"
-      },
-      {
-        "name": "Trenton Colby",
-        "role": "Event & Facility Operations Coordinator",
-        "email": "tlcolby@fhsu.edu",
-        "phone": "(785) 628-4199"
-      },
-      {
-        "name": "Devin Ardeljan",
-        "role": "Event & Facility Operations Coordinator",
-        "email": "djardeljan@fhsu.edu",
-        "phone": "(785) 628-4199"
-      },
-      {
-        "name": "Jeremy Brown",
-        "role": "Associate Head Men's Basketball Coach",
-        "email": "jabrown3@fhsu.edu",
-        "phone": "(785) 628-4356"
-      },
-      {
-        "name": "Layton Hickel",
-        "role": "Co-Defensive Coordinator/Defensive Line/Recruiting Coordinator",
-        "email": "lrhickel@fhsu.edu",
-        "phone": "(785) 628-5791"
-      },
-      {
-        "name": "Tom Ross",
-        "role": "Offensive Coordinator/Quarterbacks",
-        "email": "tjross2@fhsu.edu",
-        "phone": "(785) 628-5788"
-      },
-      {
-        "name": "Amari Angram-Boldin",
-        "role": "Assistant Coach/Offensive Line/Pro Liason",
-        "email": "a_angram@fhsu.edu",
-        "phone": "(785) 628-4682"
-      },
-      {
-        "name": "Hunter Brown",
-        "role": "Assistant Coach/Defensive Secondary/Camp Coordinator",
-        "email": "hjbrown4@fhsu.edu",
-        "phone": "(785) 628-4682"
-      },
-      {
-        "name": "L'liott Curry",
-        "role": "Assistant Coach/Wide Receivers/Travel Coordinator",
-        "email": "lmcurry@fhsu.edu",
-        "phone": "(785) 628-4682"
-      },
-      {
-        "name": "Aaron Corbin",
-        "role": "Graduate Assistant Coach/Tight Ends",
-        "email": "a_corbin.se@fhsu.edu"
-      },
-      {
-        "name": "Colin Shields",
-        "role": "Graduate Assistant Coach/Assistant Secondary",
-        "email": "cmshields.se@fhsu.edu"
-      },
-      {
-        "name": "Thatcher Allen",
-        "role": "Graduate Assistant Coach/Offense",
-        "email": "t_allen6.se@fhsu.edu"
-      },
-      {
-        "name": "Jacob Vasquez",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "To Be Announced",
-        "role": "Assistant Track and Field Coach (Sprints/Operations)",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Brad Haynes",
-      "Anjelica Maestas",
-      "Dixie Balman",
-      "Ryan Prickett",
-      "Leigha Limbach",
-      "Jordan Flegler",
-      "Noah Beckett",
-      "Darby Sager",
-      "Kyle Hull",
-      "Jose Gonzalez",
-      "Jeremy Brown",
-      "Amari Angram-Boldin",
-      "Hunter Brown",
-      "L'liott Curry",
-      "Aaron Corbin",
-      "Colin Shields",
-      "Thatcher Allen",
-      "Jacob Vasquez",
-      "To Be Announced"
-    ],
-    "email": "ldgoddardmcguirk@fhsu.edu",
-    "phone": "(785) 628-4050",
-    "athleticsUrl": "https://fhsuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-364",
-    "school": "Missouri Western",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MO",
-    "headCoach": "Bobby Garcia",
-    "staff": [
-      {
-        "name": "Brooks McKowen",
-        "role": "816-271-4485",
-        "email": "bmckowen@missouriwestern.edu"
-      },
-      {
-        "name": "Joel Hanson",
-        "role": "Staff",
-        "email": "jhanson4@missouriwestern.edu"
-      },
-      {
-        "name": "Danny Tabaska",
-        "role": "Staff",
-        "email": "dtabaska@missouriwestern.edu"
-      },
-      {
-        "name": "Trevor  Maag",
-        "role": "Staff",
-        "email": "tmaag@missouriwestern.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "bmckowen@missouriwestern.edu",
-    "athleticsUrl": "https://gogriffons.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-365",
-    "school": "Nebraska-Kearney",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "NE",
-    "headCoach": "George Rivera",
-    "staff": [
-      {
-        "name": "Health & Sports Center Room 109",
-        "role": "Assistant Coach",
-        "email": "fullerr2@unk.edu",
-        "phone": "(308) 865-8053"
-      },
-      {
-        "name": "Health & Sports Center Room 110A",
-        "role": "Assistant Coach",
-        "email": "hueserj4@unk.edu",
-        "phone": "(308) 865-8053"
-      }
-    ],
-    "assistants": [
-      "Health & Sports Center Room 109",
-      "Health & Sports Center Room 110A"
-    ],
-    "email": "fullerr2@unk.edu",
-    "phone": "(308) 865-8053",
-    "athleticsUrl": "https://lopers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-366",
-    "school": "Pittsburg State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Wesley Ruiz",
-    "staff": [
-      {
-        "name": "Damian Smithhisler",
-        "role": "Senior Associate AD for Operations",
-        "email": "dsmithhisler@pittstate.edu",
-        "phone": "620-235-4640"
-      },
-      {
-        "name": "Tristan Hicks",
-        "role": "Facility Coordinator",
-        "email": "tehicks@pittstate.edu",
-        "phone": "620-235-4646"
-      },
-      {
-        "name": "Kerry Stadler",
-        "role": "Sports Information Director",
-        "email": "kstadler@pittstate.edu"
-      },
-      {
-        "name": "Bethany Foster",
-        "role": "General Manager for Sponsorships",
-        "email": "blfoster@pittstate.edu",
-        "phone": "620-235-4138"
-      },
-      {
-        "name": "Kody Sindelar",
-        "role": "Assistant Coach",
-        "email": "ksindelar@pittstate.edu",
-        "phone": "620-235-4266"
-      },
-      {
-        "name": "Austin Bonnel",
-        "role": "Assistant Coach",
-        "email": "abonnel@pittstate.edu"
-      },
-      {
-        "name": "Dennis Vilela",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Jamahl DePriest",
-        "role": "Associate Head Coach",
-        "email": "jdepriest@pittstate.edu",
-        "phone": "620-235-4649"
-      },
-      {
-        "name": "Bryan Yungeberg",
-        "role": "Assistant Coach",
-        "email": "byungeberg-vann@pittstate.edu"
-      },
-      {
-        "name": "Blake Chadwick",
-        "role": "Assistant Coach",
-        "email": "bchadwick@pittstate.edu"
-      },
-      {
-        "name": "Kelby Fritz",
-        "role": "Assistant Coach",
-        "email": "kelby.fritz@pittstate.edu"
-      },
-      {
-        "name": "Jalen Hill",
-        "role": "Assistant Coach",
-        "email": "jalen.hill@pittstate.edu"
-      },
-      {
-        "name": "Mark Smith",
-        "role": "Assistant Coach / Offensive Coordinator",
-        "email": "marksmith@pittstate.edu",
-        "phone": "620-235-4660"
-      },
-      {
-        "name": "Gregg Hollins",
-        "role": "Assistant Coach / Wide Receivers - Pass Game & Special Teams Coord.",
-        "email": "ghollins@pittstate.edu",
-        "phone": "620-235-4836"
-      },
-      {
-        "name": "Brandon Perkins",
-        "role": "Assistant Coach / Defensive Coordinator",
-        "email": "brandon.perkins@pittstate.edu"
-      },
-      {
-        "name": "Grant Garner",
-        "role": "Assistant Coach / Offensive Line - Run Game Coordinator",
-        "email": "grant.garner@pittstate.edu"
-      },
-      {
-        "name": "James Gilbert",
-        "role": "Assistant Coach / Running Backs",
-        "email": "jgilbert@pittstate.edu",
-        "phone": "620-235-4846"
-      },
-      {
-        "name": "Chance Rieken",
-        "role": "Assistant Coach / Tight Ends",
-        "email": "crieken@pittstate.edu",
-        "phone": "620-235-4733"
-      },
-      {
-        "name": "Riley Wagner",
-        "role": "Assistant Coach / Outside Linebackers",
-        "email": "riley.wagner@pittstate.edu"
-      },
-      {
-        "name": "Jerek Butcher",
-        "role": "Director of Football Operations",
-        "email": "jbutcher@pittstate.edu"
-      },
-      {
-        "name": "Kyle  Rutledge",
-        "role": "Director of Cross Country and Track & Field",
-        "email": "krutledge@pittstate.edu",
-        "phone": "620-235-6150"
-      },
-      {
-        "name": "Brian Mantooth",
-        "role": "Associate Head Coach / Meet Director",
-        "email": "bmantooth@pittstate.edu",
-        "phone": "620-235-4652"
-      },
-      {
-        "name": "Jesse Miller",
-        "role": "Assistant Coach",
-        "email": "jesselee.miller@pittstate.edu",
-        "phone": "(660) 752-6400"
-      },
-      {
-        "name": "Jason Crow",
-        "role": "Assistant Coach",
-        "email": "jasoncrow@pittstate.edu"
-      },
-      {
-        "name": "Lucca Munhoz",
-        "role": "Assistant Coach",
-        "email": "lmunhoz@pittstate.edu"
-      },
-      {
-        "name": "Remi Vargas",
-        "role": "Assistant Coach",
-        "email": "rvargas@pittstate.edu"
-      }
-    ],
-    "assistants": [
-      "Damian Smithhisler",
-      "Kody Sindelar",
-      "Austin Bonnel",
-      "Dennis Vilela",
-      "Jamahl DePriest",
-      "Bryan Yungeberg",
-      "Blake Chadwick",
-      "Kelby Fritz",
-      "Jalen Hill",
-      "Mark Smith",
-      "Gregg Hollins",
-      "Brandon Perkins",
-      "Grant Garner",
-      "James Gilbert",
-      "Chance Rieken",
-      "Riley Wagner",
-      "Brian Mantooth",
-      "Jesse Miller",
-      "Jason Crow",
-      "Lucca Munhoz",
-      "Remi Vargas"
-    ],
-    "email": "dsmithhisler@pittstate.edu",
-    "phone": "620-235-4640",
-    "athleticsUrl": "https://pittstategorillas.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-367",
-    "school": "Washburn",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Malcolm Price",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://washburnathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-368",
-    "school": "Ashland",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "OH",
-    "headCoach": "Cody Baker",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://eaglesathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-369",
-    "school": "Davenport",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Larry Stewart",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://davenportpanthers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-370",
-    "school": "Grand Valley State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Travis Howard",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://lvathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-371",
-    "school": "Hillsdale",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Tanner Myers",
-    "staff": [
-      {
-        "name": "Keven Bradley",
-        "role": "(517) 607-3148",
-        "email": "kbradley@hillsdale.edu"
-      },
-      {
-        "name": "Jackson McLaughlin",
-        "role": "(517) 607-3135",
-        "email": "jmclaughlin1@hillsdale.edu"
-      },
-      {
-        "name": "Braeden Proctor",
-        "role": "(517) 607-2316",
-        "email": "bproctor@hillsdale.edu"
-      },
-      {
-        "name": "Mikayla Kemp",
-        "role": "(517) 607-3154",
-        "email": "mkemp@hillsdale.edu"
-      },
-      {
-        "name": "Mitch Schoenborn",
-        "role": "(517) 607-3183",
-        "email": "mschoenborn@hillsdale.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "kbradley@hillsdale.edu",
-    "athleticsUrl": "https://hillsdalechargers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-372",
-    "school": "Lake Erie",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "OH",
-    "headCoach": "Eric Gutierrez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://stormathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-373",
-    "school": "Northwood",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Troy Rogers",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gonorthwood.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-374",
-    "school": "Saginaw Valley State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Andre Smith",
-    "staff": [
-      {
-        "name": "Dylan Liddell",
-        "role": "989.964.4684",
-        "email": "dliddell@svsu.edu"
-      },
-      {
-        "name": "Ryan Mizner",
-        "role": "989.964.7325",
-        "email": "rdmizner@svsu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "dliddell@svsu.edu",
-    "athleticsUrl": "https://svsucardinals.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-375",
-    "school": "Tiffin",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "OH",
-    "headCoach": "Omar Jackson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://tiffindragons.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-376",
-    "school": "Walsh",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "OH",
-    "headCoach": "Sam Cruz",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://walshwarriors.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-377",
-    "school": "Wayne State",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Darius Scott",
-    "staff": [
-      {
-        "name": "Will Vergollo",
-        "role": "Staff",
-        "email": "vergollo@wayne.edu"
-      },
-      {
-        "name": "Gjon Djokaj",
-        "role": "Staff",
-        "email": "gdjokaj@wayne.edu"
-      },
-      {
-        "name": "Victor Jackson",
-        "role": "Staff",
-        "email": "vjack1317@wayne.edu"
-      },
-      {
-        "name": "Kyle Lorentzen",
-        "role": "Staff",
-        "email": "kyle.lorentzen@wayne.edu"
-      },
-      {
-        "name": "Justin Kelly",
-        "role": "Staff",
-        "email": "justinkelly@wayne.edu"
-      },
-      {
-        "name": "Jeff  Weiss",
-        "role": "Staff",
-        "email": "jeff.weiss@wayne.edu"
-      },
-      {
-        "name": "Cooper Weidenthaler",
-        "role": "Staff",
-        "email": "cooperw@wayne.edu"
-      },
-      {
-        "name": "Lyse Bates",
-        "role": "Staff",
-        "email": "lbates@wayne.edu"
-      },
-      {
-        "name": "Dr. Lisa Erickson",
-        "role": "Staff",
-        "email": "lisa.erickson3@wayne.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "vergollo@wayne.edu",
-    "athleticsUrl": "https://wsuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "d2-378",
-    "school": "Roosevelt",
-    "division": "NCAA D2",
-    "conference": "Independent",
-    "state": "IL",
-    "headCoach": "Stephen Taylor",
-    "staff": [
-      {
-        "name": "Dee Brown",
-        "role": "Staff",
-        "email": "dbrown123@roosevelt.edu"
-      },
-      {
-        "name": "Garrett Hill",
-        "role": "Staff",
-        "email": "ghill04@roosevelt.edu"
-      },
-      {
-        "name": "Griffin Effenberger",
-        "role": "Staff",
-        "email": "geffenberger@mail.roosevelt.edu"
-      },
-      {
-        "name": "Marcus Summers",
-        "role": "Staff",
-        "email": "msummers03@roosevelt.edu"
-      },
-      {
-        "name": "Terrence Young Jr.",
-        "role": "Staff",
-        "email": "tyoung25@mail.roosevelt.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "dbrown123@roosevelt.edu",
-    "athleticsUrl": "https://rooseveltlakers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
   },
   {
     "id": "na-1",
@@ -47300,7 +39627,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -47529,12 +39856,47 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "na-17",
+    "id": "na-157",
+    "school": "Life Pacific",
+    "division": "NAIA",
+    "conference": "Independent",
+    "state": "CA",
+    "headCoach": "Andre Flores",
+    "staff": [
+      {
+        "name": "Claire Kennedy",
+        "role": "Assistant Coach",
+        "email": ""
+      }
+    ],
+    "assistants": [
+      "Claire Kennedy"
+    ],
+    "email": "",
+    "athleticsUrl": "https://lpuwarriors.com",
+    "rosterSize": 15,
+    "internationalPlayers": 0,
+    "graduatingSeniors": 4,
+    "positionsNeeded": [
+      "PG",
+      "SG",
+      "SF",
+      "PF",
+      "C"
+    ],
+    "scholarshipLevel": "Partial",
+    "stage": "Not Contacted",
+    "favorited": false,
+    "notes": "⚠️ Needs manual email verification",
+    "region": "West"
+  },
+  {
+    "id": "na-159",
     "school": "Simpson (CA)",
     "division": "NAIA",
-    "conference": "GSAC",
+    "conference": "Independent",
     "state": "CA",
-    "headCoach": "Ronald Ross",
+    "headCoach": "Dwayne King",
     "staff": [
       {
         "name": "David Cone",
@@ -47572,12 +39934,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "na-18",
+    "id": "na-158",
     "school": "Hope International",
     "division": "NAIA",
-    "conference": "GSAC",
+    "conference": "Independent",
     "state": "CA",
-    "headCoach": "Hayden Reyes",
+    "headCoach": "Chad Wright",
     "staff": [
       {
         "name": "Chris Morrison",
@@ -47864,12 +40226,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "na-20",
+    "id": "na-152",
     "school": "Eastern Oregon",
     "division": "NAIA",
-    "conference": "Cascade Collegiate",
+    "conference": "Independent",
     "state": "OR",
-    "headCoach": "Xavier Jimenez",
+    "headCoach": "Jonathan Rogers",
     "staff": [
       {
         "name": "Chris Kemp",
@@ -47897,16 +40259,16 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "na-21",
+    "id": "na-150",
     "school": "Multnomah",
     "division": "NAIA",
-    "conference": "Cascade Collegiate",
+    "conference": "Independent",
     "state": "OR",
-    "headCoach": "Joshua Collins",
+    "headCoach": "Malik Kim",
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://multnomah.edu",
+    "athleticsUrl": "https://gomulions.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -47962,12 +40324,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "na-23",
+    "id": "na-151",
     "school": "Corban",
     "division": "NAIA",
-    "conference": "Cascade Collegiate",
+    "conference": "Independent",
     "state": "OR",
-    "headCoach": "Brian Clark",
+    "headCoach": "Trevor Miller",
     "staff": [
       {
         "name": "Wayne Mendezona",
@@ -48032,12 +40394,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "na-25",
+    "id": "na-153",
     "school": "Albertson",
     "division": "NAIA",
-    "conference": "Cascade Collegiate",
+    "conference": "Independent",
     "state": "ID",
-    "headCoach": "Larry Anderson",
+    "headCoach": "Keith Jones",
     "staff": [
       {
         "name": "Drake O'Neill",
@@ -48328,7 +40690,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "West"
   },
   {
@@ -48438,16 +40800,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "West"
   },
   {
-    "id": "na-29",
+    "id": "na-161",
     "school": "Oklahoma City",
     "division": "NAIA",
-    "conference": "Sooner Athletic",
+    "conference": "Independent",
     "state": "OK",
-    "headCoach": "Liam Thomas",
+    "headCoach": "Corey Lewis",
     "staff": [
       {
         "name": "Sam Kohnke",
@@ -48490,12 +40852,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
-    "id": "na-30",
+    "id": "na-162",
     "school": "Mid-America Christian",
     "division": "NAIA",
-    "conference": "Sooner Athletic",
+    "conference": "Independent",
     "state": "OK",
-    "headCoach": "Dwayne Lee",
+    "headCoach": "Terrence Cooper",
     "staff": [
       {
         "name": "Marcus Moeller",
@@ -48667,12 +41029,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
-    "id": "na-31",
+    "id": "na-163",
     "school": "John Brown",
     "division": "NAIA",
-    "conference": "Sooner Athletic",
+    "conference": "Independent",
     "state": "AR",
-    "headCoach": "Jamal Cook",
+    "headCoach": "Eddie Ramirez",
     "staff": [
       {
         "name": "WLHC 251",
@@ -48704,12 +41066,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-32",
+    "id": "na-164",
     "school": "Texas Wesleyan",
     "division": "NAIA",
-    "conference": "Sooner Athletic",
+    "conference": "Independent",
     "state": "TX",
-    "headCoach": "Reed Ross",
+    "headCoach": "James Harris",
     "staff": [
       {
         "name": "Brian Wanamaker",
@@ -48747,12 +41109,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
-    "id": "na-33",
+    "id": "na-165",
     "school": "Science & Arts (OK)",
     "division": "NAIA",
-    "conference": "Sooner Athletic",
+    "conference": "Independent",
     "state": "OK",
-    "headCoach": "Trevor Stewart",
+    "headCoach": "Joseph Carter",
     "staff": [
       {
         "name": "Tyler Brown",
@@ -48767,204 +41129,6 @@ export const SEED_COACHES: Coach[] = [
     "email": "tbrown@usao.edu",
     "phone": "405-574-1388",
     "athleticsUrl": "https://usaoathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "na-34",
-    "school": "Wayland Baptist",
-    "division": "NAIA",
-    "conference": "Sooner Athletic",
-    "state": "TX",
-    "headCoach": "Marcus Sanders",
-    "staff": [
-      {
-        "name": "Jim Giacomazzi",
-        "role": "Director of Athletics",
-        "email": "giacomazzij@wbu.edu",
-        "phone": "806-291-3801"
-      },
-      {
-        "name": "Jeannine Shackelford",
-        "role": "Administrative Assistant to the Athletic Director",
-        "email": "shackelfordj@wbu.edu",
-        "phone": "806-291-3804"
-      },
-      {
-        "name": "Paula Lusk",
-        "role": "Associate AD for Operations/Academics & Senior Woman Leader",
-        "email": "paula.lusk@wbu.edu",
-        "phone": "806-291-3802"
-      },
-      {
-        "name": "Claudia Lusk",
-        "role": "Athletics Eligibility and Compliance Coordinator",
-        "email": "claudia.lusk@wbu.edu",
-        "phone": "806-291-3768"
-      },
-      {
-        "name": "Lane Senn",
-        "role": "Sports Information Director",
-        "email": "sennl@wbu.edu",
-        "phone": "806-291-3812"
-      },
-      {
-        "name": "Ian Allison",
-        "role": "Assistant Coordinator of Athletics Media Relations & Marketing",
-        "email": "allisoni@wbu.edu"
-      },
-      {
-        "name": "Brett Cook",
-        "role": "Associate Head Coach",
-        "email": "cookb@wbu.edu",
-        "phone": "806-291-3822"
-      },
-      {
-        "name": "Connor Leach",
-        "role": "Assistant Coach",
-        "email": "leachc@wbu.edu",
-        "phone": "806-291-3823"
-      },
-      {
-        "name": "Caleb Yun",
-        "role": "Assistant Coach",
-        "email": "sesang.yun@wayland.wbu.edu"
-      },
-      {
-        "name": "Doug Galyean",
-        "role": "Assistant Coach",
-        "email": "galyeand@wbu.edu",
-        "phone": "806-291-3812"
-      },
-      {
-        "name": "Keaton Davis",
-        "role": "Assistant Coach",
-        "email": "keatond@wbu.edu",
-        "phone": "806-291-3816"
-      },
-      {
-        "name": "Courtney Hudspeth",
-        "role": "Recruiting Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Christian Escobar",
-        "role": "Offensive Coordinator",
-        "email": "escobarc@wbu.edu",
-        "phone": "806-291-3861"
-      },
-      {
-        "name": "Marcos Hinojos Jr.",
-        "role": "Co-Coordinator OL",
-        "email": "marcos.hinojos@wbu.edu",
-        "phone": "806-291-3857"
-      },
-      {
-        "name": "Thomas Walser",
-        "role": "Co-Coordinator/Special Team Coordinator DB",
-        "email": "walsert@wbu.edu",
-        "phone": "806-291-3858"
-      },
-      {
-        "name": "Davian Guajardo",
-        "role": "Assistant Coach",
-        "email": "guajardod@wbu.edu",
-        "phone": "806-291-3855"
-      },
-      {
-        "name": "Jason Herchek",
-        "role": "Assistant Coach",
-        "email": "herchekj@wbu.edu",
-        "phone": "806-291-3862"
-      },
-      {
-        "name": "Joven Longee",
-        "role": "Assistant Coach/Recruiting Coordinator",
-        "email": "longeej@wbu.edu",
-        "phone": "806-291-3830"
-      },
-      {
-        "name": "Rashawn Hamilton",
-        "role": "Graduate Assistant/Player Development Specialist",
-        "email": ""
-      },
-      {
-        "name": "Louis Pryce",
-        "role": "Graduate Assistant/Director of Goalkeeping",
-        "email": ""
-      },
-      {
-        "name": "Paula Moreno-Gomez",
-        "role": "Assistant Coach",
-        "email": "gomezp@wbu.edu",
-        "phone": "806-291-3831"
-      },
-      {
-        "name": "Brooklyn Araujo",
-        "role": "Assistant Coach",
-        "email": "araujob@wbu.edu"
-      },
-      {
-        "name": "Giovanni Gutierrez",
-        "role": "Assistant Coach",
-        "email": "gutierrezg@wbu.edu",
-        "phone": "806-291-3835"
-      },
-      {
-        "name": "Dentton Hudspeth",
-        "role": "Assistant Coach/Recruiting Coordinator",
-        "email": "hudspethd@wbu.edu"
-      },
-      {
-        "name": "Mike Mena",
-        "role": "Assistant Coach",
-        "email": "menam@wbu.edu",
-        "phone": "806-291-3845"
-      },
-      {
-        "name": "Alex  Pena",
-        "role": "Assistant Coach",
-        "email": "penaa@wbu.edu",
-        "phone": "806-291-3847"
-      }
-    ],
-    "assistants": [
-      "Jeannine Shackelford",
-      "Paula Lusk",
-      "Ian Allison",
-      "Brett Cook",
-      "Connor Leach",
-      "Caleb Yun",
-      "Doug Galyean",
-      "Keaton Davis",
-      "Davian Guajardo",
-      "Jason Herchek",
-      "Joven Longee",
-      "Rashawn Hamilton",
-      "Louis Pryce",
-      "Paula Moreno-Gomez",
-      "Brooklyn Araujo",
-      "Giovanni Gutierrez",
-      "Dentton Hudspeth",
-      "Mike Mena",
-      "Alex  Pena"
-    ],
-    "email": "giacomazzij@wbu.edu",
-    "phone": "806-291-3801",
-    "athleticsUrl": "https://wbuathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -49025,12 +41189,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
-    "id": "na-36",
+    "id": "na-168",
     "school": "Central Baptist",
     "division": "NAIA",
-    "conference": "Sooner Athletic",
+    "conference": "Independent",
     "state": "AR",
-    "headCoach": "Justin Thompson",
+    "headCoach": "Kenny King",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -49052,12 +41216,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-37",
+    "id": "na-169",
     "school": "Baker",
     "division": "NAIA",
-    "conference": "Heart of America",
+    "conference": "Independent",
     "state": "KS",
-    "headCoach": "Ian Clark",
+    "headCoach": "Troy Diaz",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -49079,12 +41243,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-38",
+    "id": "na-170",
     "school": "Benedictine (KS)",
     "division": "NAIA",
-    "conference": "Heart of America",
+    "conference": "Independent",
     "state": "KS",
-    "headCoach": "Matthew Cooper",
+    "headCoach": "Zachary Peterson",
     "staff": [
       {
         "name": "Ryan Moody",
@@ -49155,16 +41319,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
-    "id": "na-40",
+    "id": "na-171",
     "school": "Evangel",
     "division": "NAIA",
-    "conference": "Heart of America",
+    "conference": "Independent",
     "state": "MO",
-    "headCoach": "Carson Robinson",
+    "headCoach": "Eddie Morales",
     "staff": [
       {
         "name": "Chuck Hepola",
@@ -49330,12 +41494,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-41",
+    "id": "na-172",
     "school": "Graceland",
     "division": "NAIA",
-    "conference": "Heart of America",
+    "conference": "Independent",
     "state": "IA",
-    "headCoach": "Jonathan Young",
+    "headCoach": "Nicholas Rodriguez",
     "staff": [
       {
         "name": "Matt Colston",
@@ -49363,7 +41527,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -49499,12 +41663,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-46",
+    "id": "na-173",
     "school": "Avila",
     "division": "NAIA",
-    "conference": "Heart of America",
+    "conference": "Independent",
     "state": "MO",
-    "headCoach": "Corey Morgan",
+    "headCoach": "Stephen Green",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -49592,7 +41756,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -49636,7 +41800,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -49889,69 +42053,16 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-54",
-    "school": "Roosevelt",
-    "division": "NAIA",
-    "conference": "Chicagoland",
-    "state": "IL",
-    "headCoach": "Bryce Nguyen",
-    "staff": [
-      {
-        "name": "Dee Brown",
-        "role": "Staff",
-        "email": "dbrown123@roosevelt.edu"
-      },
-      {
-        "name": "Garrett Hill",
-        "role": "Staff",
-        "email": "ghill04@roosevelt.edu"
-      },
-      {
-        "name": "Griffin Effenberger",
-        "role": "Staff",
-        "email": "geffenberger@mail.roosevelt.edu"
-      },
-      {
-        "name": "Marcus Summers",
-        "role": "Staff",
-        "email": "msummers03@roosevelt.edu"
-      },
-      {
-        "name": "Terrence Young Jr.",
-        "role": "Staff",
-        "email": "tyoung25@mail.roosevelt.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "dbrown123@roosevelt.edu",
-    "athleticsUrl": "https://rooseveltlakers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-55",
+    "id": "na-174",
     "school": "Concordia (NE)",
     "division": "NAIA",
-    "conference": "GPAC",
+    "conference": "Independent",
     "state": "NE",
-    "headCoach": "Ronald Young",
+    "headCoach": "Travis Cruz",
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://www.cune.edu",
+    "athleticsUrl": "https://cune.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -50017,12 +42128,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-57",
+    "id": "na-175",
     "school": "Dakota Wesleyan",
     "division": "NAIA",
-    "conference": "GPAC",
+    "conference": "Independent",
     "state": "SD",
-    "headCoach": "Jeffrey Cooper",
+    "headCoach": "Jason Martin",
     "staff": [
       {
         "name": "David LaBella",
@@ -50052,12 +42163,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-58",
+    "id": "na-176",
     "school": "Doane",
     "division": "NAIA",
-    "conference": "GPAC",
+    "conference": "Independent",
     "state": "NE",
-    "headCoach": "Brian Stewart",
+    "headCoach": "Trevor Murphy",
     "staff": [
       {
         "name": "Dalton Coleman",
@@ -50095,12 +42206,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-59",
+    "id": "na-177",
     "school": "Hastings",
     "division": "NAIA",
-    "conference": "GPAC",
+    "conference": "Independent",
     "state": "NE",
-    "headCoach": "Liam Brown",
+    "headCoach": "Dwayne Long",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -50149,12 +42260,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-61",
+    "id": "jc-88",
     "school": "Midland",
-    "division": "NAIA",
-    "conference": "GPAC",
-    "state": "NE",
-    "headCoach": "Grant Reyes",
+    "division": "NJCAA D1",
+    "conference": "NJCAA Region 14",
+    "state": "TX",
+    "headCoach": "Omar Clark",
     "staff": [
       {
         "name": "Caleb Viers",
@@ -50181,7 +42292,7 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Midwest"
+    "region": "Southwest"
   },
   {
     "id": "na-62",
@@ -50208,64 +42319,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-63",
-    "school": "Nebraska Wesleyan",
-    "division": "NAIA",
-    "conference": "GPAC",
-    "state": "NE",
-    "headCoach": "Edward Howard",
-    "staff": [
-      {
-        "name": "Dale Wellman",
-        "role": "402-465-2538",
-        "email": "dwellman@nebrwesleyan.edu"
-      },
-      {
-        "name": "Blake Bonin",
-        "role": "Staff",
-        "email": "lbonin@nebrwesleyan.edu"
-      },
-      {
-        "name": "Patrick Monahan",
-        "role": "402-465-2474",
-        "email": "pmonaha2@nebrwesleyan.edu"
-      },
-      {
-        "name": "Kaiti Pahl",
-        "role": "402-465-2519",
-        "email": "kpahl@nebrwesleyan.edu"
-      },
-      {
-        "name": "Jerod Peters",
-        "role": "Staff",
-        "email": "jpeters6@nebrwesleyan.edu"
-      },
-      {
-        "name": "Braden  Smith",
-        "role": "402-465-2151",
-        "email": "bsmith@nebrwesleyan.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "dwellman@nebrwesleyan.edu",
-    "athleticsUrl": "https://nwusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
     "region": "Midwest"
   },
   {
@@ -50312,12 +42365,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-65",
+    "id": "na-178",
     "school": "Mount Marty",
     "division": "NAIA",
-    "conference": "GPAC",
+    "conference": "Independent",
     "state": "SD",
-    "headCoach": "Max Perez",
+    "headCoach": "Malcolm Mendoza",
     "staff": [
       {
         "name": "Andy Bernatow",
@@ -50418,12 +42471,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-66",
+    "id": "na-179",
     "school": "Jamestown",
     "division": "NAIA",
-    "conference": "GPAC",
+    "conference": "Independent",
     "state": "ND",
-    "headCoach": "Scott Cox",
+    "headCoach": "Cody Young",
     "staff": [
       {
         "name": "Casey Bruggeman",
@@ -50471,12 +42524,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-67",
+    "id": "na-180",
     "school": "Aquinas",
     "division": "NAIA",
-    "conference": "WHAC",
+    "conference": "Independent",
     "state": "MI",
-    "headCoach": "Lane Cruz",
+    "headCoach": "Vince Howard",
     "staff": [
       {
         "name": "Ryan Bertoia",
@@ -50547,20 +42600,20 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
-    "id": "na-69",
+    "id": "na-181",
     "school": "Madonna",
     "division": "NAIA",
-    "conference": "WHAC",
+    "conference": "Independent",
     "state": "MI",
-    "headCoach": "Derek Thompson",
+    "headCoach": "Mason Peterson",
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://madonna.edu",
+    "athleticsUrl": "https://madonnaathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -50615,16 +42668,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
-    "id": "na-71",
+    "id": "na-182",
     "school": "Siena Heights",
     "division": "NAIA",
-    "conference": "WHAC",
+    "conference": "Independent",
     "state": "MI",
-    "headCoach": "Stephen Smith",
+    "headCoach": "Marcus Lewis",
     "staff": [
       {
         "name": "Paul Kindervater",
@@ -50658,16 +42711,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
-    "id": "na-72",
+    "id": "na-183",
     "school": "Indiana Tech",
     "division": "NAIA",
-    "conference": "WHAC",
+    "conference": "Independent",
     "state": "IN",
-    "headCoach": "Blake Parker",
+    "headCoach": "Tanner Sanders",
     "staff": [
       {
         "name": "Ted Albert",
@@ -50901,12 +42954,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-75",
+    "id": "na-184",
     "school": "Friends (KS)",
     "division": "NAIA",
-    "conference": "KCAC",
+    "conference": "Independent",
     "state": "KS",
-    "headCoach": "Christopher Thompson",
+    "headCoach": "Timothy Jackson",
     "staff": [
       {
         "name": "Nick Jones",
@@ -50944,12 +42997,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-76",
+    "id": "na-185",
     "school": "Kansas Wesleyan",
     "division": "NAIA",
-    "conference": "KCAC",
+    "conference": "Independent",
     "state": "KS",
-    "headCoach": "Richard Johnson",
+    "headCoach": "Hayden Sanchez",
     "staff": [
       {
         "name": "Jordan Murdock",
@@ -51035,12 +43088,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-78",
+    "id": "na-186",
     "school": "Ottawa (KS)",
     "division": "NAIA",
-    "conference": "KCAC",
+    "conference": "Independent",
     "state": "KS",
-    "headCoach": "Xavier Ramos",
+    "headCoach": "Omar Nguyen",
     "staff": [
       {
         "name": "Jamie Batish",
@@ -51098,12 +43151,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-79",
+    "id": "na-187",
     "school": "Sterling",
     "division": "NAIA",
-    "conference": "KCAC",
+    "conference": "Independent",
     "state": "KS",
-    "headCoach": "Tanner Ross",
+    "headCoach": "Travis Sanchez",
     "staff": [],
     "assistants": [],
     "email": "",
@@ -51125,12 +43178,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-80",
+    "id": "na-188",
     "school": "Tabor",
     "division": "NAIA",
-    "conference": "KCAC",
+    "conference": "Independent",
     "state": "KS",
-    "headCoach": "Lane Reyes",
+    "headCoach": "Christopher Carter",
     "staff": [
       {
         "name": "Ext. 1606\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\tExt. 1606",
@@ -51446,12 +43499,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southwest"
   },
   {
-    "id": "na-86",
+    "id": "na-189",
     "school": "Belhaven",
     "division": "NAIA",
-    "conference": "SSAC",
+    "conference": "Independent",
     "state": "MS",
-    "headCoach": "Mark Ross",
+    "headCoach": "Reggie Cruz",
     "staff": [
       {
         "name": "Boomer Roberts",
@@ -51522,12 +43575,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-88",
+    "id": "na-190",
     "school": "Faulkner",
     "division": "NAIA",
-    "conference": "SSAC",
+    "conference": "Independent",
     "state": "AL",
-    "headCoach": "Christopher Allen",
+    "headCoach": "Eddie Jimenez",
     "staff": [
       {
         "name": "Scott Sanderson",
@@ -51560,12 +43613,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-89",
+    "id": "na-191",
     "school": "Life",
     "division": "NAIA",
-    "conference": "SSAC",
+    "conference": "Independent",
     "state": "GA",
-    "headCoach": "Wyatt Nelson",
+    "headCoach": "Jacob Jackson",
     "staff": [
       {
         "name": "Kevin Easley",
@@ -51656,12 +43709,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-91",
+    "id": "na-192",
     "school": "Mobile",
     "division": "NAIA",
-    "conference": "SSAC",
+    "conference": "Independent",
     "state": "AL",
-    "headCoach": "Malcolm Sanders",
+    "headCoach": "Kyle Nelson",
     "staff": [
       {
         "name": "Glynn Poindexter",
@@ -51689,12 +43742,12 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-92",
+    "id": "na-193",
     "school": "Talladega",
     "division": "NAIA",
-    "conference": "SSAC",
+    "conference": "Independent",
     "state": "AL",
-    "headCoach": "Ian Rodriguez",
+    "headCoach": "Mason Bailey",
     "staff": [
       {
         "name": "Jameus Hartsfield",
@@ -51764,16 +43817,16 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
-    "id": "na-94",
+    "id": "na-194",
     "school": "William Carey",
     "division": "NAIA",
-    "conference": "SSAC",
+    "conference": "Independent",
     "state": "MS",
-    "headCoach": "Richard Mendoza",
+    "headCoach": "Curtis Ramos",
     "staff": [
       {
         "name": "Phillip (PJ) McCray",
@@ -52316,7 +44369,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -52534,7 +44587,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -52819,44 +44872,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-114",
-    "school": "St. Thomas",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "FL",
-    "headCoach": "Derek Sanchez",
-    "staff": [
-      {
-        "name": "Zach Moss",
-        "role": "Staff",
-        "email": "zmoss@stu.edu"
-      },
-      {
-        "name": "Lorel Beckford",
-        "role": "305-628-6724",
-        "email": "lbeckford@stu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "zmoss@stu.edu",
-    "athleticsUrl": "https://stubobcats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
     "id": "na-115",
     "school": "Southeastern (FL)",
     "division": "NAIA",
@@ -53133,7 +45148,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -53488,7 +45503,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -53654,7 +45669,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -53697,7 +45712,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -53740,7 +45755,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -54029,7 +46044,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -54432,7 +46447,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -54523,59 +46538,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-148",
-    "school": "Ouachita Baptist",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "AR",
-    "headCoach": "Jacob Roberts",
-    "staff": [
-      {
-        "name": "Dennis Nutt",
-        "role": "870-245-5184",
-        "email": "nuttd@obu.edu"
-      },
-      {
-        "name": "Levin Thornton",
-        "role": "870-245-5339",
-        "email": "thorntonl@obu.edu"
-      },
-      {
-        "name": "Rashard Stringfield",
-        "role": "Staff",
-        "email": "stringfieldr@obu.edu"
-      },
-      {
-        "name": "Flash Wilson",
-        "role": "870-245-5306",
-        "email": "wilsond@obu.edu"
-      },
-      {
-        "name": "Baylee Burris",
-        "role": "870-245-5406",
-        "email": "burrisb@obu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "nuttd@obu.edu",
-    "athleticsUrl": "https://obutigers.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
     "id": "na-149",
     "school": "Northwest",
     "division": "NAIA",
@@ -54601,2785 +46563,6 @@ export const SEED_COACHES: Coach[] = [
     "favorited": false,
     "notes": "⚠️ Needs manual email verification",
     "region": "West"
-  },
-  {
-    "id": "na-150",
-    "school": "Multnomah",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "OR",
-    "headCoach": "Malik Kim",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gomulions.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "na-151",
-    "school": "Corban",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "OR",
-    "headCoach": "Trevor Miller",
-    "staff": [
-      {
-        "name": "Wayne Mendezona",
-        "role": "(425) 736-1870",
-        "email": "wmendezona@corban.edu"
-      },
-      {
-        "name": "Marty Burdick",
-        "role": "Staff",
-        "email": "mburdick@corban.edu"
-      },
-      {
-        "name": "Tim Hills",
-        "role": "Staff",
-        "email": "thills@corban.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "wmendezona@corban.edu",
-    "athleticsUrl": "https://corbanwarriors.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "na-152",
-    "school": "Eastern Oregon",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "OR",
-    "headCoach": "Jonathan Rogers",
-    "staff": [
-      {
-        "name": "Chris Kemp",
-        "role": "541-962-3333",
-        "email": "ckemp@eou.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "ckemp@eou.edu",
-    "athleticsUrl": "https://eousports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "na-153",
-    "school": "Albertson",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "ID",
-    "headCoach": "Keith Jones",
-    "staff": [
-      {
-        "name": "Drake O'Neill",
-        "role": "Ticket Manager",
-        "email": "tickets@collegeofidaho.edu",
-        "phone": "208-459-5223"
-      },
-      {
-        "name": "Raven Waksmonski",
-        "role": "Executive Assistant | Asst. Ticket Manager",
-        "email": "rwaksmonski@collegeofidaho.edu",
-        "phone": "208-459-5170"
-      },
-      {
-        "name": "Sarah Fajer",
-        "role": "Director of Sports Communication (FB, XC/TF, VB, MBB, BVB, SB, TEN)",
-        "email": "sfajer@collegeofidaho.edu",
-        "phone": "208-459-5174"
-      },
-      {
-        "name": "Ryan Elsberry",
-        "role": "Associate Director of Sports Communication and Digital Media (SOC, GOLF, WBB, SWIM, BSB, LAX)",
-        "email": "relsberry@collegeofidaho.edu",
-        "phone": "208-459-5201"
-      },
-      {
-        "name": "Brian Schweiger",
-        "role": "Associate Head Coach",
-        "email": "bschweiger@collegeofidaho.edu",
-        "phone": "208-459-5862"
-      },
-      {
-        "name": "Emanuel Morgan",
-        "role": "Assistant Coach",
-        "email": "mmorgan@collegeofidaho.edu"
-      },
-      {
-        "name": "Jacob McLeod",
-        "role": "Assistant Coach",
-        "email": "jmcleod@collegeofidaho.edu"
-      },
-      {
-        "name": "Cassidy Johnson",
-        "role": "Assistant Coach",
-        "email": "cjohnson@collegeofidaho.edu"
-      },
-      {
-        "name": "Aliyah Rios",
-        "role": "Student Manager",
-        "email": ""
-      },
-      {
-        "name": "Natasha Ruiz",
-        "role": "Student Manager",
-        "email": ""
-      },
-      {
-        "name": "Jackie van Vliet",
-        "role": "Assistant Coach",
-        "email": "jvanvliet@collegeofidaho.edu"
-      },
-      {
-        "name": "Lauren Gauna",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Micki Glass",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Ben Bradley",
-        "role": "Assistant Coach",
-        "email": "bbradley@collegeofidaho.edu",
-        "phone": "(208) 459-5205"
-      },
-      {
-        "name": "Chris  Jewell",
-        "role": "Defensive Coordinator (Associate Head Coach / Defensive Backs)",
-        "email": "cjewell@collegeofidaho.edu",
-        "phone": "208-459-5242"
-      },
-      {
-        "name": "Brian Taylor",
-        "role": "Offensive Coordinator (Quarterbacks)",
-        "email": "btaylor@collegeofidaho.edu"
-      },
-      {
-        "name": "Austin Nelson",
-        "role": "Assistant Coach (Special Teams Coordinator / Linebackers / Recruiting Coordinator)",
-        "email": "anelson@collegeofidaho.edu"
-      },
-      {
-        "name": "Carlos Murana",
-        "role": "Assistant Coach (Defensive Line)",
-        "email": "cmurana@collegeofidaho.edu",
-        "phone": "619-731-1673"
-      },
-      {
-        "name": "Bruce Grow",
-        "role": "Assistant Coach (Assistant Tight Ends)",
-        "email": ""
-      },
-      {
-        "name": "Joe Iacono",
-        "role": "Assistant Coach (Defensive Tackles / Assistant Strength Coach)",
-        "email": ""
-      },
-      {
-        "name": "Erick Hernandez",
-        "role": "Assistant Coach (Wide Receivers / Pass Game Coordinator)",
-        "email": ""
-      },
-      {
-        "name": "Tanner Forkner",
-        "role": "Assistant Coach (Running Backs)",
-        "email": "tforkner@collegeofidaho.edu"
-      },
-      {
-        "name": "Keenan McCabe",
-        "role": "Assistant Coach (Defensive Backs)",
-        "email": "kmccabe@collegeofidaho.edu",
-        "phone": "208-459-5242"
-      },
-      {
-        "name": "Dawson Packwood",
-        "role": "Assistant Coach (Offensive Line)",
-        "email": ""
-      },
-      {
-        "name": "Blake Moore",
-        "role": "Equipment Manager",
-        "email": ""
-      },
-      {
-        "name": "Jakin Richerson",
-        "role": "Assistant Coach (Linebackers)",
-        "email": ""
-      },
-      {
-        "name": "Jack Sheehan",
-        "role": "Assistant Coach (Offensive Coordinator)",
-        "email": ""
-      },
-      {
-        "name": "Vincent Rhinehart",
-        "role": "Director of Athletic Bands",
-        "email": ""
-      },
-      {
-        "name": "Brad Thorne",
-        "role": "Associate Head Coach",
-        "email": "bthorne@collegeofidaho.edu",
-        "phone": "(208) 954-4775"
-      },
-      {
-        "name": "Julian Ramirez",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Ryan Porter",
-        "role": "Assistant Coach (Recruiting Coordinator & Goalkeepers)",
-        "email": "rporter@collegeofidaho.edu",
-        "phone": "208-871-5547"
-      },
-      {
-        "name": "Shelby Nicoletti",
-        "role": "Assistant Coach / Head JV Coach",
-        "email": "snicoletti@collegeofidaho.edu",
-        "phone": "208-459-5857"
-      },
-      {
-        "name": "Gerry Scheetz",
-        "role": "Assistant Coach",
-        "email": "gscheetz@collegeofidaho.edu"
-      },
-      {
-        "name": "Al  Mendiola",
-        "role": "Head Coach / Assistant Athletic Director",
-        "email": "amendiola@collegeofidaho.edu",
-        "phone": "208-459-5113"
-      },
-      {
-        "name": "Ryan Amlingmeier",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Kristen Karanzias",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Molly Jacobson",
-        "role": "Assistant Coach",
-        "email": "mjacobson@collegeofidaho.edu"
-      },
-      {
-        "name": "Cisco Limbago",
-        "role": "Volunteer Assistant Coach",
-        "email": "climbago@collegeofidaho.edu"
-      },
-      {
-        "name": "Bryan Terry",
-        "role": "Assistant Coach (Throws)",
-        "email": ""
-      },
-      {
-        "name": "Tyler Straub",
-        "role": "Assistant Coach",
-        "email": "tstraub@collegeofidaho.edu"
-      },
-      {
-        "name": "Troy Sullivan",
-        "role": "Assistant Coach (Pole Vault)",
-        "email": ""
-      },
-      {
-        "name": "Jasmine Hurd",
-        "role": "Assistant Coach (Hurdles)",
-        "email": "jherd@collegeofidaho.edu"
-      },
-      {
-        "name": "Collin Hartman",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Kyle Cox",
-        "role": "Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Raven Waksmonski",
-      "Ryan Elsberry",
-      "Brian Schweiger",
-      "Emanuel Morgan",
-      "Jacob McLeod",
-      "Cassidy Johnson",
-      "Jackie van Vliet",
-      "Lauren Gauna",
-      "Micki Glass",
-      "Ben Bradley",
-      "Chris  Jewell",
-      "Austin Nelson",
-      "Carlos Murana",
-      "Bruce Grow",
-      "Joe Iacono",
-      "Erick Hernandez",
-      "Tanner Forkner",
-      "Keenan McCabe",
-      "Dawson Packwood",
-      "Jakin Richerson",
-      "Jack Sheehan",
-      "Brad Thorne",
-      "Julian Ramirez",
-      "Ryan Porter",
-      "Shelby Nicoletti",
-      "Gerry Scheetz",
-      "Al  Mendiola",
-      "Ryan Amlingmeier",
-      "Kristen Karanzias",
-      "Molly Jacobson",
-      "Cisco Limbago",
-      "Bryan Terry",
-      "Tyler Straub",
-      "Troy Sullivan",
-      "Jasmine Hurd",
-      "Collin Hartman",
-      "Kyle Cox"
-    ],
-    "email": "tickets@collegeofidaho.edu",
-    "phone": "208-459-5223",
-    "athleticsUrl": "https://yoteathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "na-154",
-    "school": "The Master's",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "CA",
-    "headCoach": "Reggie Bennett",
-    "staff": [
-      {
-        "name": "Azusa Pacific University '15",
-        "role": "Associate Head Coach",
-        "email": "tleaf@masters.edu"
-      },
-      {
-        "name": "The Master's University '22 & '23",
-        "role": "Assistant Coach",
-        "email": "jstarr@masters.edu"
-      },
-      {
-        "name": "Christian Heritage College '03",
-        "role": "Assistant Coach",
-        "email": "tlowery@masters.edu"
-      }
-    ],
-    "assistants": [
-      "Azusa Pacific University '15",
-      "The Master's University '22 & '23",
-      "Christian Heritage College '03"
-    ],
-    "email": "tleaf@masters.edu",
-    "athleticsUrl": "https://gomustangs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "na-155",
-    "school": "Westmont",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "CA",
-    "headCoach": "Malcolm Taylor",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://westmontathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
-    "id": "na-156",
-    "school": "Menlo",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "CA",
-    "headCoach": "Jonathan Lee",
-    "staff": [
-      {
-        "name": "Rob Garcia",
-        "role": "Executive Director of Sports Information",
-        "email": "rob.garcia@menlo.edu",
-        "phone": "650-543-4122"
-      },
-      {
-        "name": "Riley Siason",
-        "role": "Sports Information Director and Game Operations",
-        "email": "riley.siason@menlo.edu",
-        "phone": "650-543-3704"
-      },
-      {
-        "name": "Ashley Brankovich",
-        "role": "Director of Sports Medicine",
-        "email": "ashley.brankovich@menlo.edu"
-      },
-      {
-        "name": "Joshua Lundy",
-        "role": "Assistant Director of Sports Performance",
-        "email": "joshua.lundy@menlo.edu"
-      },
-      {
-        "name": "AJ Gonzalez",
-        "role": "Director of Baseball Operations",
-        "email": "aj.gonzalez@menlo.edu"
-      },
-      {
-        "name": "Joey Martinez",
-        "role": "Director of Wrestling / Head Men's Wrestling Coach",
-        "email": "jmartinez@menlo.edu",
-        "phone": "650-543-3778"
-      },
-      {
-        "name": "Jess Stimack",
-        "role": "Director of Men's & Women's Golf",
-        "email": "jess.stimack@menlo.edu",
-        "phone": "650-543-3762"
-      },
-      {
-        "name": "Joe Dolby",
-        "role": "Associate Head Men's & Women's Golf Coach",
-        "email": "joseph.dolby@menlo.edu"
-      },
-      {
-        "name": "Ben Cabell",
-        "role": "Director of Tennis",
-        "email": "ben.cabell@menlo.edu",
-        "phone": "650-543-3855"
-      },
-      {
-        "name": "Rudy Abitago Jr.",
-        "role": "Associate Head Tennis Coach",
-        "email": "rudy.abitago@menlo.edu"
-      },
-      {
-        "name": "Jessica Rogers",
-        "role": "Associate Head Women's Basketball Coach",
-        "email": "jessica.rogers@menlo.edu"
-      },
-      {
-        "name": "Nina Lee",
-        "role": "Non-NCAA Sports and Performing Arts Recruiting Coordinator",
-        "email": "nina.lee@menlo.edu"
-      },
-      {
-        "name": "Cristian Vasquez",
-        "role": "Director of NCWA Wrestling",
-        "email": "cristian.vasquez@menlo.edu",
-        "phone": "209-761-0281"
-      },
-      {
-        "name": "Julissa Taitano",
-        "role": "Associate Head NCWA Women's Wrestling Coach",
-        "email": "julissa.taitano@menlo.edu",
-        "phone": "408-613-3770"
-      },
-      {
-        "name": "TJ Curry",
-        "role": "Director of Taekwondo",
-        "email": "tim.curry@menlo.edu",
-        "phone": "510-332-2907"
-      },
-      {
-        "name": "Eric Rado",
-        "role": "Associate Head Weightlifting Coach",
-        "email": "eric.rado@menlo.edu"
-      }
-    ],
-    "assistants": [
-      "Joshua Lundy",
-      "Joe Dolby",
-      "Rudy Abitago Jr.",
-      "Jessica Rogers",
-      "Julissa Taitano",
-      "Eric Rado"
-    ],
-    "email": "rob.garcia@menlo.edu",
-    "phone": "650-543-4122",
-    "athleticsUrl": "https://menloathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "na-157",
-    "school": "Life Pacific",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "CA",
-    "headCoach": "Andre Flores",
-    "staff": [
-      {
-        "name": "Claire Kennedy",
-        "role": "Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Claire Kennedy"
-    ],
-    "email": "",
-    "athleticsUrl": "https://lpuwarriors.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "na-158",
-    "school": "Hope International",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "CA",
-    "headCoach": "Chad Wright",
-    "staff": [
-      {
-        "name": "Chris Morrison",
-        "role": "Athletic Director",
-        "email": "cmorrison@hiu.edu"
-      },
-      {
-        "name": "Kevin Snapp",
-        "role": "Assistant AD - Compliance & Game Day Operations",
-        "email": "ksnapp@hiu.edu"
-      },
-      {
-        "name": "Mike Villamor",
-        "role": "Sports Information Director",
-        "email": "mvillamor@hiu.edu"
-      },
-      {
-        "name": "Tommy Armendariz",
-        "role": "Assistant Sports Information Director (Social Media)",
-        "email": ""
-      },
-      {
-        "name": "Kevin  Smith Jr.",
-        "role": "Graduate Assistant",
-        "email": ""
-      },
-      {
-        "name": "Kristopher  Johnson",
-        "role": "Assistant Coach",
-        "email": "kanjohnson@hiu.edu"
-      },
-      {
-        "name": "Steven Phillips",
-        "role": "Senior Associate Head Coach/Executive Director of Recruiting and Player Personnel",
-        "email": "sphillips@hiu.edu"
-      },
-      {
-        "name": "Scott Dwyer",
-        "role": "Director of Player Development/Senior Associate of Recruiting and Player Personnel",
-        "email": "sdwyer@hiu.edu"
-      },
-      {
-        "name": "Thomas Zieglowsky",
-        "role": "Associate Head Coach/Director of Program Cultivation",
-        "email": "twzieglowsky@hiu.edu"
-      },
-      {
-        "name": "Troy Flowers",
-        "role": "Director of Baseball Operations/Associate Director of Player Development and Success",
-        "email": "troy.flowers@hiu.edu"
-      },
-      {
-        "name": "Vince Payne",
-        "role": "Director of Pitching Development and Performance/Chief Executive of In-Game Performance Strategies",
-        "email": "vmpayne@hopeinternationaluniv.onmicrosoft.com"
-      },
-      {
-        "name": "Branden Chun-Ming",
-        "role": "Director of High Performance and Student Success/Director of Data Collection and Analysis",
-        "email": "bkchunming@hiu.edu"
-      },
-      {
-        "name": "Payton Lobdell",
-        "role": "Director of Pitching Execution and Programming",
-        "email": "plobdell@hiu.edu"
-      },
-      {
-        "name": "John Janssen",
-        "role": "Assistant Coach",
-        "email": "jdjanssen@hiu.edu"
-      },
-      {
-        "name": "Roy Green",
-        "role": "Assistant Coach",
-        "email": "rlgreen@hiu.edu"
-      },
-      {
-        "name": "Dwayne Fells",
-        "role": "Strength Coach",
-        "email": ""
-      },
-      {
-        "name": "Dustin Hildebrand",
-        "role": "Assistant Coach",
-        "email": "dchildebrand@hiu.edu"
-      },
-      {
-        "name": "Shailissa  Jarrett",
-        "role": "Graduate Assistant Coach",
-        "email": "szjarrett@hiu.edu"
-      },
-      {
-        "name": "Christian Wood",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Gabriel Lucatero",
-        "role": "Assistant Coach",
-        "email": "glucatero@hiu.edu"
-      },
-      {
-        "name": "Kelvin Kim",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Ryan Brown",
-        "role": "Assistant Coach",
-        "email": "rcbrown@hiu.edu"
-      },
-      {
-        "name": "Abraham Gutierrez",
-        "role": "Assistant Coach",
-        "email": "agutierrez@hiu.edu"
-      },
-      {
-        "name": "Ryley Candelario",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Ashley Klopfenstein",
-        "role": "Assistant Coach",
-        "email": "aklopfenstein@hiu.edu"
-      },
-      {
-        "name": "Anthony Sumpter",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Mari Ipatzi",
-        "role": "Graduate Assistant Coach",
-        "email": "maricela.ipatzi@hiu.edu"
-      },
-      {
-        "name": "Kori Johnson",
-        "role": "Program Director",
-        "email": "kajohnson@hiu.edu"
-      },
-      {
-        "name": "Kelly McCluskey",
-        "role": "Assistant Coach",
-        "email": "kmccluskey@hiu.edu"
-      },
-      {
-        "name": "Frank Molina",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Jamie Goldman",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Kamea Binnquist",
-        "role": "Student Manager",
-        "email": ""
-      },
-      {
-        "name": "Jennifer Segura",
-        "role": "Assistant Coach",
-        "email": "jmsegura@hiu.edu"
-      },
-      {
-        "name": "Donald Reyes",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Girwen  Lat",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Madison Schweitzer",
-        "role": "Team Manager",
-        "email": ""
-      },
-      {
-        "name": "Kyla  Dothard",
-        "role": "Team Manager",
-        "email": ""
-      },
-      {
-        "name": "Mike Curtis",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Amaya Quintero",
-        "role": "Graduate Assistant Coach",
-        "email": "ajquintero@hiu.edu"
-      },
-      {
-        "name": "Ryan McFaddin",
-        "role": "Assistant Coach",
-        "email": "ryanmcfaddin13@gmail.com"
-      },
-      {
-        "name": "Phil Marquez",
-        "role": "Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Kevin Snapp",
-      "Tommy Armendariz",
-      "Kevin  Smith Jr.",
-      "Kristopher  Johnson",
-      "Steven Phillips",
-      "Scott Dwyer",
-      "Thomas Zieglowsky",
-      "Troy Flowers",
-      "John Janssen",
-      "Roy Green",
-      "Dustin Hildebrand",
-      "Shailissa  Jarrett",
-      "Christian Wood",
-      "Gabriel Lucatero",
-      "Kelvin Kim",
-      "Ryan Brown",
-      "Abraham Gutierrez",
-      "Ryley Candelario",
-      "Ashley Klopfenstein",
-      "Anthony Sumpter",
-      "Mari Ipatzi",
-      "Kelly McCluskey",
-      "Frank Molina",
-      "Jamie Goldman",
-      "Jennifer Segura",
-      "Donald Reyes",
-      "Girwen  Lat",
-      "Mike Curtis",
-      "Amaya Quintero",
-      "Ryan McFaddin",
-      "Phil Marquez"
-    ],
-    "email": "cmorrison@hiu.edu",
-    "athleticsUrl": "https://hiuroyals.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "na-159",
-    "school": "Simpson (CA)",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "CA",
-    "headCoach": "Dwayne King",
-    "staff": [
-      {
-        "name": "David Cone",
-        "role": "530-226-4185 (o)",
-        "email": "dcone@simpsonu.edu"
-      },
-      {
-        "name": "Jordan Spaschak",
-        "role": "Staff",
-        "email": "jspaschak@simpsonu.edu"
-      },
-      {
-        "name": "Matt Doyon",
-        "role": "Staff",
-        "email": "ddoyon@simpsonu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "dcone@simpsonu.edu",
-    "athleticsUrl": "https://simpsonredhawks.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "West"
-  },
-  {
-    "id": "na-160",
-    "school": "Arizona Christian",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "AZ",
-    "headCoach": "Dwayne Reyes",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://acuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "na-161",
-    "school": "Oklahoma City",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "OK",
-    "headCoach": "Corey Lewis",
-    "staff": [
-      {
-        "name": "Sam Kohnke",
-        "role": "Staff",
-        "email": "skohnke@okcu.edu"
-      },
-      {
-        "name": "Quentre Roberts",
-        "role": "Staff",
-        "email": "qroberts@okcu.edu"
-      },
-      {
-        "name": "Mikey Malone",
-        "role": "Staff",
-        "email": "michael.malone@okcu.edu"
-      },
-      {
-        "name": "John Roby",
-        "role": "(405) 208-5310",
-        "email": "johnroby55@gmail.com"
-      }
-    ],
-    "assistants": [],
-    "email": "skohnke@okcu.edu",
-    "athleticsUrl": "https://ocusports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "na-162",
-    "school": "Mid-America Christian",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "OK",
-    "headCoach": "Terrence Cooper",
-    "staff": [
-      {
-        "name": "Marcus Moeller",
-        "role": "Athletic Director",
-        "email": "marcus.moeller@macu.edu",
-        "phone": "405-692-3102"
-      },
-      {
-        "name": "Justin Gordon",
-        "role": "Assistant Athletic Director / Head Athletic Trainer (Tracer Contact)",
-        "email": "justin.gordon@macu.edu",
-        "phone": "405-692-3252"
-      },
-      {
-        "name": "Adam Stanek",
-        "role": "Sports Information Director",
-        "email": "adam.stanek@macu.edu",
-        "phone": "405-692-3140"
-      },
-      {
-        "name": "Kyle Highfill",
-        "role": "Coordinator of Athletic Operations",
-        "email": "kyle.highfill@macu.edu",
-        "phone": "573-645-8541"
-      },
-      {
-        "name": "Tyler Hoxie",
-        "role": "Assistant Sports Information Director",
-        "email": "tyler.hoxie@macu.edu",
-        "phone": "757-817-7684"
-      },
-      {
-        "name": "Enzo Nogue",
-        "role": "Sports Information / Video Coordinator Graduate Assistant",
-        "email": "enzo.nogue@my.macu.edu",
-        "phone": "469-664-7362"
-      },
-      {
-        "name": "Megan Janda",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "James Westfield",
-        "role": "Assistant Coach",
-        "email": "james.westfield@macu.edu"
-      },
-      {
-        "name": "Eduardo Calderon",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Josh Macklin",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Claudio Fuentealba",
-        "role": "Graduate Assistant Coach / Goalkeepers",
-        "email": ""
-      },
-      {
-        "name": "Asley Grulkey",
-        "role": "Assistant Coach",
-        "email": "asley.grulkey@macu.edu",
-        "phone": "405-593-2442"
-      },
-      {
-        "name": "Nate Holladay",
-        "role": "Assistant Coach / Goalkeepers",
-        "email": "nathaniel.holladay@macu.edu"
-      },
-      {
-        "name": "Madalyn Gamas",
-        "role": "Associate Head Coach",
-        "email": "madalyn.gamas@macu.edu",
-        "phone": "405-343-2002"
-      },
-      {
-        "name": "Dominick Ford",
-        "role": "Assistant Coach",
-        "email": "dominick.ford@macu.edu",
-        "phone": "972-302-3275"
-      },
-      {
-        "name": "Lauren Carmack",
-        "role": "Assistant Coach",
-        "email": "lauren.carmack@macu.edu",
-        "phone": "405-703-8216"
-      },
-      {
-        "name": "Kyle Barrett",
-        "role": "Associate Head Coach / Pitching Coach",
-        "email": "kyle.barrett@macu.edu",
-        "phone": "209-765-2090"
-      },
-      {
-        "name": "Tyle Hankins",
-        "role": "Assistant Coach / Hitting Coach",
-        "email": "tyle.hankins@macu.edu"
-      },
-      {
-        "name": "Ryan Reed",
-        "role": "Assistant Coach / Recruiting Coordinator / Strength & Conditioning",
-        "email": "ryan.reed@macu.edu"
-      },
-      {
-        "name": "Micah Larsen",
-        "role": "Graduate Assistant Coach",
-        "email": "micah.larsen@my.macu.edu",
-        "phone": "262-649-3077"
-      },
-      {
-        "name": "Allyne Clark",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Kendall Lundberg",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Alexis Underwood",
-        "role": "Graduate Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Justin Gordon",
-      "Tyler Hoxie",
-      "Enzo Nogue",
-      "Megan Janda",
-      "James Westfield",
-      "Eduardo Calderon",
-      "Josh Macklin",
-      "Claudio Fuentealba",
-      "Asley Grulkey",
-      "Nate Holladay",
-      "Madalyn Gamas",
-      "Dominick Ford",
-      "Lauren Carmack",
-      "Kyle Barrett",
-      "Tyle Hankins",
-      "Ryan Reed",
-      "Micah Larsen",
-      "Allyne Clark",
-      "Kendall Lundberg",
-      "Alexis Underwood"
-    ],
-    "email": "marcus.moeller@macu.edu",
-    "phone": "405-692-3102",
-    "athleticsUrl": "https://macuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "na-163",
-    "school": "John Brown",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "AR",
-    "headCoach": "Eddie Ramirez",
-    "staff": [
-      {
-        "name": "WLHC 251",
-        "role": "Assistant Coach",
-        "email": "nquilling@jbu.edu",
-        "phone": "(479) 524-7315"
-      }
-    ],
-    "assistants": [
-      "WLHC 251"
-    ],
-    "email": "nquilling@jbu.edu",
-    "phone": "(479) 524-7315",
-    "athleticsUrl": "https://jbuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-164",
-    "school": "Texas Wesleyan",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "James Harris",
-    "staff": [
-      {
-        "name": "Brian Wanamaker",
-        "role": "817-531-4224",
-        "email": "bwanamaker@txwes.edu"
-      },
-      {
-        "name": "Tevin  Baker",
-        "role": "Staff",
-        "email": "tbaker@txwes.edu"
-      },
-      {
-        "name": "Jaden  Conner",
-        "role": "Staff",
-        "email": "conner@txwes.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "bwanamaker@txwes.edu",
-    "athleticsUrl": "https://ramsports.net",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "na-165",
-    "school": "Science & Arts (OK)",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "OK",
-    "headCoach": "Joseph Carter",
-    "staff": [
-      {
-        "name": "Tyler Brown",
-        "role": "Assistant Coach",
-        "email": "tbrown@usao.edu",
-        "phone": "405-574-1388"
-      }
-    ],
-    "assistants": [
-      "Tyler Brown"
-    ],
-    "email": "tbrown@usao.edu",
-    "phone": "405-574-1388",
-    "athleticsUrl": "https://usaoathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "na-166",
-    "school": "Wayland Baptist",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "TX",
-    "headCoach": "Daniel Baker",
-    "staff": [
-      {
-        "name": "Jim Giacomazzi",
-        "role": "Director of Athletics",
-        "email": "giacomazzij@wbu.edu",
-        "phone": "806-291-3801"
-      },
-      {
-        "name": "Jeannine Shackelford",
-        "role": "Administrative Assistant to the Athletic Director",
-        "email": "shackelfordj@wbu.edu",
-        "phone": "806-291-3804"
-      },
-      {
-        "name": "Paula Lusk",
-        "role": "Associate AD for Operations/Academics & Senior Woman Leader",
-        "email": "paula.lusk@wbu.edu",
-        "phone": "806-291-3802"
-      },
-      {
-        "name": "Claudia Lusk",
-        "role": "Athletics Eligibility and Compliance Coordinator",
-        "email": "claudia.lusk@wbu.edu",
-        "phone": "806-291-3768"
-      },
-      {
-        "name": "Lane Senn",
-        "role": "Sports Information Director",
-        "email": "sennl@wbu.edu",
-        "phone": "806-291-3812"
-      },
-      {
-        "name": "Ian Allison",
-        "role": "Assistant Coordinator of Athletics Media Relations & Marketing",
-        "email": "allisoni@wbu.edu"
-      },
-      {
-        "name": "Brett Cook",
-        "role": "Associate Head Coach",
-        "email": "cookb@wbu.edu",
-        "phone": "806-291-3822"
-      },
-      {
-        "name": "Connor Leach",
-        "role": "Assistant Coach",
-        "email": "leachc@wbu.edu",
-        "phone": "806-291-3823"
-      },
-      {
-        "name": "Caleb Yun",
-        "role": "Assistant Coach",
-        "email": "sesang.yun@wayland.wbu.edu"
-      },
-      {
-        "name": "Doug Galyean",
-        "role": "Assistant Coach",
-        "email": "galyeand@wbu.edu",
-        "phone": "806-291-3812"
-      },
-      {
-        "name": "Keaton Davis",
-        "role": "Assistant Coach",
-        "email": "keatond@wbu.edu",
-        "phone": "806-291-3816"
-      },
-      {
-        "name": "Courtney Hudspeth",
-        "role": "Recruiting Coordinator",
-        "email": ""
-      },
-      {
-        "name": "Christian Escobar",
-        "role": "Offensive Coordinator",
-        "email": "escobarc@wbu.edu",
-        "phone": "806-291-3861"
-      },
-      {
-        "name": "Marcos Hinojos Jr.",
-        "role": "Co-Coordinator OL",
-        "email": "marcos.hinojos@wbu.edu",
-        "phone": "806-291-3857"
-      },
-      {
-        "name": "Thomas Walser",
-        "role": "Co-Coordinator/Special Team Coordinator DB",
-        "email": "walsert@wbu.edu",
-        "phone": "806-291-3858"
-      },
-      {
-        "name": "Davian Guajardo",
-        "role": "Assistant Coach",
-        "email": "guajardod@wbu.edu",
-        "phone": "806-291-3855"
-      },
-      {
-        "name": "Jason Herchek",
-        "role": "Assistant Coach",
-        "email": "herchekj@wbu.edu",
-        "phone": "806-291-3862"
-      },
-      {
-        "name": "Joven Longee",
-        "role": "Assistant Coach/Recruiting Coordinator",
-        "email": "longeej@wbu.edu",
-        "phone": "806-291-3830"
-      },
-      {
-        "name": "Rashawn Hamilton",
-        "role": "Graduate Assistant/Player Development Specialist",
-        "email": ""
-      },
-      {
-        "name": "Louis Pryce",
-        "role": "Graduate Assistant/Director of Goalkeeping",
-        "email": ""
-      },
-      {
-        "name": "Paula Moreno-Gomez",
-        "role": "Assistant Coach",
-        "email": "gomezp@wbu.edu",
-        "phone": "806-291-3831"
-      },
-      {
-        "name": "Brooklyn Araujo",
-        "role": "Assistant Coach",
-        "email": "araujob@wbu.edu"
-      },
-      {
-        "name": "Giovanni Gutierrez",
-        "role": "Assistant Coach",
-        "email": "gutierrezg@wbu.edu",
-        "phone": "806-291-3835"
-      },
-      {
-        "name": "Dentton Hudspeth",
-        "role": "Assistant Coach/Recruiting Coordinator",
-        "email": "hudspethd@wbu.edu"
-      },
-      {
-        "name": "Mike Mena",
-        "role": "Assistant Coach",
-        "email": "menam@wbu.edu",
-        "phone": "806-291-3845"
-      },
-      {
-        "name": "Alex  Pena",
-        "role": "Assistant Coach",
-        "email": "penaa@wbu.edu",
-        "phone": "806-291-3847"
-      }
-    ],
-    "assistants": [
-      "Jeannine Shackelford",
-      "Paula Lusk",
-      "Ian Allison",
-      "Brett Cook",
-      "Connor Leach",
-      "Caleb Yun",
-      "Doug Galyean",
-      "Keaton Davis",
-      "Davian Guajardo",
-      "Jason Herchek",
-      "Joven Longee",
-      "Rashawn Hamilton",
-      "Louis Pryce",
-      "Paula Moreno-Gomez",
-      "Brooklyn Araujo",
-      "Giovanni Gutierrez",
-      "Dentton Hudspeth",
-      "Mike Mena",
-      "Alex  Pena"
-    ],
-    "email": "giacomazzij@wbu.edu",
-    "phone": "806-291-3801",
-    "athleticsUrl": "https://wbuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "na-167",
-    "school": "Southwestern Christian",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "OK",
-    "headCoach": "Dwayne Kim",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://swcuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "na-168",
-    "school": "Central Baptist",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "AR",
-    "headCoach": "Kenny King",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://cbcmustangs.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-169",
-    "school": "Baker",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Troy Diaz",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://bakercats.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-170",
-    "school": "Benedictine (KS)",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Zachary Peterson",
-    "staff": [
-      {
-        "name": "Ryan Moody",
-        "role": "913.360.7561",
-        "email": "rmoody@benedictine.edu"
-      },
-      {
-        "name": "John Peer",
-        "role": "913.360.7379",
-        "email": "jpeer@benedictine.edu"
-      },
-      {
-        "name": "Catherine Ruhland",
-        "role": "913.360.7626",
-        "email": "cruhland@benedictine.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "rmoody@benedictine.edu",
-    "athleticsUrl": "https://ravenathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-171",
-    "school": "Evangel",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "MO",
-    "headCoach": "Eddie Morales",
-    "staff": [
-      {
-        "name": "Chuck Hepola",
-        "role": "Director of Athletics / Head Football Coach",
-        "email": "hepolac@evangel.edu"
-      },
-      {
-        "name": "Brandon Staley",
-        "role": "Chief of Staff for Athletics / Assistant Athletic Director / Director of XC Ops / Head T/F Coach",
-        "email": "staleyb@evangel.edu"
-      },
-      {
-        "name": "Issac Granado",
-        "role": "Sports Information Director",
-        "email": "granadoi@evangel.edu"
-      },
-      {
-        "name": "Piper Wright",
-        "role": "Athletic Compliance Coordinator",
-        "email": "wrightp@evangel.edu"
-      },
-      {
-        "name": "Kaden Hass",
-        "role": "Digital Media and Technology Manager",
-        "email": "hassk@evangel.edu"
-      },
-      {
-        "name": "Joshua Bell",
-        "role": "LAT, Manager of Mercy Sports Medicine",
-        "email": "bellj@evangel.edu"
-      },
-      {
-        "name": "Steve Jones",
-        "role": "Associate Head Coach / Pitching Coach",
-        "email": "jonesst@evangel.edu"
-      },
-      {
-        "name": "Michael Thorne",
-        "role": "Lead Assistant Coach",
-        "email": "thornem@evangel.edu"
-      },
-      {
-        "name": "Sergio Gutierrez",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Brad Longley",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Stan Jacocks",
-        "role": "Assistant Coach",
-        "email": "jacockss@evangel.edu"
-      },
-      {
-        "name": "Micah Moak",
-        "role": "Manager",
-        "email": ""
-      },
-      {
-        "name": "Ryne Strickland",
-        "role": "Offensive Coordinator / QB Coach",
-        "email": "stricklandr@evangel.edu"
-      },
-      {
-        "name": "Taylor Higgins",
-        "role": "Wide Receivers Coach / Ministry Coordinator",
-        "email": "higginst@evangel.edu"
-      },
-      {
-        "name": "Jonathan Gonzalez",
-        "role": "Linebackers Coach / Video Coordinator",
-        "email": "gonzalezjo@evangel.edu"
-      },
-      {
-        "name": "Phil Pierce",
-        "role": "Volunteer Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Hannah Woodcock",
-        "role": "Assistant Coach / Director of Basketball Ops",
-        "email": "woodcockh@evangel.edu"
-      },
-      {
-        "name": "Joanna Scott",
-        "role": "Assistant Coach",
-        "email": "scottjo@evangel.edu"
-      },
-      {
-        "name": "Sony Mitchell",
-        "role": "Assistant Coach",
-        "email": "mitchells@evangel.edu"
-      },
-      {
-        "name": "Jamie Halbrook",
-        "role": "Recruiting Coordinator",
-        "email": "halbrookj@evangel.edu",
-        "phone": "417-777-1500"
-      },
-      {
-        "name": "Rob Brice",
-        "role": "Assistant Coach, Hitting",
-        "email": "bricer@evangel.edu"
-      },
-      {
-        "name": "Justin Hale",
-        "role": "Assistant Coach, Recruiting & Catchers/Hitting",
-        "email": "halej@evangel.edu"
-      },
-      {
-        "name": "Cayleigh Berry",
-        "role": "Assistant Coach, Outfield",
-        "email": "berryc@evangel.edu"
-      },
-      {
-        "name": "Brooke Arnold",
-        "role": "Assistant Coach, Recruiting",
-        "email": "arnoldb@evangel.edu"
-      },
-      {
-        "name": "Megan Stone",
-        "role": "Assistant Coach, Infield",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Brandon Staley",
-      "Steve Jones",
-      "Michael Thorne",
-      "Sergio Gutierrez",
-      "Brad Longley",
-      "Stan Jacocks",
-      "Phil Pierce",
-      "Hannah Woodcock",
-      "Joanna Scott",
-      "Sony Mitchell",
-      "Rob Brice",
-      "Justin Hale",
-      "Cayleigh Berry",
-      "Brooke Arnold",
-      "Megan Stone"
-    ],
-    "email": "hepolac@evangel.edu",
-    "phone": "417-777-1500",
-    "athleticsUrl": "https://evangelathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-172",
-    "school": "Graceland",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "IA",
-    "headCoach": "Nicholas Rodriguez",
-    "staff": [
-      {
-        "name": "Matt Colston",
-        "role": "Assistant Coach",
-        "email": "colston1@graceland.edu",
-        "phone": "641-784-5024"
-      }
-    ],
-    "assistants": [
-      "Matt Colston"
-    ],
-    "email": "colston1@graceland.edu",
-    "phone": "641-784-5024",
-    "athleticsUrl": "https://gujackets.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-173",
-    "school": "Avila",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "MO",
-    "headCoach": "Stephen Green",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://avilaathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-174",
-    "school": "Concordia (NE)",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "NE",
-    "headCoach": "Travis Cruz",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://cune.edu",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-175",
-    "school": "Dakota Wesleyan",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "SD",
-    "headCoach": "Jason Martin",
-    "staff": [
-      {
-        "name": "David LaBella",
-        "role": "Graduate Assistant",
-        "email": "david.labella.26@dwu.edu"
-      }
-    ],
-    "assistants": [
-      "David LaBella"
-    ],
-    "email": "david.labella.26@dwu.edu",
-    "athleticsUrl": "https://dwuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-176",
-    "school": "Doane",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "NE",
-    "headCoach": "Trevor Murphy",
-    "staff": [
-      {
-        "name": "Dalton Coleman",
-        "role": "Assistant Coach",
-        "email": "dalton.coleman@doane.edu",
-        "phone": "402-826-8532"
-      },
-      {
-        "name": "Charlie Chappetto",
-        "role": "Graduate Assistant",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Dalton Coleman",
-      "Charlie Chappetto"
-    ],
-    "email": "dalton.coleman@doane.edu",
-    "phone": "402-826-8532",
-    "athleticsUrl": "https://doaneathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-177",
-    "school": "Hastings",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "NE",
-    "headCoach": "Dwayne Long",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://hastingsathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-178",
-    "school": "Mount Marty",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "SD",
-    "headCoach": "Malcolm Mendoza",
-    "staff": [
-      {
-        "name": "Andy Bernatow",
-        "role": "Athletic Director",
-        "email": "abernatow@mountmarty.edu",
-        "phone": "605-668-1601"
-      },
-      {
-        "name": "Jason Nelson",
-        "role": "Assistant Athletic Director",
-        "email": "jason.nelson@mountmarty.edu",
-        "phone": "605-668-1397"
-      },
-      {
-        "name": "Derrik Nelson",
-        "role": "Sports Information | Assistant Coach",
-        "email": "derrik.nelson@mountmarty.edu",
-        "phone": "605-660-4485"
-      },
-      {
-        "name": "Josh Lewis",
-        "role": "Offensive Coordinator",
-        "email": "josh.lewis@mountmarty.edu",
-        "phone": "316-680-9565"
-      },
-      {
-        "name": "Dylan Heck",
-        "role": "Fieldhouse Coordinator (Co-DC/ Defensive Backs)",
-        "email": ""
-      },
-      {
-        "name": "Bob  Ludahl",
-        "role": "Assistant Coach/Recruiting Coordinator",
-        "email": "robert.ludahl@mountmarty.edu",
-        "phone": "360-316-1087"
-      },
-      {
-        "name": "JD Huberty",
-        "role": "Assistant Coach",
-        "email": "coachhuberty@gmail.com",
-        "phone": "763-954-1443"
-      },
-      {
-        "name": "Marty Gross",
-        "role": "Associate Men's Head Coach",
-        "email": ""
-      },
-      {
-        "name": "Alec Laraby",
-        "role": "Assistant Coach",
-        "email": ""
-      },
-      {
-        "name": "Alicia  Lopez",
-        "role": "Assistant Coach",
-        "email": "alicia.lopez@mountmarty.edu"
-      },
-      {
-        "name": "Kyle McLean",
-        "role": "Assistant Coach",
-        "email": "kyle.mclean@mountmarty.edu",
-        "phone": "605-668-1492"
-      },
-      {
-        "name": "Nicole  Flynn",
-        "role": "Assistant Coach (Throws)",
-        "email": "nicole.flynn@mountmarty.edu"
-      }
-    ],
-    "assistants": [
-      "Jason Nelson",
-      "Derrik Nelson",
-      "Bob  Ludahl",
-      "JD Huberty",
-      "Marty Gross",
-      "Alec Laraby",
-      "Alicia  Lopez",
-      "Kyle McLean",
-      "Nicole  Flynn"
-    ],
-    "email": "abernatow@mountmarty.edu",
-    "phone": "605-668-1601",
-    "athleticsUrl": "https://mountmartyathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-179",
-    "school": "Jamestown",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "ND",
-    "headCoach": "Cody Young",
-    "staff": [
-      {
-        "name": "Casey Bruggeman",
-        "role": "701-252-3467 | ext. 5443",
-        "email": "casey.bruggeman@uj.edu"
-      },
-      {
-        "name": "Tath Dak",
-        "role": "701-252-3467 | ext. 4307",
-        "email": "tathloch.dak@uj.edu"
-      },
-      {
-        "name": "Nate Symens",
-        "role": "Staff",
-        "email": "nathan.symens@uj.edu"
-      },
-      {
-        "name": "Ryder Weischedel",
-        "role": "701-252-3467 | Ext. 5404",
-        "email": "ryder.weischedel@uj.edu"
-      },
-      {
-        "name": "Nolan Love",
-        "role": "Staff",
-        "email": "nolan.love@uj.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "casey.bruggeman@uj.edu",
-    "athleticsUrl": "https://jimmiepride.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-180",
-    "school": "Aquinas",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Vince Howard",
-    "staff": [
-      {
-        "name": "Ryan Bertoia",
-        "role": "(616) 632-2478",
-        "email": "rmb004@aquinas.edu"
-      },
-      {
-        "name": "Joel Ledvina",
-        "role": "Staff",
-        "email": "ledvinaj@aquinas.edu"
-      },
-      {
-        "name": "Carl Gibbons",
-        "role": "Staff",
-        "email": "gibbonsc@aquinas.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "rmb004@aquinas.edu",
-    "athleticsUrl": "https://aqsaints.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-181",
-    "school": "Madonna",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Mason Peterson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://madonnaathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-182",
-    "school": "Siena Heights",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "MI",
-    "headCoach": "Marcus Lewis",
-    "staff": [
-      {
-        "name": "Paul Kindervater",
-        "role": "Assistant Coach",
-        "email": "pkinderv@sienaheights.edu",
-        "phone": "517-264-7873"
-      },
-      {
-        "name": "Greg Dutton",
-        "role": "Assistant Coach",
-        "email": ""
-      }
-    ],
-    "assistants": [
-      "Paul Kindervater",
-      "Greg Dutton"
-    ],
-    "email": "pkinderv@sienaheights.edu",
-    "phone": "517-264-7873",
-    "athleticsUrl": "https://shusaints.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-183",
-    "school": "Indiana Tech",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "IN",
-    "headCoach": "Tanner Sanders",
-    "staff": [
-      {
-        "name": "Ted Albert",
-        "role": "260-267-7176",
-        "email": "tcalbert@indianatech.edu"
-      },
-      {
-        "name": "Javante Wilson",
-        "role": "Staff",
-        "email": "jjwilson-young@indianatech.edu"
-      },
-      {
-        "name": "Rich  Riles, MS, ATC, LAT",
-        "role": "260-422-5561 x2322",
-        "email": "rlriles@indianatech.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "tcalbert@indianatech.edu",
-    "athleticsUrl": "https://indianatechwarriors.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-184",
-    "school": "Friends (KS)",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Timothy Jackson",
-    "staff": [
-      {
-        "name": "Nick Jones",
-        "role": "316-295-5932",
-        "email": "nicholas_jones@friends.edu"
-      },
-      {
-        "name": "Chris Tyler",
-        "role": "Staff",
-        "email": "chris_tyler@student.friends.edu"
-      },
-      {
-        "name": "Quintin Brown",
-        "role": "Staff",
-        "email": "quintin_brown@student.friends.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "nicholas_jones@friends.edu",
-    "athleticsUrl": "https://friendsathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-185",
-    "school": "Kansas Wesleyan",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Hayden Sanchez",
-    "staff": [
-      {
-        "name": "Jordan Murdock",
-        "role": "785.833.4408",
-        "email": "jordan.murdock@kwu.edu"
-      },
-      {
-        "name": "Brayden White",
-        "role": "785.833.4630",
-        "email": "brayden.white@kwu.edu"
-      },
-      {
-        "name": "Ethan Holloway",
-        "role": "785.833.4408",
-        "email": "ethan.holloway@kwu.edu"
-      },
-      {
-        "name": "Neriya Tor",
-        "role": "785.833.4408",
-        "email": "neriya.tor@kwu.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jordan.murdock@kwu.edu",
-    "athleticsUrl": "https://kwucoyotes.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-186",
-    "school": "Ottawa (KS)",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Omar Nguyen",
-    "staff": [
-      {
-        "name": "Jamie Batish",
-        "role": "1-785-248-2607",
-        "email": "jamie.batish@ottawa.edu"
-      },
-      {
-        "name": "Hunter Lewis",
-        "role": "Staff",
-        "email": "hunter.lewis@ottawa.edu"
-      },
-      {
-        "name": "Bruce Marshall",
-        "role": "Staff",
-        "email": "bruce.marshall@ottawa.edu"
-      },
-      {
-        "name": "Jacob Lehman",
-        "role": "Staff",
-        "email": "jacob.lehman@ottawa.edu"
-      },
-      {
-        "name": "Andrew Hunter",
-        "role": "Staff",
-        "email": "andrew.hunter@student.ottawa.edu"
-      },
-      {
-        "name": "Payton  Kaiser",
-        "role": "Staff",
-        "email": "payton.kaiser@ottawa.edu"
-      },
-      {
-        "name": "Andrew  Piper",
-        "role": "Staff",
-        "email": "andrew.piper@ottawa.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jamie.batish@ottawa.edu",
-    "athleticsUrl": "https://ottawabraves.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-187",
-    "school": "Sterling",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Travis Sanchez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://sterlingathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-188",
-    "school": "Tabor",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "KS",
-    "headCoach": "Christopher Carter",
-    "staff": [
-      {
-        "name": "Ext. 1606\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\tExt. 1606",
-        "role": "Sports Information Director",
-        "email": "nathan.howard@tabor.edu"
-      },
-      {
-        "name": "Ext. 1306\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\tExt. 1306",
-        "role": "Director of Athletic Training",
-        "email": "jimm@tabor.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "nathan.howard@tabor.edu",
-    "athleticsUrl": "https://taborbluejays.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-189",
-    "school": "Belhaven",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "MS",
-    "headCoach": "Reggie Cruz",
-    "staff": [
-      {
-        "name": "Boomer Roberts",
-        "role": "601.965.7052",
-        "email": "broberts@belhaven.edu"
-      },
-      {
-        "name": "Jonathan Comer",
-        "role": "601.968.5936",
-        "email": "jcomer@belhaven.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "broberts@belhaven.edu",
-    "athleticsUrl": "https://blazers.belhaven.edu",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-190",
-    "school": "Faulkner",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "AL",
-    "headCoach": "Eddie Jimenez",
-    "staff": [
-      {
-        "name": "Scott Sanderson",
-        "role": "334-386-7159",
-        "email": "ssanderson@faulkner.edu"
-      },
-      {
-        "name": "Grant Sanderson",
-        "role": "Staff",
-        "email": "gsanderson@faulkner.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "ssanderson@faulkner.edu",
-    "athleticsUrl": "https://faulknereagles.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-191",
-    "school": "Life",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "GA",
-    "headCoach": "Jacob Jackson",
-    "staff": [
-      {
-        "name": "Kevin Easley",
-        "role": "770-426 2616 ext. 1489",
-        "email": "kevin.easley@life.edu"
-      },
-      {
-        "name": "Vency  Haynes",
-        "role": "(770) 426- 2770",
-        "email": "vency.haynes@life.edu"
-      },
-      {
-        "name": "Tommy Stucky",
-        "role": "770-426-2727",
-        "email": "tommy.stucky@life.edu"
-      },
-      {
-        "name": "Cathy Tillery",
-        "role": "Staff",
-        "email": "catherine.tillery-lo@life.edu"
-      },
-      {
-        "name": "Davis Barlow",
-        "role": "770-426-2833",
-        "email": "hugh.barlow@life.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "kevin.easley@life.edu",
-    "athleticsUrl": "https://liferunningeagles.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-192",
-    "school": "Mobile",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "AL",
-    "headCoach": "Kyle Nelson",
-    "staff": [
-      {
-        "name": "Glynn Poindexter",
-        "role": "Staff",
-        "email": "gpoindexter@umobile.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "gpoindexter@umobile.edu",
-    "athleticsUrl": "https://umobilerams.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-193",
-    "school": "Talladega",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "AL",
-    "headCoach": "Mason Bailey",
-    "staff": [
-      {
-        "name": "Jameus Hartsfield",
-        "role": "Staff",
-        "email": "jhartsfield@talladega.edu"
-      },
-      {
-        "name": "Patrick  Scipio",
-        "role": "Staff",
-        "email": "pscipio@talladega.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "jhartsfield@talladega.edu",
-    "athleticsUrl": "https://talladegatornadoes.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-194",
-    "school": "William Carey",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "MS",
-    "headCoach": "Curtis Ramos",
-    "staff": [
-      {
-        "name": "Phillip (PJ) McCray",
-        "role": "601-318-6632",
-        "email": "pmccray@wmcarey.edu"
-      },
-      {
-        "name": "Eric Burt",
-        "role": "601-318-6510",
-        "email": "eburt@wmcarey.edu"
-      },
-      {
-        "name": "Willie Moody",
-        "role": "601-318-6510",
-        "email": "wcmoody@wmcarey.edu"
-      }
-    ],
-    "assistants": [],
-    "email": "pmccray@wmcarey.edu",
-    "athleticsUrl": "https://careyathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
-    "region": "Southeast"
   },
   {
     "id": "jc-1",
@@ -57446,7 +46629,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -57514,7 +46697,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -57621,7 +46804,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -57668,7 +46851,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -57715,7 +46898,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -57825,7 +47008,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -57876,7 +47059,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -57994,7 +47177,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -58089,7 +47272,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -58116,7 +47299,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -58309,7 +47492,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -58848,34 +48031,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "jc-38",
-    "school": "Barton",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 5",
-    "state": "KS",
-    "headCoach": "Malcolm Jackson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://www.bartonsports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -59046,7 +48202,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -59271,7 +48427,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -59416,7 +48572,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -59443,7 +48599,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -59513,7 +48669,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -59548,7 +48704,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -59588,7 +48744,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -59648,7 +48804,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -59729,7 +48885,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -59854,7 +49010,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "West"
   },
   {
@@ -59908,7 +49064,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -60196,7 +49352,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -60239,7 +49395,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -60355,7 +49511,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -60392,7 +49548,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -60479,42 +49635,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
-    "region": "Southwest"
-  },
-  {
-    "id": "jc-88",
-    "school": "Midland",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 14",
-    "state": "TX",
-    "headCoach": "Omar Clark",
-    "staff": [
-      {
-        "name": "Caleb Viers",
-        "role": "Assistant Coach",
-        "email": "viers@midlandu.edu"
-      }
-    ],
-    "assistants": [
-      "Caleb Viers"
-    ],
-    "email": "viers@midlandu.edu",
-    "athleticsUrl": "https://midlandathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -60585,7 +49706,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -60622,7 +49743,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
@@ -60659,7 +49780,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "",
+    "notes": "⚠️ Needs manual email verification",
     "region": "Southwest"
   },
   {
