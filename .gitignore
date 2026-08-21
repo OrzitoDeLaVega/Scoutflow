@@ -2,3 +2,12 @@ node_modules
 dist
 .vite
 *.local
+
+# scraped data (contains personal contact info) + local tooling
+/data
+/npm-install
+/athpages*.ps1
+/ddgsearch.ps1
+/findlinks.ps1
+/queries.txt
+/sites.txt
