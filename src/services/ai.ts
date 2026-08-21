@@ -1,4 +1,4 @@
-import type { Coach } from "../types";
+import type { Coach, PlayerProfile } from "../types";
 import { getPlayer } from "../lib/storage";
 
 export interface OllamaConfig {
@@ -38,8 +38,8 @@ export async function generateEmail(
   const config = getOllamaConfig();
   const player = getPlayer();
 
-  const staffNames = coach.staff.map(s => `${s.name} (${s.role})`).join(", ");
-  const positions = coach.positionsNeeded.join(", ");
+  const staffNames = (coach.staff || []).map(s => `${s.name} (${s.role})`).join(", ");
+  const positions = (coach.positionsNeeded || []).join(", ");
 
   const prompt = `You are a basketball recruiting assistant. Generate a personalized recruitment email.
 
@@ -125,6 +125,75 @@ Return ONLY a JSON object with this exact format:
   }
 }
 
+export interface DraftEmailInput {
+  playerProfile?: PlayerProfile;
+  coachInfo?: { school?: string; conference?: string; division?: string };
+  customPrompt?: string;
+}
+
+export async function generateDraftEmail(
+  input: DraftEmailInput
+): Promise<{ subject: string; body: string }> {
+  const config = getOllamaConfig();
+  const player = input.playerProfile || getPlayer();
+  const ci = input.coachInfo || {};
+
+  const prompt = `You are a basketball recruiting assistant. Write a cold outreach email from a player to a college coach.
+
+PLAYER PROFILE:
+- Name: ${player.name}
+- Position: ${player.position}
+- Height: ${player.height} (${player.heightCm})
+- Weight: ${player.weight} (${player.weightKg})
+- GPA: ${player.gpa}
+- Stats: ${player.stats}
+- Current Team: ${player.currentTeam}
+- Nationality: ${player.nationality}
+- Graduation Class: ${player.graduationClass}
+- Highlight Film: ${player.highlightUrl}
+- Full Game Film: ${player.fullFilmUrl}
+
+TARGET PROGRAM:
+- School: ${ci.school || "the program"}
+${ci.conference ? `- Conference: ${ci.conference}` : ""}
+${ci.division ? `- Division: ${ci.division}` : ""}
+${input.customPrompt ? `\nADDITIONAL INSTRUCTIONS:\n${input.customPrompt}\n` : ""}
+Write 150-250 words, confident but respectful, mention film links.
+
+Return ONLY a JSON object with this exact format:
+{"subject": "your subject line here", "body": "your email body here"}`;
+
+  let res: Response;
+  try {
+    res = await fetch(`${config.baseUrl}/api/generate`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: config.model,
+        prompt,
+        stream: false,
+        format: "json",
+        options: { temperature: 0.7, top_p: 0.9, num_predict: 1024 },
+      }),
+    });
+  } catch (e) {
+    throw new Error("Cannot reach Ollama at " + config.baseUrl + " — is it running?");
+  }
+
+  if (!res.ok) throw new Error(`Ollama returned ${res.status}`);
+
+  const data = await res.json();
+  const response = data.response || "";
+
+  try {
+    const parsed = JSON.parse(response);
+    if (!parsed.subject && !parsed.body) throw new Error("empty");
+    return { subject: parsed.subject || "", body: parsed.body || "" };
+  } catch {
+    return { subject: "", body: response };
+  }
+}
+
 export async function* generateEmailStream(
   coach: Coach,
   tone: "professional" | "friendly" | "direct" = "professional"
@@ -132,8 +201,8 @@ export async function* generateEmailStream(
   const config = getOllamaConfig();
   const player = getPlayer();
 
-  const staffNames = coach.staff.map(s => `${s.name} (${s.role})`).join(", ");
-  const positions = coach.positionsNeeded.join(", ");
+  const staffNames = (coach.staff || []).map(s => `${s.name} (${s.role})`).join(", ");
+  const positions = (coach.positionsNeeded || []).join(", ");
 
   const prompt = `You are a basketball recruiting assistant. Generate a personalized recruitment email.
 

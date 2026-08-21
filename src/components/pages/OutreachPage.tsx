@@ -75,8 +75,8 @@ export default function OutreachPage() {
     }
     setAiGenerating(true);
     try {
-      const { generateEmail } = await import("../../services/ai");
-      const result = await generateEmail({
+      const { generateDraftEmail } = await import("../../services/ai");
+      const result = await generateDraftEmail({
         playerProfile: getPlayer(),
         coachInfo: { school: previewCoach.school, conference: previewCoach.conference, division: previewCoach.division },
         customPrompt: aiPrompt || undefined,
