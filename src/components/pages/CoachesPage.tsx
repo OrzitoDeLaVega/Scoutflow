@@ -45,6 +45,7 @@ function CoachesPage({ onSendEmail, onStageChange, coaches: propCoaches }: { onS
   const [stateFilter, setStateFilter] = useState("All");
   const [posFilter, setPosFilter] = useState("All");
   const [schFilter, setSchFilter] = useState("All");
+  const [researchFilter, setResearchFilter] = useState("All");
   const [selected, setSelected] = useState<Coach | null>(null);
   const [showFilters, setShowFilters] = useState(false);
   const [showAddModal, setShowAddModal] = useState(false);
@@ -55,6 +56,10 @@ function CoachesPage({ onSendEmail, onStageChange, coaches: propCoaches }: { onS
   const states = ["All", ...Array.from(new Set(propCoaches.map(c => c.state))).sort()];
   const positions = ["All", "PG", "SG", "SF", "PF", "C"];
   const scholarships = ["All", "Full", "Partial", "Academic", "None"];
+  const researchOpts = ["All", "Has Emails", "Needs Manual Research"];
+
+  const hasEmail = (c: Coach) => c.staff.some(s => s.email) || !!c.email;
+  const needsManual = (c: Coach) => c.notes.includes("Needs manual");
 
   const filtered = coaches.filter(c => {
     const q = search.toLowerCase();
@@ -63,7 +68,8 @@ function CoachesPage({ onSendEmail, onStageChange, coaches: propCoaches }: { onS
       (divFilter === "All" || c.division === divFilter) &&
       (stateFilter === "All" || c.state === stateFilter) &&
       (posFilter === "All" || c.positionsNeeded.includes(posFilter)) &&
-      (schFilter === "All" || c.scholarshipLevel === schFilter)
+      (schFilter === "All" || c.scholarshipLevel === schFilter) &&
+      (researchFilter === "All" || (researchFilter === "Has Emails" ? hasEmail(c) : !hasEmail(c) && needsManual(c)))
     );
   });
 
@@ -72,7 +78,7 @@ function CoachesPage({ onSendEmail, onStageChange, coaches: propCoaches }: { onS
     setCoaches(prev => prev.map(c => c.id === id ? { ...c, favorited: !c.favorited } : c));
   };
 
-  const activeFilters = [divFilter, stateFilter, posFilter, schFilter].filter(f => f !== "All").length;
+  const activeFilters = [divFilter, stateFilter, posFilter, schFilter, researchFilter].filter(f => f !== "All").length;
 
   const handleAddProgram = (newCoach: Coach) => {
     setCoaches(prev => [newCoach, ...prev]);
@@ -181,6 +187,7 @@ function CoachesPage({ onSendEmail, onStageChange, coaches: propCoaches }: { onS
                 { label: "State", opts: states, val: stateFilter, set: setStateFilter },
                 { label: "Position Needed", opts: positions, val: posFilter, set: setPosFilter },
                 { label: "Scholarship", opts: scholarships, val: schFilter, set: setSchFilter },
+                { label: "Research", opts: researchOpts, val: researchFilter, set: setResearchFilter },
               ].map(({ label, opts, val, set }) => (
                 <div key={label} className="flex items-center gap-1.5">
                   <span className="text-[10px] text-white/30">{label}:</span>
@@ -191,7 +198,7 @@ function CoachesPage({ onSendEmail, onStageChange, coaches: propCoaches }: { onS
                 </div>
               ))}
               {activeFilters > 0 && (
-                <Button variant="ghost" size="xs" onClick={() => { setDivFilter("All"); setStateFilter("All"); setPosFilter("All"); setSchFilter("All"); }}>
+                <Button variant="ghost" size="xs" onClick={() => { setDivFilter("All"); setStateFilter("All"); setPosFilter("All"); setSchFilter("All"); setResearchFilter("All"); }}>
                   <X size={10} /> Clear all
                 </Button>
               )}
@@ -229,7 +236,12 @@ function CoachesPage({ onSendEmail, onStageChange, coaches: propCoaches }: { onS
                     </div>
                   </td>
                   <td className="px-4 py-3">
-                    <Chip variant="ghost" size="xs">{c.division.replace("NCAA ", "").replace("NJCAA ", "JC ")}</Chip>
+                    <div className="flex items-center gap-1.5">
+                      <Chip variant="ghost" size="xs">{c.division.replace("NCAA ", "").replace("NJCAA ", "JC ")}</Chip>
+                      {!hasEmail(c) && needsManual(c) && (
+                        <span title="Needs manual research to find coach emails" className="w-1.5 h-1.5 rounded-full bg-amber-400 flex-shrink-0" />
+                      )}
+                    </div>
                   </td>
                   <td className="px-4 py-3 text-[12px] text-white/60">{c.headCoach}</td>
                   <td className="px-4 py-3">
@@ -281,6 +293,16 @@ function CoachesPage({ onSendEmail, onStageChange, coaches: propCoaches }: { onS
                   <Button variant="ghost" size="xs"><MoreHorizontal size={10} /></Button>
                 </div>
               </div>
+
+              {!hasEmail(selected) && needsManual(selected) && (
+                <div className="p-2.5 rounded-lg bg-amber-400/8 border border-amber-400/20">
+                  <div className="text-[11px] text-amber-300/90 leading-relaxed">
+                    ⚠️ No coach email found by automated scraping — the athletics site blocks bots. Visit{" "}
+                    <a href={selected.athleticsUrl} target="_blank" rel="noreferrer" className="underline hover:text-amber-200">{selected.athleticsUrl.replace(/^https?:\/\//, "")}</a>{" "}
+                    to find contacts manually.
+                  </div>
+                </div>
+              )}
 
               {/* Info grid */}
               <div className="grid grid-cols-2 gap-2">

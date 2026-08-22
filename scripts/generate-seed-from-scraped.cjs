@@ -60,7 +60,7 @@ function main() {
       scholarshipLevel: school.division === "NCAA D1" ? "Full" : "Partial",
       stage: "Not Contacted",
       favorited: false,
-      notes: school.needsManualReview ? "⚠️ Needs manual email verification" : "",
+      notes: school.needsManualReview && !contactEmail ? "⚠️ Needs manual email verification" : "",
       region: getRegion(school.state),
     };
   });

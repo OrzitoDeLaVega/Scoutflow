@@ -1,9 +1,9 @@
 import type { Coach } from "../types";
 
 // Auto-generated from scraped athletic directories
-// Total: 801 programs | NCAA D1: 336 | NCAA D2: 217 | NAIA: 145 | NJCAA D1: 103
-// With verified emails: 656 | Needs manual review: 56
-// Generated: 2026-08-21T23:55:07.602Z
+// Total: 779 programs | NCAA D1: 336 | NCAA D2: 214 | NAIA: 136 | NJCAA D1: 93
+// With verified emails: 656 | Needs manual review: 31
+// Generated: 2026-08-22T00:19:21.985Z
 
 export const SEED_COACHES: Coach[] = [
   {
@@ -9522,7 +9522,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -14081,7 +14081,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -33775,33 +33775,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Northeast"
   },
   {
-    "id": "d2-110",
-    "school": "Saint Rose",
-    "division": "NCAA D2",
-    "conference": "NE10",
-    "state": "NY",
-    "headCoach": "Jamal Chavez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gogoldenknights.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
-  },
-  {
     "id": "d2-111",
     "school": "Barton",
     "division": "NCAA D2",
@@ -38236,33 +38209,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "d2-179",
-    "school": "Saint Augustine's",
-    "division": "NCAA D2",
-    "conference": "CIAA",
-    "state": "NC",
-    "headCoach": "Anthony Baker",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://saintaugfalcons.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
     "id": "d2-180",
     "school": "Elizabeth City State",
     "division": "NCAA D2",
@@ -39394,33 +39340,6 @@ export const SEED_COACHES: Coach[] = [
     "favorited": false,
     "notes": "⚠️ Needs manual email verification",
     "region": "Other"
-  },
-  {
-    "id": "d2-293",
-    "school": "Nyack",
-    "division": "NCAA D2",
-    "conference": "East Coast",
-    "state": "NY",
-    "headCoach": "Travis Brooks",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://nyackathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Northeast"
   },
   {
     "id": "d2-294",
@@ -41281,33 +41200,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "na-19",
-    "school": "Antioch",
-    "division": "NAIA",
-    "conference": "GSAC",
-    "state": "CA",
-    "headCoach": "Wesley Harris",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://antiochathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "West"
-  },
-  {
     "id": "na-152",
     "school": "Eastern Oregon",
     "division": "NAIA",
@@ -43118,33 +43010,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-53",
-    "school": "Robert Morris (IL)",
-    "division": "NAIA",
-    "conference": "Chicagoland",
-    "state": "IL",
-    "headCoach": "Joel Walker",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://rmuathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -45373,33 +45238,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-100",
-    "school": "Presentation",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "SD",
-    "headCoach": "Tyrell Gomez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://presentationathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
     "id": "na-101",
     "school": "Viterbo",
     "division": "NAIA",
@@ -45438,33 +45276,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-102",
-    "school": "Cardinal Stritch",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "WI",
-    "headCoach": "Edward Hill",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://cardinalstritchathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -45623,33 +45434,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-107",
-    "school": "Lambuth",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "TN",
-    "headCoach": "Vince Gutierrez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://lambuthathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -47376,60 +47160,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Midwest"
   },
   {
-    "id": "na-139",
-    "school": "Lindenwood-Belleville",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "IL",
-    "headCoach": "Wade Lopez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://lbullevilleathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Midwest"
-  },
-  {
-    "id": "na-140",
-    "school": "Virginia Intermont",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "VA",
-    "headCoach": "James Morris",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://viathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
     "id": "na-141",
     "school": "Bluefield State",
     "division": "NAIA",
@@ -47583,33 +47313,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "na-145",
-    "school": "Ohio Valley",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "WV",
-    "headCoach": "Wesley Lee",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://ohiovalleysports.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
     "id": "na-146",
     "school": "Salem",
     "division": "NAIA",
@@ -47640,33 +47343,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "na-147",
-    "school": "St. Catharine",
-    "division": "NAIA",
-    "conference": "Independent",
-    "state": "KY",
-    "headCoach": "Vince Torres",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://goscpatriots.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -48333,33 +48009,6 @@ export const SEED_COACHES: Coach[] = [
     "assistants": [],
     "email": "",
     "athleticsUrl": "https://gonavigators.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southwest"
-  },
-  {
-    "id": "jc-16",
-    "school": "Tarrant County",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 3",
-    "state": "TX",
-    "headCoach": "Bryce Cook",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://tarrantcountyathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -49411,7 +49060,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -50160,33 +49809,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "jc-64",
-    "school": "Valencia",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 8",
-    "state": "FL",
-    "headCoach": "Mark Cruz",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://valenciaathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
     "id": "jc-65",
     "school": "Central Wyoming",
     "division": "NJCAA D1",
@@ -50410,60 +50032,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "West"
   },
   {
-    "id": "jc-72",
-    "school": "Asheville-Buncombe Technical",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 10",
-    "state": "NC",
-    "headCoach": "Kenny Howard",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://abtechathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "jc-73",
-    "school": "Central Piedmont",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 10",
-    "state": "NC",
-    "headCoach": "Gary Mitchell",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://centralpiedmontathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
     "id": "jc-74",
     "school": "Guilford Technical",
     "division": "NJCAA D1",
@@ -50515,33 +50083,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "jc-76",
-    "school": "Martin",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 10",
-    "state": "NC",
-    "headCoach": "David Price",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://martinathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {
@@ -50673,33 +50214,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Midwest"
-  },
-  {
-    "id": "jc-80",
-    "school": "Ivy Tech",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 12",
-    "state": "IN",
-    "headCoach": "Damon Moore",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://ivytechathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
     "region": "Midwest"
   },
   {
@@ -51101,87 +50615,6 @@ export const SEED_COACHES: Coach[] = [
     "region": "Southeast"
   },
   {
-    "id": "jc-94",
-    "school": "Augusta Tech",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 17",
-    "state": "GA",
-    "headCoach": "Larry Thompson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://augustatechathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "jc-95",
-    "school": "Chattahoochee Tech",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 17",
-    "state": "GA",
-    "headCoach": "Timothy Ramirez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://chattahoocheetechathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
-    "id": "jc-96",
-    "school": "Columbus Tech",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 17",
-    "state": "GA",
-    "headCoach": "Christopher Nelson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://columbustechathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
-    "region": "Southeast"
-  },
-  {
     "id": "jc-97",
     "school": "Georgia Highlands",
     "division": "NJCAA D1",
@@ -51206,33 +50639,6 @@ export const SEED_COACHES: Coach[] = [
     "stage": "Not Contacted",
     "favorited": false,
     "notes": "",
-    "region": "Southeast"
-  },
-  {
-    "id": "jc-98",
-    "school": "Lanier Tech",
-    "division": "NJCAA D1",
-    "conference": "NJCAA Region 17",
-    "state": "GA",
-    "headCoach": "Eddie Hughes",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://laniertechathletics.com",
-    "rosterSize": 15,
-    "internationalPlayers": 0,
-    "graduatingSeniors": 4,
-    "positionsNeeded": [
-      "PG",
-      "SG",
-      "SF",
-      "PF",
-      "C"
-    ],
-    "scholarshipLevel": "Partial",
-    "stage": "Not Contacted",
-    "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
     "region": "Southeast"
   },
   {

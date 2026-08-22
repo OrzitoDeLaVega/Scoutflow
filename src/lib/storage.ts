@@ -5,7 +5,7 @@ import { dbQuery, dbExec, dbRun } from "./db";
 let SEED_COACHES: Coach[] = [];
 
 // Bump to force existing browsers to re-seed from the updated scraped data
-const DATA_VERSION = "scraped-2026-08-22-v1";
+const DATA_VERSION = "scraped-2026-08-22-v2";
 const DATA_VERSION_KEY = "sf_data_version";
 
 export function storageKey(base: string): string {
