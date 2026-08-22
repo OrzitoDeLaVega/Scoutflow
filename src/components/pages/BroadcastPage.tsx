@@ -57,8 +57,17 @@ export default function BroadcastPage({ coaches, onEmailSent }: { coaches: Coach
     let variation = cycle * targets.length;
     let sentCount = 0;
     let failedCount = 0;
+    // Anti-ban pacing: shortest safe cadence; grows automatically if Gmail signals rate pressure.
+    let interDelayMs = 1500;
+    const jitter = () => interDelayMs + Math.floor(Math.random() * 800);
+    const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
+    let consecutive = 0;
     for (let i = 0; i < capped.length; i++) {
       if (abortRef.current) break;
+      if (i > 0) {
+        await sleep(jitter());
+        if (++consecutive % 25 === 0) await sleep(10000);
+      }
       const coach = capped[i];
       const allEmails = getStaffEmails(coach);
       if (!allEmails) continue;
@@ -95,7 +104,8 @@ export default function BroadcastPage({ coaches, onEmailSent }: { coaches: Coach
         .replace(/\{\{Division\}\}/g, coach.division);
       if (variation > 1) body = `${intro}\n\n${body}`;
       const html = body.replace(/\n/g, "<br>");
-      const { success } = await sendEmail(allEmails, subject, html);
+      const { success, rateLimited } = await sendEmail(allEmails, subject, html);
+      if (rateLimited) interDelayMs = Math.min(interDelayMs * 2, 60000);
       if (success) {
         sentCount++;
         onEmailSent?.(coach.id, subject);
@@ -159,7 +169,7 @@ export default function BroadcastPage({ coaches, onEmailSent }: { coaches: Coach
         <div className="flex items-center justify-between">
           <div>
             <h3 className="text-sm font-semibold text-white">Contact All Programs</h3>
-            <p className="text-xs text-white/40 mt-1">Sends immediately, back-to-back — no artificial delays. Hard stop at {DAILY_SEND_LIMIT}/day (Gmail free-tier ceiling) so your account never gets locked. Programs with "Replied" or "Committed" status are auto-excluded. Automatic 429 retry/backoff. Sent today: {getSentToday()}/{DAILY_SEND_LIMIT}.</p>
+            <p className="text-xs text-white/40 mt-1">Sends with minimal anti-ban pacing (~2s between emails, auto-slows if Gmail pushes back). Hard stop at {DAILY_SEND_LIMIT}/day (Gmail free-tier ceiling). Programs with "Replied" or "Committed" status are auto-excluded. Sent today: {getSentToday()}/{DAILY_SEND_LIMIT}.</p>
           </div>
           <div className="flex gap-2">
             {sending && <Button variant="outline" size="sm" onClick={cancel}><X size={12} /> Stop</Button>}

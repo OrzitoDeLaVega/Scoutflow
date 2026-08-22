@@ -29,7 +29,7 @@ function splitRecipients(to: string): string[] {
   return chunks;
 }
 
-export async function sendEmail(to: string, subject: string, html: string): Promise<{ success: boolean; error?: string }> {
+export async function sendEmail(to: string, subject: string, html: string): Promise<{ success: boolean; error?: string; rateLimited?: boolean }> {
   if (!to) return { success: false, error: "Recipient email address is empty — update the coach profile." };
   if (!subject) return { success: false, error: "Email subject is empty." };
   if (!html) return { success: false, error: "Email body is empty." };
@@ -38,6 +38,7 @@ export async function sendEmail(to: string, subject: string, html: string): Prom
 
   const chunks = splitRecipients(to);
   let lastError = "";
+  let sawRateLimit = false;
 
   for (const chunk of chunks) {
     let backoff = INITIAL_BACKOFF_MS;
@@ -51,6 +52,7 @@ export async function sendEmail(to: string, subject: string, html: string): Prom
         const data = await res.json();
 
         if (res.status === 429) {
+          sawRateLimit = true;
           const retryAfter = parseInt(res.headers.get("Retry-After") || "", 10);
           const waitMs = retryAfter ? retryAfter * 1000 : backoff;
           if (attempt < MAX_RETRIES) {
@@ -77,8 +79,8 @@ export async function sendEmail(to: string, subject: string, html: string): Prom
         lastError = "Network error — check your connection or the API endpoint.";
       }
     }
-    if (lastError) return { success: false, error: lastError };
+    if (lastError) return { success: false, error: lastError, rateLimited: sawRateLimit };
   }
 
-  return { success: true };
+  return { success: true, rateLimited: sawRateLimit };
 }
