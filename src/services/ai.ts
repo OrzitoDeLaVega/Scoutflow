@@ -81,8 +81,10 @@ Generate a subject line and email body. The email should:
 6. Be concise (200-300 words max)
 7. End with a professional signature
 
-Return ONLY a JSON object with this exact format:
-{"subject": "your subject line here", "body": "your email body here"}`;
+Return your answer in exactly this format:
+SUBJECT: <subject line on one line>
+BODY:
+<the complete email body>`;
 
   try {
     const res = await fetch(`${config.baseUrl}/api/generate`, {
@@ -92,11 +94,10 @@ Return ONLY a JSON object with this exact format:
         model: config.model,
         prompt,
         stream: false,
-        format: "json",
         options: {
           temperature: 0.7,
           top_p: 0.9,
-          num_predict: 1024,
+          num_predict: 2048,
         },
       }),
     });
@@ -106,23 +107,21 @@ Return ONLY a JSON object with this exact format:
     }
 
     const data = await res.json();
-    const response = data.response || "";
-
-    try {
-      const parsed = JSON.parse(response);
-      return { subject: parsed.subject || "", body: parsed.body || "" };
-    } catch {
-      const subjectMatch = response.match(/subject["\s:]+([^\n"]+)/i);
-      const bodyStart = response.indexOf("{");
-      const bodyEnd = response.lastIndexOf("}");
-      if (subjectMatch) {
-        return { subject: subjectMatch[1].trim(), body: response };
-      }
-      return { subject: "", body: response };
-    }
+    return parseSubjectBody(data.response || "");
   } catch (e) {
     return { subject: "", body: "", error: `Network error: ${(e as Error).message}` };
   }
+}
+
+/** Parse "SUBJECT: ...\nBODY:\n..." output; tolerant of markdown fences and missing markers. */
+function parseSubjectBody(text: string): { subject: string; body: string } {
+  const cleaned = text.replace(/```[a-z]*\n?/gi, "").trim();
+  const m = cleaned.match(/SUBJECT:\s*(.*?)\s*BODY:\s*([\s\S]+)/i);
+  if (m && m[2].trim().length > 40) {
+    return { subject: m[1].replace(/^["']|["']$/g, "").trim(), body: m[2].trim() };
+  }
+  // Fallback: treat entire output as body (subject left empty for manual entry)
+  return { subject: "", body: cleaned };
 }
 
 export interface DraftEmailInput {
@@ -160,8 +159,10 @@ ${ci.division ? `- Division: ${ci.division}` : ""}
 ${input.customPrompt ? `\nADDITIONAL INSTRUCTIONS:\n${input.customPrompt}\n` : ""}
 Write 150-250 words, confident but respectful, mention film links.
 
-Return ONLY a JSON object with this exact format:
-{"subject": "your subject line here", "body": "your email body here"}`;
+Return your answer in exactly this format:
+SUBJECT: <subject line on one line>
+BODY:
+<the complete email body>`;
 
   let res: Response;
   try {
@@ -172,8 +173,7 @@ Return ONLY a JSON object with this exact format:
         model: config.model,
         prompt,
         stream: false,
-        format: "json",
-        options: { temperature: 0.7, top_p: 0.9, num_predict: 1024 },
+        options: { temperature: 0.7, top_p: 0.9, num_predict: 2048 },
       }),
     });
   } catch (e) {
@@ -183,15 +183,11 @@ Return ONLY a JSON object with this exact format:
   if (!res.ok) throw new Error(`Ollama returned ${res.status}`);
 
   const data = await res.json();
-  const response = data.response || "";
-
-  try {
-    const parsed = JSON.parse(response);
-    if (!parsed.subject && !parsed.body) throw new Error("empty");
-    return { subject: parsed.subject || "", body: parsed.body || "" };
-  } catch {
-    return { subject: "", body: response };
+  const result = parseSubjectBody(data.response || "");
+  if (!result.body || result.body.length < 40) {
+    throw new Error("Ollama returned an incomplete draft — try again or use a larger model in Settings.");
   }
+  return result;
 }
 
 export async function* generateEmailStream(
