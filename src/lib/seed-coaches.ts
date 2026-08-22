@@ -2,8 +2,8 @@ import type { Coach } from "../types";
 
 // Auto-generated from scraped athletic directories
 // Total: 801 programs | NCAA D1: 336 | NCAA D2: 217 | NAIA: 145 | NJCAA D1: 103
-// With verified emails: 604 | Needs manual review: 181
-// Generated: 2026-08-21T13:46:02.774Z
+// With verified emails: 656 | Needs manual review: 56
+// Generated: 2026-08-21T23:55:07.602Z
 
 export const SEED_COACHES: Coach[] = [
   {
@@ -378,13 +378,56 @@ export const SEED_COACHES: Coach[] = [
         "name": "Brandon Wagner",
         "role": "Director - Ticket Operations (Men's Basketball, External Events)",
         "email": ""
+      },
+      {
+        "name": "Ryan Alpert",
+        "role": "Vice President / Director of Athletics",
+        "email": "athleticdirector@athletics.gatech.edu"
+      },
+      {
+        "name": "Dr. Jenna Jordan",
+        "role": "Vice President / Director of Athletics",
+        "email": "jenna.jordan@inta.gatech.edu"
+      },
+      {
+        "name": "Brent Jones",
+        "role": "Staff",
+        "email": "bjones@athletics.gatech.edu"
+      },
+      {
+        "name": "Joeleen Akin",
+        "role": "Executive Associate AD / SWA / Deputy Title IX Coordinator",
+        "email": "jakin@athletics.gatech.edu"
+      },
+      {
+        "name": "J.J. Cosh",
+        "role": "Executive Associate AD / SWA / Deputy Title IX Coordinator",
+        "email": "jcosh@athletics.gatech.edu"
+      },
+      {
+        "name": "Frank Hardymon",
+        "role": "Staff",
+        "email": "fhardymon@athletics.gatech.edu"
+      },
+      {
+        "name": "Reggie McIntyre",
+        "role": "Staff",
+        "email": "rmcintyre@athletics.gatech.edu"
+      },
+      {
+        "name": "Robby Poteat",
+        "role": "Executive Associate AD / Executive Director of Development (Athletics)",
+        "email": "rpoteat@athletics.gatech.edu"
       }
     ],
     "assistants": [
       "Kelly German",
-      "Liz Ryan"
+      "Liz Ryan",
+      "Joeleen Akin",
+      "J.J. Cosh",
+      "Robby Poteat"
     ],
-    "email": "",
+    "email": "athleticdirector@athletics.gatech.edu",
     "athleticsUrl": "https://ramblinwreck.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -601,6 +644,46 @@ export const SEED_COACHES: Coach[] = [
         "name": "Lonnette Hall",
         "role": "Director of Basketball and Recruiting Operations",
         "email": ""
+      },
+      {
+        "name": "",
+        "role": "Director of Athletics",
+        "email": "dgentile@miami.edu"
+      },
+      {
+        "name": "",
+        "role": "Deputy Director of Athletics / COO",
+        "email": "jennstrawley@miami.edu"
+      },
+      {
+        "name": "",
+        "role": "Deputy Director of Athletics / CFO",
+        "email": "jlayton@miami.edu"
+      },
+      {
+        "name": "",
+        "role": "Senior Associate AD / Facilities and Event Operations",
+        "email": "t.wise@miami.edu"
+      },
+      {
+        "name": "Administrative Assistant",
+        "role": "Staff",
+        "email": "l.hunter@miami.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant AD / Academic Services & Director of Football Academics",
+        "email": "ddarden@miami.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Director / Student Athlete Development",
+        "email": "a.martin@miami.edu"
+      },
+      {
+        "name": "",
+        "role": "Academic Advisor/Tutor Coordinator",
+        "email": "m.imeokparia@umiami.edu"
       }
     ],
     "assistants": [
@@ -609,9 +692,12 @@ export const SEED_COACHES: Coach[] = [
       "Riley Welch",
       "Camryn Brown",
       "CJ Fredrick",
-      "Joe Allen"
+      "Joe Allen",
+      "",
+      "",
+      ""
     ],
-    "email": "",
+    "email": "dgentile@miami.edu",
     "athleticsUrl": "https://hurricanesports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -1732,6 +1818,46 @@ export const SEED_COACHES: Coach[] = [
         "name": "Courtney Bay",
         "role": "Director of Branding and Creative Media",
         "email": ""
+      },
+      {
+        "name": "University of Illinois",
+        "role": "Staff",
+        "email": "burson@illinois.edu"
+      },
+      {
+        "name": "General Manager",
+        "role": "Staff",
+        "email": "jim.buyze@troon.com"
+      },
+      {
+        "name": "Golf Course Superintendent",
+        "role": "Staff",
+        "email": "nate.massey@troon.com"
+      },
+      {
+        "name": "Assistant Golf Professional",
+        "role": "Staff",
+        "email": "anna.duden@troon.com"
+      },
+      {
+        "name": "Director of Golf Events",
+        "role": "Staff",
+        "email": "griffin.doyle@troon.com"
+      },
+      {
+        "name": "Event Coordinator",
+        "role": "Staff",
+        "email": "jaylen.spence@troon.com"
+      },
+      {
+        "name": "",
+        "role": "Premium/Office Manager",
+        "email": "sandra.nicholson@oakviewgroup.com"
+      },
+      {
+        "name": "Catering Manager",
+        "role": "Staff",
+        "email": "jennifer.weybright@oakviewgroup.com"
       }
     ],
     "assistants": [
@@ -1743,7 +1869,7 @@ export const SEED_COACHES: Coach[] = [
       "Adam Fletcher",
       "Joey Biggs"
     ],
-    "email": "",
+    "email": "burson@illinois.edu",
     "athleticsUrl": "https://fightingillini.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -1828,6 +1954,31 @@ export const SEED_COACHES: Coach[] = [
         "name": "ShanQuan Hemphill",
         "role": "Graduate Manager",
         "email": ""
+      },
+      {
+        "name": "Game Contracts",
+        "role": "– contact the coach for your sport (see list of sports below)",
+        "email": "dcassimi@iu.edu"
+      },
+      {
+        "name": "Levy Food Services",
+        "role": "Staff",
+        "email": "cubanctr@iu.edu"
+      },
+      {
+        "name": "Levy Food Services",
+        "role": "Staff",
+        "email": "sptmarkt@iu.edu"
+      },
+      {
+        "name": "Levy Food Services",
+        "role": "Staff",
+        "email": "iubison@iu.edu"
+      },
+      {
+        "name": "Ticket Sales - Learfield Amplify",
+        "role": "Staff",
+        "email": "varsity@iu.edu"
       }
     ],
     "assistants": [
@@ -1838,7 +1989,7 @@ export const SEED_COACHES: Coach[] = [
       "Nick Norton",
       "Mike Bargen"
     ],
-    "email": "",
+    "email": "dcassimi@iu.edu",
     "athleticsUrl": "https://iuhoosiers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -2010,6 +2161,46 @@ export const SEED_COACHES: Coach[] = [
         "name": "Jacob Kohn",
         "role": "Director of Basketball Analytics",
         "email": ""
+      },
+      {
+        "name": "Maize and Blue",
+        "role": "Staff",
+        "email": "athletics@umich.edu"
+      },
+      {
+        "name": "Website Maintenance",
+        "role": "Staff Directory",
+        "email": "mgoblue.mail@umich.edu"
+      },
+      {
+        "name": "Human Resources",
+        "role": "• Jerry Wood, Director",
+        "email": "ath-humanresources@umich.edu"
+      },
+      {
+        "name": "Trademarks and Licensing Program",
+        "role": "Staff",
+        "email": "licensing@umich.edu"
+      },
+      {
+        "name": "Athletic Ticket Office",
+        "role": "Staff",
+        "email": "mtickets@umich.edu"
+      },
+      {
+        "name": "Wolverine Kids Club",
+        "role": "Staff",
+        "email": "kidsgoblue@umich.edu"
+      },
+      {
+        "name": "Wolverine Kids Club",
+        "role": "Staff",
+        "email": "kidsclub@umich.edu"
+      },
+      {
+        "name": "Summer Camp Information",
+        "role": "Staff",
+        "email": "u-m.camps@umich.edu"
       }
     ],
     "assistants": [
@@ -2020,7 +2211,7 @@ export const SEED_COACHES: Coach[] = [
       "Drew Williamson",
       "Brandon Gilbert"
     ],
-    "email": "",
+    "email": "athletics@umich.edu",
     "athleticsUrl": "https://mgoblue.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -2200,6 +2391,11 @@ export const SEED_COACHES: Coach[] = [
         "name": "Kyle Quagliana",
         "role": "Associate Director - Academic Services",
         "email": ""
+      },
+      {
+        "name": "Mailing Address",
+        "role": "Staff",
+        "email": "gophersports@umn.edu"
       }
     ],
     "assistants": [
@@ -2211,7 +2407,7 @@ export const SEED_COACHES: Coach[] = [
       "Jimmy Stitz",
       "Kyle Quagliana"
     ],
-    "email": "",
+    "email": "gophersports@umn.edu",
     "athleticsUrl": "https://gophersports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -4176,6 +4372,46 @@ export const SEED_COACHES: Coach[] = [
         "role": "Assistant Director of Student Athlete Services",
         "email": "",
         "phone": "(785) 532-5097"
+      },
+      {
+        "name": "",
+        "role": "Head Coach",
+        "email": "mbbhc@kstatesports.com"
+      },
+      {
+        "name": "",
+        "role": "Associate Head Coach",
+        "email": "umaligi@kstatesports.com"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "jdowling@kstatesports.com"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "rperry@kstatesports.com"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "mborne@kstatesports.com"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "awinchester@kstatesports.com"
+      },
+      {
+        "name": "Director of Men's Basketball Operations",
+        "role": "Staff",
+        "email": "bborck@kstatesports.com"
+      },
+      {
+        "name": "Director of Player Development",
+        "role": "Staff",
+        "email": "acarpenter@kstatesports.com"
       }
     ],
     "assistants": [
@@ -4185,9 +4421,14 @@ export const SEED_COACHES: Coach[] = [
       "Kerron Johnson",
       "Luke Smith",
       "Nick Lawson",
-      "Jamie Cherry"
+      "Jamie Cherry",
+      "",
+      "",
+      "",
+      "",
+      ""
     ],
-    "email": "",
+    "email": "mbbhc@kstatesports.com",
     "phone": "(785) 532-6531",
     "athleticsUrl": "https://kstatesports.com",
     "rosterSize": 15,
@@ -4856,6 +5097,46 @@ export const SEED_COACHES: Coach[] = [
         "name": "Courtney Skipper",
         "role": "Assistant Athletic Director Football and Men's Basketball Academics",
         "email": ""
+      },
+      {
+        "name": "Kayla Ewing",
+        "role": "ory-table-cell--no-print staff-directory-table-member-position__social\">",
+        "email": "kayla.ewing@asu.edu"
+      },
+      {
+        "name": "Ashfaq Shams",
+        "role": "y-table-cell--no-print staff-directory-table-member-position__social\">",
+        "email": "ashams5@asu.edu"
+      },
+      {
+        "name": "Graham Rossini",
+        "role": "Athletics Director",
+        "email": "graham.rossini@asu.edu"
+      },
+      {
+        "name": "Lisa Young",
+        "role": "Deputy Athletic Director/Chief Operating Officer",
+        "email": "lisa.c.young1@asu.edu"
+      },
+      {
+        "name": "Scott Nelson",
+        "role": "staff-directory-list-member__link\" data-v-63fd466b>Lisa.C.Young1@asu.edu",
+        "email": "scott.d.nelson@asu.edu"
+      },
+      {
+        "name": "Executive Director of Sport Performance",
+        "role": "Staff",
+        "email": "joebrennan@asu.edu"
+      },
+      {
+        "name": "Brandon Buser",
+        "role": "Senior Director, Sun Devil Athletics Business Insights",
+        "email": "brandon.buser@asu.edu"
+      },
+      {
+        "name": "Mike Chismar",
+        "role": "Sr. Associate AD, Operations and Facilities",
+        "email": "michael.chismar@asu.edu"
       }
     ],
     "assistants": [
@@ -4870,9 +5151,10 @@ export const SEED_COACHES: Coach[] = [
       "Tori Fortney",
       "Stephanie Norman",
       "Daniel Barber",
-      "Courtney Skipper"
+      "Courtney Skipper",
+      "Mike Chismar"
     ],
-    "email": "",
+    "email": "kayla.ewing@asu.edu",
     "athleticsUrl": "https://thesundevils.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -10435,12 +10717,52 @@ export const SEED_COACHES: Coach[] = [
         "name": "Sakai Beard",
         "role": "Graduate Assistant",
         "email": ""
+      },
+      {
+        "name": "",
+        "role": "Head Men's Basketball Coach",
+        "email": "agustin.argenal@ucr.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "timothy.bross@ucr.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "blake.wetherington@ucr.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "reubenw@ucr.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "matthew.musselman@ucr.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "eoliver@ucr.edu"
+      },
+      {
+        "name": "",
+        "role": "Head Athletic Trainer (MBB)",
+        "email": "jessika.hunt@ucr.edu"
       }
     ],
     "assistants": [
-      "Sakai Beard"
+      "Sakai Beard",
+      "",
+      "",
+      "",
+      "",
+      ""
     ],
-    "email": "",
+    "email": "agustin.argenal@ucr.edu",
     "athleticsUrl": "https://gohighlanders.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -12012,10 +12334,57 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Atlantic 10",
     "state": "VA",
     "headCoach": "Tanner Evans",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://vcurams.com",
+    "staff": [
+      {
+        "name": "",
+        "role": "Head Coach",
+        "email": "vcuhoops@vcu.edu"
+      },
+      {
+        "name": "Chris Cole",
+        "role": "Assistant Coach",
+        "email": "colecf@vcu.edu"
+      },
+      {
+        "name": "Brett Nelson",
+        "role": "Assistant Coach",
+        "email": "jbnelson@vcu.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "rozzellbl@vcu.edu"
+      },
+      {
+        "name": "Dwayne Lee",
+        "role": "Assistant Coach",
+        "email": "leed65@vcu.edu"
+      },
+      {
+        "name": "",
+        "role": "Special Assistant to the Head Coach",
+        "email": "phelpsb@vcu.edu"
+      },
+      {
+        "name": "Director of Recruiting",
+        "role": "Staff",
+        "email": "burgessbk@vcu.edu"
+      },
+      {
+        "name": "Video Coordinator",
+        "role": "Staff",
+        "email": "chipkinh@vcu.edu"
+      }
+    ],
+    "assistants": [
+      "Chris Cole",
+      "Brett Nelson",
+      "",
+      "Dwayne Lee",
+      ""
+    ],
+    "email": "vcuhoops@vcu.edu",
+    "athleticsUrl": "https://vcuathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -12029,7 +12398,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -20090,9 +20459,35 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SoCon",
     "state": "VA",
     "headCoach": "Nicholas Taylor",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "",
+        "role": "Associate Head Coach / Offensive Coordinator",
+        "email": "silasx@vmi.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach / Defensive Coordinator",
+        "email": "harrisonpj@vmi.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach / Recruiting Coordinator",
+        "email": "kenonam@vmi.edu"
+      },
+      {
+        "name": "Nick Korta",
+        "role": "Assistant Coach",
+        "email": "kortanm@vmi.edu"
+      }
+    ],
+    "assistants": [
+      "",
+      "",
+      "",
+      "Nick Korta"
+    ],
+    "email": "silasx@vmi.edu",
     "athleticsUrl": "https://vmikeydets.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20107,7 +20502,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -20752,9 +21147,34 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Summit League",
     "state": "MN",
     "headCoach": "Xavier Clark",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Johnny Tauer",
+        "role": "Head Coach",
+        "email": "jmtauer@stthomas.edu"
+      },
+      {
+        "name": "Mike Keating",
+        "role": "Assistant Coach",
+        "email": "mjkeating1@stthomas.edu"
+      },
+      {
+        "name": "Josh Rodenbiker",
+        "role": "Assistant Coach - Recruiting Coordinator/Head JV Coach",
+        "email": "rodenbiker@stthomas.edu"
+      },
+      {
+        "name": "Tim Jarmusz",
+        "role": "Assistant Coach",
+        "email": "tjarmusz88@gmail.com"
+      }
+    ],
+    "assistants": [
+      "Mike Keating",
+      "Josh Rodenbiker",
+      "Tim Jarmusz"
+    ],
+    "email": "jmtauer@stthomas.edu",
     "athleticsUrl": "https://tommiesports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -20769,7 +21189,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -22520,10 +22940,46 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CAA",
     "state": "VA",
     "headCoach": "Kaleb Gomez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://hamptonsports.com",
+    "staff": [
+      {
+        "name": "Greg Fahey",
+        "role": "Associate Head Coach / General Manager",
+        "email": "gregory.fahey@hamptonu.edu"
+      },
+      {
+        "name": "Calvin Cage",
+        "role": "Assistant Coach / Recruiting Coordinator",
+        "email": "calvin.cage@hamptonu.edu"
+      },
+      {
+        "name": "Mike Carr",
+        "role": "Assistant Coach / Defensive Coordinator",
+        "email": "michael.carr@hamptonu.edu"
+      },
+      {
+        "name": "Kyron Cartwright",
+        "role": "Assistant Coach / Offensive Coordinator",
+        "email": "kyron.cartwright@hamptonu.edu"
+      },
+      {
+        "name": "Jack Manning",
+        "role": "Video Coordinator / Director of Basketball Operations",
+        "email": "jackl.manning@hamptonu.edu"
+      },
+      {
+        "name": "Director of Video and Media Operations",
+        "role": "Staff",
+        "email": "ryan.hitchens@hamptonu.edu"
+      }
+    ],
+    "assistants": [
+      "Greg Fahey",
+      "Calvin Cage",
+      "Mike Carr",
+      "Kyron Cartwright"
+    ],
+    "email": "gregory.fahey@hamptonu.edu",
+    "athleticsUrl": "https://hamptonpirates.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -22537,7 +22993,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -22547,9 +23003,56 @@ export const SEED_COACHES: Coach[] = [
     "conference": "America East",
     "state": "NY",
     "headCoach": "Kenny Davis",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "jwhitesell@albany.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "dmadhavapallil@albany.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "wvjenkins@albany.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "erburns@albany.edu"
+      },
+      {
+        "name": "Director of Basketball Operations",
+        "role": "ap' href='/sports/mens-basketball/roster/coaches/will-ferris/2547'>Will Ferris",
+        "email": "wferris@albany.edu"
+      },
+      {
+        "name": "",
+        "role": "Deputy Athletic Director, Sport Supervisor",
+        "email": "vcegles@albany.edu"
+      },
+      {
+        "name": "",
+        "role": "Associate Athletic Director for Facilities and Event Management",
+        "email": "lmoore@albany.edu"
+      },
+      {
+        "name": "Assistant Director of Communications",
+        "role": "Staff",
+        "email": "adhenderson@albany.edu"
+      }
+    ],
+    "assistants": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "email": "jwhitesell@albany.edu",
     "athleticsUrl": "https://ualbanysports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -22564,7 +23067,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -22638,9 +23141,29 @@ export const SEED_COACHES: Coach[] = [
     "conference": "America East",
     "state": "ME",
     "headCoach": "Anthony Bailey",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Pete Gash",
+        "role": "Assistant Coach",
+        "email": "peter.gash@maine.edu"
+      },
+      {
+        "name": "Jordon Bronner",
+        "role": "Assistant Coach",
+        "email": "jordon.bronner@maine.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach/Director of Operations",
+        "email": "thomas.freeman@maine.edu"
+      }
+    ],
+    "assistants": [
+      "Pete Gash",
+      "Jordon Bronner",
+      ""
+    ],
+    "email": "peter.gash@maine.edu",
     "athleticsUrl": "https://goblackbears.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -22655,7 +23178,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -22665,9 +23188,49 @@ export const SEED_COACHES: Coach[] = [
     "conference": "America East",
     "state": "NJ",
     "headCoach": "Troy Gray",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "RaShawn Stores",
+        "role": "Assistant Coach",
+        "email": "rashawn.stores@njit.edu"
+      },
+      {
+        "name": "Pete Lappas",
+        "role": "Assistant Coach",
+        "email": "peter.lappas@njit.edu"
+      },
+      {
+        "name": "Thomas Messinger",
+        "role": "Assistant Coach",
+        "email": "thomas.messinger@njit.edu"
+      },
+      {
+        "name": "Director of Basketball Operations",
+        "role": "Staff",
+        "email": "vt333@njit.edu"
+      },
+      {
+        "name": "Academic Advisor",
+        "role": "Staff",
+        "email": "staylor@njit.edu"
+      },
+      {
+        "name": "Athletic Trainer",
+        "role": "Staff",
+        "email": "mkoscs@njit.edu"
+      },
+      {
+        "name": "Bobby Fisk",
+        "role": "Strength and Conditioning Coach",
+        "email": "fisk@njit.edu"
+      }
+    ],
+    "assistants": [
+      "RaShawn Stores",
+      "Pete Lappas",
+      "Thomas Messinger"
+    ],
+    "email": "rashawn.stores@njit.edu",
     "athleticsUrl": "https://njithighlanders.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -22682,7 +23245,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -22692,9 +23255,41 @@ export const SEED_COACHES: Coach[] = [
     "conference": "America East",
     "state": "MD",
     "headCoach": "Timothy Brown",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Evann Baker",
+        "role": "Assistant Coach",
+        "email": "evannb1@umbc.edu"
+      },
+      {
+        "name": "Ceasar Adim",
+        "role": "Assistant Coach",
+        "email": "cadim1@umbc.edu"
+      },
+      {
+        "name": "Gabe Maturo",
+        "role": "Assistant Coach",
+        "email": "gmaturo21@umbc.edu"
+      },
+      {
+        "name": "Ethan Lynch",
+        "role": "Assistant Coach",
+        "email": "elynch4@umbc.edu"
+      },
+      {
+        "name": "JC Harris",
+        "role": "Graduate Assistant Coach",
+        "email": "john6@umbc.edu"
+      }
+    ],
+    "assistants": [
+      "Evann Baker",
+      "Ceasar Adim",
+      "Gabe Maturo",
+      "Ethan Lynch",
+      "JC Harris"
+    ],
+    "email": "evannb1@umbc.edu",
     "athleticsUrl": "https://umbcretrievers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -22709,7 +23304,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -22719,9 +23314,58 @@ export const SEED_COACHES: Coach[] = [
     "conference": "America East",
     "state": "MA",
     "headCoach": "Terrence Clark",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Pat Duquette",
+        "role": "Head Coach",
+        "email": "patrick_duquette@uml.edu"
+      },
+      {
+        "name": "Matt Graves",
+        "role": "Assistant Coach",
+        "email": "matthew_graves@uml.edu"
+      },
+      {
+        "name": "Bryan Dougher",
+        "role": "Assistant Coach",
+        "email": "bryan_dougher@uml.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "octavius_hinnant@uml.edu"
+      },
+      {
+        "name": "Nick Schmidt",
+        "role": "Assistant Coach",
+        "email": "nicholas_schmidt@uml.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Athletic Director for Sports Performance",
+        "email": "marcus_williams@uml.edu"
+      },
+      {
+        "name": "Men's Basketball",
+        "role": "Associate Athletic Trainer",
+        "email": "neil_ehlers@uml.edu"
+      },
+      {
+        "name": "",
+        "role": "Senior Associate Athletic Director for Student Athlete Excellence",
+        "email": "alison_quandtwestgate@uml.edu"
+      }
+    ],
+    "assistants": [
+      "Matt Graves",
+      "Bryan Dougher",
+      "",
+      "Nick Schmidt",
+      "",
+      "Men's Basketball",
+      ""
+    ],
+    "email": "patrick_duquette@uml.edu",
     "athleticsUrl": "https://goriverhawks.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -22736,7 +23380,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -23237,9 +23881,15 @@ export const SEED_COACHES: Coach[] = [
     "conference": "MAC",
     "state": "OH",
     "headCoach": "Samuel Mitchell",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Opening Soon",
+        "role": "Staff",
+        "email": "hi@alphagolfclubs.com"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "hi@alphagolfclubs.com",
     "athleticsUrl": "https://kentsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -23993,9 +24643,55 @@ export const SEED_COACHES: Coach[] = [
     "conference": "MAC",
     "state": "OH",
     "headCoach": "Troy Scott",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "",
+        "role": "Associate Head Men's Basketball Coach",
+        "email": "jeffrey.massey@utoledo.edu"
+      },
+      {
+        "name": "",
+        "role": "Associate Head Men's Basketball Coach",
+        "email": "justin.ingram@utoledo.edu"
+      },
+      {
+        "name": "",
+        "role": "Asst. Men's Basketball Coach",
+        "email": "jordan.lauf@utoledo.edu"
+      },
+      {
+        "name": "",
+        "role": "General Manager/Asst. Men's Basketball Coach",
+        "email": "brandon.pritzl@utoledo.edu"
+      },
+      {
+        "name": "Director of Player Development",
+        "role": "Staff",
+        "email": "brett.rau@utoledo.edu"
+      },
+      {
+        "name": "",
+        "role": "Senior Associate Athletic Director for Health and Wellness",
+        "email": "brian.jones@utoledo.edu"
+      },
+      {
+        "name": "",
+        "role": "Director of Strength & Conditioning",
+        "email": "brandon.hannum@utoledo.edu"
+      },
+      {
+        "name": "",
+        "role": "Associate Athletic Director of Student-Athlete Experience",
+        "email": "jillian.lehman@utoledo.edu"
+      }
+    ],
+    "assistants": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "email": "jeffrey.massey@utoledo.edu",
     "athleticsUrl": "https://utrockets.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -24010,7 +24706,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -24354,9 +25050,51 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "MD",
     "headCoach": "Zachary Rivera",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Keith Chesley",
+        "role": "Assistant Coach",
+        "email": "k.a.chesley@msmary.edu"
+      },
+      {
+        "name": "Jeremy Freeman",
+        "role": "Assistant Coach",
+        "email": "j.r.freeman@msmary.edu"
+      },
+      {
+        "name": "Dave Matturro",
+        "role": "Assistant Coach",
+        "email": "matturro@msmary.edu"
+      },
+      {
+        "name": "Sidy Sall",
+        "role": "Assistant Coach",
+        "email": "s.e.sall@msmary.edu"
+      },
+      {
+        "name": "Andrew Winton",
+        "role": "General Manager/Assistant Coach",
+        "email": "an.m.winton@msmary.edu"
+      },
+      {
+        "name": "Graduate Assistant",
+        "role": "Staff",
+        "email": "j.w.fricka@email.msmary.edu"
+      },
+      {
+        "name": "Graduate Assistant",
+        "role": "Staff",
+        "email": "j.w.fricka@email.msmary"
+      }
+    ],
+    "assistants": [
+      "Keith Chesley",
+      "Jeremy Freeman",
+      "Dave Matturro",
+      "Sidy Sall",
+      "Andrew Winton"
+    ],
+    "email": "k.a.chesley@msmary.edu",
     "athleticsUrl": "https://mountathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -24371,7 +25109,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -24439,9 +25177,44 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "IL",
     "headCoach": "Larry Gutierrez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Landon Bussie",
+        "role": "Head Coach, Men's Basketball",
+        "email": "csumensbasketball@csu.edu"
+      },
+      {
+        "name": "Ben Mandelbaum",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "bmandelb@csu.edu"
+      },
+      {
+        "name": "Torrence Johnson",
+        "role": "Assistant Men’s Basketball Coach",
+        "email": "tjohnt42@csu.edu"
+      },
+      {
+        "name": "Adam Schwartz",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "aschwart@csu.edu"
+      },
+      {
+        "name": "Men's Basketball Graduate Assistant",
+        "role": "Staff",
+        "email": "jholme35@csu.edu"
+      },
+      {
+        "name": "Student Assistant",
+        "role": "Staff",
+        "email": "jibrahim@csu.edu"
+      }
+    ],
+    "assistants": [
+      "Ben Mandelbaum",
+      "Torrence Johnson",
+      "Adam Schwartz"
+    ],
+    "email": "csumensbasketball@csu.edu",
     "athleticsUrl": "https://gocsucougars.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -24456,7 +25229,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -24586,9 +25359,51 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "UT",
     "headCoach": "Scott Garcia",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "donaldwilliams@suu.edu"
+      },
+      {
+        "name": "Shaun Gutting",
+        "role": "Assistant Coach",
+        "email": "shaungutting@suu.edu"
+      },
+      {
+        "name": "Tennessee Owens",
+        "role": "Assistant Coach",
+        "email": "bensonowens@suu.edu"
+      },
+      {
+        "name": "Braden Lamar",
+        "role": "Special Assistant to the Head Coach",
+        "email": "bradenlamar@suu.edu"
+      },
+      {
+        "name": "Sports Psychologist",
+        "role": "Staff",
+        "email": "andreawieland@suu.edu"
+      },
+      {
+        "name": "",
+        "role": "Deputy Athletic Director for Internal / COO (Sport Admin)",
+        "email": "brownt@suu.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Director of Communications (SOC, VB-1, MBB, M/WGOLF, T&F/XC-1)",
+        "email": "parkerhaynie@suu.edu"
+      }
+    ],
+    "assistants": [
+      "",
+      "Shaun Gutting",
+      "Tennessee Owens",
+      "Braden Lamar",
+      ""
+    ],
+    "email": "donaldwilliams@suu.edu",
     "athleticsUrl": "https://suutbirds.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -24603,7 +25418,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -24704,9 +25519,22 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "AR",
     "headCoach": "George Myers",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Solomon Bozeman",
+        "role": "Head Coach",
+        "email": "bozemane@uapb.edu"
+      },
+      {
+        "name": "Jeremiah Bozeman",
+        "role": "Associate Head Basketball Coach",
+        "email": "bozemanj@uapb.edu"
+      }
+    ],
+    "assistants": [
+      "Jeremiah Bozeman"
+    ],
+    "email": "bozemane@uapb.edu",
     "athleticsUrl": "https://uapblionsroar.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -24721,7 +25549,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -25300,9 +26128,40 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "TX",
     "headCoach": "Dwayne Cooper",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Jaret von Rosenberg",
+        "role": "Head Coach",
+        "email": "trey.conrod@etamu.edu"
+      },
+      {
+        "name": "Coleman Furst",
+        "role": "Associate Head Coach",
+        "email": "coleman.furst@etamu.edu"
+      },
+      {
+        "name": "A.J. Holland",
+        "role": "Assistant Coach",
+        "email": "aj.holland@etamu.edu"
+      },
+      {
+        "name": "Jared Kortsen",
+        "role": "Assistant Coach",
+        "email": "jared.kortsen@etamu.edu"
+      },
+      {
+        "name": "Clif Carroll",
+        "role": "Assistant Coach",
+        "email": "clifton.carroll@etamu.edu"
+      }
+    ],
+    "assistants": [
+      "Coleman Furst",
+      "A.J. Holland",
+      "Jared Kortsen",
+      "Clif Carroll"
+    ],
+    "email": "trey.conrod@etamu.edu",
     "athleticsUrl": "https://lionathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -25317,7 +26176,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -25428,9 +26287,44 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "IN",
     "headCoach": "Carson Ruiz",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Stan Gouard",
+        "role": "Men's Basketball Head Coach",
+        "email": "sgouard@usi.edu"
+      },
+      {
+        "name": "Stefan King",
+        "role": "Men's Basketball Assistant Coach",
+        "email": "sxking@usi.edu"
+      },
+      {
+        "name": "Doug Novsek",
+        "role": "Men's Basketball Assistant Coach",
+        "email": "dnovsek1@usi.edu"
+      },
+      {
+        "name": "Kevin Missouri",
+        "role": "Men's Basketball Assistant Coach",
+        "email": "kmissouri@usi.edu"
+      },
+      {
+        "name": "Men's Basketball Graduate Assistant",
+        "role": "Staff",
+        "email": "dingram@eagles.usi.edu"
+      },
+      {
+        "name": "Men's Basketball Graduate Assistant",
+        "role": "Staff",
+        "email": "dingram@eagles.usi"
+      }
+    ],
+    "assistants": [
+      "Stefan King",
+      "Doug Novsek",
+      "Kevin Missouri"
+    ],
+    "email": "sgouard@usi.edu",
     "athleticsUrl": "https://usiscreamingeagles.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -25445,7 +26339,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Full",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -25669,9 +26563,28 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "MI",
     "headCoach": "Troy Rogers",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "",
+        "role": "Head Coach",
+        "email": "churchte@northwood.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "bullingm@northwood.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "maneyl@northwood.edu"
+      }
+    ],
+    "assistants": [
+      "",
+      ""
+    ],
+    "email": "churchte@northwood.edu",
     "athleticsUrl": "https://gonorthwood.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -25686,7 +26599,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -28337,9 +29250,28 @@ export const SEED_COACHES: Coach[] = [
     "conference": "SAC",
     "state": "SC",
     "headCoach": "Thomas Hernandez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Jarred Merrill",
+        "role": "Head Coach",
+        "email": "jmerrill@coker.edu"
+      },
+      {
+        "name": "Rob Peterson",
+        "role": "Assistant Coach",
+        "email": "rpeterson@coker.edu"
+      },
+      {
+        "name": "Tyrone Grady",
+        "role": "Assistant Coach",
+        "email": "tgrady@coker.edu"
+      }
+    ],
+    "assistants": [
+      "Rob Peterson",
+      "Tyrone Grady"
+    ],
+    "email": "jmerrill@coker.edu",
     "athleticsUrl": "https://cokercobras.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -28354,7 +29286,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -28389,7 +29321,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -29025,7 +29957,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -29066,7 +29998,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -31677,10 +32609,35 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Peach Belt",
     "state": "GA",
     "headCoach": "Oscar Collins",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://gswathletics.com",
+    "staff": [
+      {
+        "name": "",
+        "role": "Head Coach",
+        "email": "kevin.oconnor@gsw.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "james.faison@gsw.edu"
+      },
+      {
+        "name": "",
+        "role": "Head Women's Tennis Coach / Assistant Men's Basketball Coach",
+        "email": "tremayne.bryant@gsw.edu"
+      },
+      {
+        "name": "Wade Jackson",
+        "role": "Assistant Coach",
+        "email": "wade.jackson@gsw.edu"
+      }
+    ],
+    "assistants": [
+      "",
+      "",
+      "Wade Jackson"
+    ],
+    "email": "kevin.oconnor@gsw.edu",
+    "athleticsUrl": "https://gswcanes.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -31694,7 +32651,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -32827,7 +33784,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://saintroseathletics.com",
+    "athleticsUrl": "https://gogoldenknights.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -33884,10 +34841,28 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Great Northwest",
     "state": "MT",
     "headCoach": "Eric Garcia",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://mtechathletics.com",
+    "staff": [
+      {
+        "name": "Adam Hiatt",
+        "role": "Head Coach",
+        "email": "ahiatt@mtech.edu"
+      },
+      {
+        "name": "Tyler Miller",
+        "role": "Associate Head Coach",
+        "email": "tmiller9@mtech.edu"
+      },
+      {
+        "name": "Athletic Trainer",
+        "role": "Staff",
+        "email": "tvincent@mtech.edu"
+      }
+    ],
+    "assistants": [
+      "Tyler Miller"
+    ],
+    "email": "ahiatt@mtech.edu",
+    "athleticsUrl": "https://godiggers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -33901,7 +34876,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -35661,7 +36636,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -36003,7 +36978,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -37332,10 +38307,16 @@ export const SEED_COACHES: Coach[] = [
     "conference": "CIAA",
     "state": "PA",
     "headCoach": "Carson Torres",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Julius Hodge",
+        "role": "Head Men's Basketball Coach",
+        "email": "jhodge@lincoln.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://lincolnathletics.com",
+    "email": "jhodge@lincoln.edu",
+    "athleticsUrl": "https://lulions.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -37349,7 +38330,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -37743,9 +38724,15 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "OK",
     "headCoach": "Tanner Morris",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Charles Belt",
+        "role": "Head Men's Basketball Coach",
+        "email": "cbeltii@opsu.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "cbeltii@opsu.edu",
     "athleticsUrl": "https://opsuaggies.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -37760,7 +38747,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -37787,7 +38774,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -37832,10 +38819,23 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "TX",
     "headCoach": "Travis Clark",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://hustontillotson.edu",
+    "staff": [
+      {
+        "name": "John A. Smith",
+        "role": "Head Coach",
+        "email": "mensbasketball@htu.edu"
+      },
+      {
+        "name": "John Hines",
+        "role": "Assistant Coach",
+        "email": "jhines@htu.edu"
+      }
+    ],
+    "assistants": [
+      "John Hines"
+    ],
+    "email": "mensbasketball@htu.edu",
+    "athleticsUrl": "https://htramsathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -37849,7 +38849,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -37876,7 +38876,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -37930,7 +38930,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -38328,10 +39328,30 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NE10",
     "state": "CT",
     "headCoach": "Owen Morales",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://newhavenathletics.com",
+    "staff": [
+      {
+        "name": "Spencer Jenney",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "sjenney@newhaven.edu"
+      },
+      {
+        "name": "Greg Schiefen",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "gscchiefen@newhaven.edu"
+      },
+      {
+        "name": "Trayon Rumley",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "trumley@newhaven.edu"
+      }
+    ],
+    "assistants": [
+      "Spencer Jenney",
+      "Greg Schiefen",
+      "Trayon Rumley"
+    ],
+    "email": "sjenney@newhaven.edu",
+    "athleticsUrl": "https://newhavenchargers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -38345,7 +39365,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Northeast"
   },
   {
@@ -39364,10 +40384,23 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Crossroads League",
     "state": "IN",
     "headCoach": "Lamont Cook",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://huforesters.com",
+    "staff": [
+      {
+        "name": "",
+        "role": "Head Coach",
+        "email": "jjauch@huntington.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "mwilson@huntington.edu"
+      }
+    ],
+    "assistants": [
+      ""
+    ],
+    "email": "jjauch@huntington.edu",
+    "athleticsUrl": "https://huathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -39381,7 +40414,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -39492,9 +40525,39 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Crossroads League",
     "state": "IN",
     "headCoach": "Wesley Campbell",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "",
+        "role": "Head Coach",
+        "email": "clacross@sf.edu"
+      },
+      {
+        "name": "",
+        "role": "Associate Head Coach",
+        "email": "lcummings@sf.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach",
+        "email": "rehm@sf.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Coach | Head JV Coach",
+        "email": "jdollens@sf.edu"
+      },
+      {
+        "name": "Head Athletic Trainer",
+        "role": "Staff",
+        "email": "mary.cuson@parkview.com"
+      }
+    ],
+    "assistants": [
+      "",
+      "",
+      ""
+    ],
+    "email": "clacross@sf.edu",
     "athleticsUrl": "https://saintfranciscougars.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -39509,7 +40572,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -39684,10 +40747,29 @@ export const SEED_COACHES: Coach[] = [
     "conference": "GSAC",
     "state": "CA",
     "headCoach": "Ryan Taylor",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://westmontathletics.com",
+    "staff": [
+      {
+        "name": "Justin Leslie",
+        "role": "Men's Basketball Head Coach",
+        "email": "jleslie@westmont.edu"
+      },
+      {
+        "name": "Booker Harris",
+        "role": "Men's Basketball Assistant Coach",
+        "email": "bharris@westmont.edu"
+      },
+      {
+        "name": "Kalen Eddings",
+        "role": "Men's Basketball Assistant Coach",
+        "email": "keddings@westmont.edu"
+      }
+    ],
+    "assistants": [
+      "Booker Harris",
+      "Kalen Eddings"
+    ],
+    "email": "jleslie@westmont.edu",
+    "athleticsUrl": "https://athletics.westmont.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -39701,7 +40783,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -39852,7 +40934,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -39887,7 +40969,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -40282,7 +41364,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -40376,7 +41458,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://everettathletics.com",
+    "athleticsUrl": "https://athletics.everettcc.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -40390,7 +41472,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -40690,7 +41772,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -40800,7 +41882,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -41212,7 +42294,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -41319,7 +42401,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -41527,7 +42609,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -41589,7 +42671,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -41696,10 +42778,23 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Chicagoland",
     "state": "IL",
     "headCoach": "Quincy Smith",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://auroraathletics.com",
+    "staff": [
+      {
+        "name": "Steve Christiansen",
+        "role": "Head Coach",
+        "email": "schristiansen@aurora.edu"
+      },
+      {
+        "name": "Brandon Smith",
+        "role": "Assistant Coach",
+        "email": "brandonsmith@aurora.edu"
+      }
+    ],
+    "assistants": [
+      "Brandon Smith"
+    ],
+    "email": "schristiansen@aurora.edu",
+    "athleticsUrl": "https://athletics.aurora.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -41713,7 +42808,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -41756,7 +42851,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -41800,7 +42895,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -42076,7 +43171,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -42256,7 +43351,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -42600,7 +43695,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -42610,10 +43705,29 @@ export const SEED_COACHES: Coach[] = [
     "conference": "Independent",
     "state": "MI",
     "headCoach": "Mason Peterson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://madonnaathletics.com",
+    "staff": [
+      {
+        "name": "Noel Emenhiser",
+        "role": "Head Coach",
+        "email": "nemenhiser@madonna.edu"
+      },
+      {
+        "name": "Adam Kerfoot",
+        "role": "Associate Head Coach",
+        "email": "akerfoot@madonna.edu"
+      },
+      {
+        "name": "Josh Doss",
+        "role": "Assistant Coach",
+        "email": "jcdoss@madonna.edu"
+      }
+    ],
+    "assistants": [
+      "Adam Kerfoot",
+      "Josh Doss"
+    ],
+    "email": "nemenhiser@madonna.edu",
+    "athleticsUrl": "https://mucrusaders.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -42627,7 +43741,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -42647,13 +43761,18 @@ export const SEED_COACHES: Coach[] = [
         "name": "Tariq Hodges",
         "role": "Assistant Coach",
         "email": ""
+      },
+      {
+        "name": "Domenic Policicchio III",
+        "role": "Men's Basketball Head Coach",
+        "email": "domenic@umich.edu"
       }
     ],
     "assistants": [
       "Hassan Abbas",
       "Tariq Hodges"
     ],
-    "email": "",
+    "email": "domenic@umich.edu",
     "athleticsUrl": "https://athletics.umdearborn.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -42668,7 +43787,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -42711,7 +43830,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -43222,9 +44341,22 @@ export const SEED_COACHES: Coach[] = [
     "conference": "KCAC",
     "state": "KS",
     "headCoach": "Leon Lopez",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "",
+        "role": "Head Men's Basketball Coach",
+        "email": "murphytr@bethanylb.edu"
+      },
+      {
+        "name": "",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "havisaj@bethanylb.edu"
+      }
+    ],
+    "assistants": [
+      ""
+    ],
+    "email": "murphytr@bethanylb.edu",
     "athleticsUrl": "https://bethanyswedes.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -43239,7 +44371,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -43817,7 +44949,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -44369,7 +45501,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -44976,7 +46108,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -45148,7 +46280,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -45503,7 +46635,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -45669,7 +46801,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -45712,7 +46844,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -45755,7 +46887,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -46044,7 +47176,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -46226,7 +47358,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://fontbonneathletics.com",
+    "athleticsUrl": "https://www.fontbonnegriffins.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -46240,7 +47372,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -46588,7 +47720,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -46629,7 +47761,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -46656,7 +47788,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -46676,13 +47808,18 @@ export const SEED_COACHES: Coach[] = [
         "name": "Levett Johnson",
         "role": "Assistant Coach",
         "email": ""
+      },
+      {
+        "name": "Sam Ballard",
+        "role": "Head Men's Basketball Coach",
+        "email": "sam.ballard@mesacc.edu"
       }
     ],
     "assistants": [
       "Dennis Coleman",
       "Levett Johnson"
     ],
-    "email": "",
+    "email": "sam.ballard@mesacc.edu",
     "athleticsUrl": "https://mesatbirdsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -46697,7 +47834,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -46804,7 +47941,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -46851,7 +47988,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -46876,6 +48013,11 @@ export const SEED_COACHES: Coach[] = [
         "name": "Scott Winter",
         "role": "Men's Basketball Assistant Coach",
         "email": ""
+      },
+      {
+        "name": "",
+        "role": "Men's Basketball Head Coach",
+        "email": "daniel.nichols@southmountaincc.edu"
       }
     ],
     "assistants": [
@@ -46883,7 +48025,7 @@ export const SEED_COACHES: Coach[] = [
       "Justin Pluid",
       "Scott Winter"
     ],
-    "email": "",
+    "email": "daniel.nichols@southmountaincc.edu",
     "athleticsUrl": "https://athletics.southmountaincc.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -46898,7 +48040,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -47008,7 +48150,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -47059,7 +48201,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -47120,7 +48262,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://parisathletics.com",
+    "athleticsUrl": "https://pjcathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -47134,7 +48276,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -47163,7 +48305,7 @@ export const SEED_COACHES: Coach[] = [
     ],
     "assistants": [],
     "email": "sclarkston@tylerathletics.com",
-    "athleticsUrl": "https://tylerathletics.com",
+    "athleticsUrl": "https://www.apacheathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -47177,7 +48319,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -47272,7 +48414,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -47326,7 +48468,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -47492,7 +48634,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -47638,10 +48780,29 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 4",
     "state": "IL",
     "headCoach": "Gavin Richardson",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://icathletics.com",
+    "staff": [
+      {
+        "name": "Tony Wysinger",
+        "role": "Head Coach",
+        "email": "twysinger@icc.edu"
+      },
+      {
+        "name": "Jon Davis Jr.",
+        "role": "Assistant Coach",
+        "email": "jdavis2@icc.edu"
+      },
+      {
+        "name": "Tim Sack",
+        "role": "Assistant Coach",
+        "email": "tsack@icc.edu"
+      }
+    ],
+    "assistants": [
+      "Jon Davis Jr.",
+      "Tim Sack"
+    ],
+    "email": "twysinger@icc.edu",
+    "athleticsUrl": "https://illinoiscentralcougars.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -47655,7 +48816,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -47776,7 +48937,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -47803,7 +48964,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -47830,7 +48991,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -47873,9 +49034,34 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 4",
     "state": "IL",
     "headCoach": "Hunter Gray",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "John Bowler",
+        "role": "Head Men's Basketball Coach / Assistant Athletic Director",
+        "email": "jbowler@parkland.edu"
+      },
+      {
+        "name": "Coleco Buie",
+        "role": "Assistant Coach",
+        "email": "cbuie@parkland.edu"
+      },
+      {
+        "name": "Jimmie Daly",
+        "role": "Assistant Coach",
+        "email": "jflores@parkland.edu"
+      },
+      {
+        "name": "Athletic Trainer",
+        "role": "Staff",
+        "email": "kharbour@parkland.edu"
+      }
+    ],
+    "assistants": [
+      "John Bowler",
+      "Coleco Buie",
+      "Jimmie Daly"
+    ],
+    "email": "jbowler@parkland.edu",
     "athleticsUrl": "https://parkland.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -47890,7 +49076,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -47950,7 +49136,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -47977,7 +49163,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -47987,9 +49173,32 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 4",
     "state": "IL",
     "headCoach": "Lane Patel",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Mike Carpenter",
+        "role": "Athletic Director/Head Men's Basketball Coach",
+        "email": "carpenterm@iecc.edu"
+      },
+      {
+        "name": "Cornelius Walker",
+        "role": "Asst. Men's Basketball Coach",
+        "email": "walkerc@iecc.edu"
+      },
+      {
+        "name": "Tanner Morris",
+        "role": "Asst. Men's Basketball Coach",
+        "email": "morrist@iecc.edu"
+      },
+      {
+        "name": "Isaac Wodajo",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "wodajoi@iecc.edu"
+      }
+    ],
+    "assistants": [
+      "Isaac Wodajo"
+    ],
+    "email": "carpenterm@iecc.edu",
     "athleticsUrl": "https://wvcwarriorathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -48004,7 +49213,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48091,7 +49300,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48159,7 +49368,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48212,9 +49421,33 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 5",
     "state": "KS",
     "headCoach": "Robert King",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Kyle Fisher",
+        "role": "Head Coach",
+        "email": "fisherk@hutchcc.edu"
+      },
+      {
+        "name": "Marques Townsend",
+        "role": "Assistant Coach",
+        "email": "townsendm@hutchcc.edu"
+      },
+      {
+        "name": "Zack Price",
+        "role": "Assistant Coach",
+        "email": "pricez@hutchcc.edu"
+      },
+      {
+        "name": "Troy Potts",
+        "role": "Staff",
+        "email": "pottst@hutchcc.edu"
+      }
+    ],
+    "assistants": [
+      "Marques Townsend",
+      "Zack Price"
+    ],
+    "email": "fisherk@hutchcc.edu",
     "athleticsUrl": "https://www.bluedragonsports.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -48229,7 +49462,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48242,7 +49475,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://independenceathletics.com",
+    "athleticsUrl": "https://www.indypirates.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -48256,7 +49489,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48283,7 +49516,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48348,7 +49581,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48427,7 +49660,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48485,9 +49718,28 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 6",
     "state": "IA",
     "headCoach": "Malik Wright",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Andy Shaw",
+        "role": "Head Coach",
+        "email": "ashaw@iwcc.edu"
+      },
+      {
+        "name": "De'Quaan Haggerty",
+        "role": "Assistant Coach",
+        "email": "dhaggerty@iwcc.edu"
+      },
+      {
+        "name": "James Bankhead",
+        "role": "Assistant Coach",
+        "email": "jbankhead@iwcc.edu"
+      }
+    ],
+    "assistants": [
+      "De'Quaan Haggerty",
+      "James Bankhead"
+    ],
+    "email": "ashaw@iwcc.edu",
     "athleticsUrl": "https://www.goreivers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -48502,7 +49754,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48572,7 +49824,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -48626,7 +49878,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -48669,7 +49921,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -48704,7 +49956,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -48744,7 +49996,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -48754,9 +50006,28 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 8",
     "state": "FL",
     "headCoach": "Carson Hill",
-    "staff": [],
-    "assistants": [],
-    "email": "",
+    "staff": [
+      {
+        "name": "Kevin Ledoux",
+        "role": "Head Men's Basketball Coach",
+        "email": "kledoux@mdc.edu"
+      },
+      {
+        "name": "Brandon Cosby",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "bcosby@mdc.edu"
+      },
+      {
+        "name": "Chris Vincent",
+        "role": "Assistant Men's Basketball Coach",
+        "email": "cvincent@mdc.edu"
+      }
+    ],
+    "assistants": [
+      "Brandon Cosby",
+      "Chris Vincent"
+    ],
+    "email": "kledoux@mdc.edu",
     "athleticsUrl": "https://www.mdcathletics.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -48771,7 +50042,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -48804,7 +50075,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -48885,7 +50156,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -48939,7 +50210,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -48966,7 +50237,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -49010,7 +50281,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -49037,7 +50308,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -49074,9 +50345,15 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 9",
     "state": "WY",
     "headCoach": "Ryan Sanchez",
-    "staff": [],
+    "staff": [
+      {
+        "name": "HERE",
+        "role": "Staff",
+        "email": "athletics@westernwyoming.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "athletics@westernwyoming.edu",
     "athleticsUrl": "https://www.westernwyoming.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -49091,7 +50368,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "West"
   },
   {
@@ -49210,7 +50487,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -49237,7 +50514,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -49352,7 +50629,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -49395,7 +50672,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -49484,7 +50761,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -49548,7 +50825,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -49558,10 +50835,23 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 13",
     "state": "MN",
     "headCoach": "Zachary Bennett",
-    "staff": [],
-    "assistants": [],
-    "email": "",
-    "athleticsUrl": "https://northlandathletics.com",
+    "staff": [
+      {
+        "name": "",
+        "role": "Head Men's Basketball Coach",
+        "email": "rick.nikunen@northlandcollege.edu"
+      },
+      {
+        "name": "",
+        "role": "Head Baseball Coach / Assistant Men's Basketball Coach",
+        "email": "jonathan.lund@northlandcollege.edu"
+      }
+    ],
+    "assistants": [
+      ""
+    ],
+    "email": "rick.nikunen@northlandcollege.edu",
+    "athleticsUrl": "https://northlandpioneers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -49575,7 +50865,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Midwest"
   },
   {
@@ -49588,7 +50878,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://amarilloathletics.com",
+    "athleticsUrl": "https://www.acbadgers.com",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -49602,7 +50892,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -49635,7 +50925,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -49662,7 +50952,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -49706,7 +50996,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -49743,7 +51033,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -49780,7 +51070,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southwest"
   },
   {
@@ -49793,7 +51083,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://albanytechathletics.com",
+    "athleticsUrl": "https://www.albanytech.edu/athletics",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -49807,7 +51097,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -49915,7 +51205,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -49990,9 +51280,20 @@ export const SEED_COACHES: Coach[] = [
     "conference": "NJCAA Region 17",
     "state": "GA",
     "headCoach": "Hunter Gray",
-    "staff": [],
+    "staff": [
+      {
+        "name": "Douglas Campus",
+        "role": "Staff",
+        "email": "help@sgsc.edu"
+      },
+      {
+        "name": "Valdosta State University Entry Program",
+        "role": "Staff",
+        "email": "sgscep.vsu@sgsc.edu"
+      }
+    ],
     "assistants": [],
-    "email": "",
+    "email": "help@sgsc.edu",
     "athleticsUrl": "https://www.sgsc.edu",
     "rosterSize": 15,
     "internationalPlayers": 0,
@@ -50007,7 +51308,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
@@ -50020,7 +51321,7 @@ export const SEED_COACHES: Coach[] = [
     "staff": [],
     "assistants": [],
     "email": "",
-    "athleticsUrl": "https://westgatech.edu",
+    "athleticsUrl": "https://www.westgatech.edu/department/athletics/",
     "rosterSize": 15,
     "internationalPlayers": 0,
     "graduatingSeniors": 4,
@@ -50034,7 +51335,7 @@ export const SEED_COACHES: Coach[] = [
     "scholarshipLevel": "Partial",
     "stage": "Not Contacted",
     "favorited": false,
-    "notes": "⚠️ Needs manual email verification",
+    "notes": "",
     "region": "Southeast"
   },
   {
