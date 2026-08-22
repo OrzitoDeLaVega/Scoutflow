@@ -47,9 +47,19 @@ export async function initCoaches(): Promise<Coach[]> {
   if (existing.length > 0 && localStorage.getItem(DATA_VERSION_KEY) === DATA_VERSION) return existing;
   const { SEED_COACHES } = await import("./seed-coaches");
   if (SEED_COACHES.length > 0) {
-    localStorage.setItem(storageKey("coaches"), JSON.stringify(SEED_COACHES));
+    // Preserve user CRM edits across data-version upgrades: stage, lastContact,
+    // notes, and any manually added programs survive the re-seed.
+    const prev = new Map(existing.map((c) => [c.id, c]));
+    const seededIds = new Set(SEED_COACHES.map((s) => s.id));
+    const merged = SEED_COACHES.map((s) => {
+      const old = prev.get(s.id);
+      if (!old) return s;
+      return { ...s, stage: old.stage ?? s.stage, lastContact: old.lastContact || s.lastContact, notes: old.notes || s.notes };
+    });
+    for (const c of existing) if (!seededIds.has(c.id)) merged.push(c);
+    localStorage.setItem(storageKey("coaches"), JSON.stringify(merged));
     localStorage.setItem(DATA_VERSION_KEY, DATA_VERSION);
-    return SEED_COACHES;
+    return merged;
   }
   return [];
 }
