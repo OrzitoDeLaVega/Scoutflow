@@ -18,11 +18,10 @@ const PAGE_TITLES: Record<Page, string> = {
 interface LayoutProps {
   page: Page;
   setPage: (p: Page) => void;
-  onLogout: () => void;
   children: React.ReactNode;
 }
 
-export default function Layout({ page, setPage, onLogout, children }: LayoutProps) {
+export default function Layout({ page, setPage, children }: LayoutProps) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const sidebarTimeoutRef = useRef<number | null>(null);
   const openSidebar = () => { if (sidebarTimeoutRef.current) clearTimeout(sidebarTimeoutRef.current); setSidebarOpen(true); };
@@ -37,7 +36,7 @@ export default function Layout({ page, setPage, onLogout, children }: LayoutProp
       <div className="fixed left-0 top-0 h-full w-0.5 z-50" onMouseEnter={openSidebar} />
       <Sidebar page={page} setPage={setPage} open={sidebarOpen} onToggle={() => setSidebarOpen(false)} onMouseEnter={openSidebar} onMouseLeave={closeSidebar} />
       <div className={cn("flex-1 flex flex-col min-h-screen transition-all duration-300", sidebarOpen ? "ml-[216px]" : "ml-0")}>
-        <TopBar title={PAGE_TITLES[page]} onToggleSidebar={openSidebar} onLogout={onLogout} />
+        <TopBar title={PAGE_TITLES[page]} onToggleSidebar={openSidebar} />
         <main className={cn("flex-1 overflow-hidden", page === "pipeline" ? "overflow-auto" : "overflow-y-auto")}>
           {children}
         </main>

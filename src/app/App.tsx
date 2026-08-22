@@ -1,13 +1,10 @@
 import { useState, useEffect, useCallback, Suspense, lazy } from "react";
 import type { Coach, CRMStage, Page } from "../types";
 import { loadCoaches, loadCoachesSync, saveCoaches, addTracking, getContactAllLast, initDatabase, syncToSQLite, initCoaches } from "../lib/storage";
-import { logout as authLogout } from "../services/auth";
 import { getEmailConfig } from "../services/email";
 import Layout from "../components/layout/Layout";
-import LoginPage from "../components/pages/LoginPage";
 import ComposeEmailModal from "../components/modals/ComposeEmailModal";
 import { ToastBar } from "../components/ui/Toast";
-import { currentUserId } from "../services/auth";
 
 const DashboardPage = lazy(() => import("../components/pages/DashboardPage"));
 const CoachesPage = lazy(() => import("../components/pages/CoachesPage"));
@@ -19,7 +16,6 @@ const ProfilePage = lazy(() => import("../components/pages/ProfilePage"));
 const SettingsPage = lazy(() => import("../components/pages/SettingsPage"));
 
 export default function App() {
-  const [loggedIn, setLoggedIn] = useState(() => !!currentUserId());
   const [page, setPage] = useState<Page>("dashboard");
   const [profileVersion, setProfileVersion] = useState(0);
   const [coaches, setCoaches] = useState<Coach[]>(() => loadCoachesSync());
@@ -55,12 +51,8 @@ export default function App() {
   const cfg = getEmailConfig();
   const gmailConfigured = !!(cfg.user && cfg.pass);
 
-  if (!loggedIn) return <LoginPage onLogin={() => { setLoggedIn(true); initCoaches().then(c => setCoaches(c)).catch(() => {}); initDatabase().catch(() => {}); }} />;
-
-  const handleLogout = () => { authLogout(); setLoggedIn(false); };
-
   return (
-    <Layout key={profileVersion} page={page} setPage={setPage} onLogout={handleLogout}>
+    <Layout key={profileVersion} page={page} setPage={setPage}>
       <Suspense fallback={<div className="flex items-center justify-center h-full text-white/30 text-sm">Loading...</div>}>
         {page === "dashboard" && <DashboardPage key={trackingVersion} setPage={setPage} coaches={coaches} trackingVersion={trackingVersion} />}
         {page === "coaches" && <CoachesPage onSendEmail={setEmailModalCoach} onStageChange={(id, stage) => {

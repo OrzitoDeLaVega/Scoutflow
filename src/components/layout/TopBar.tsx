@@ -1,6 +1,6 @@
 import { Bell, Command, Menu } from "lucide-react";
 
-export default function TopBar({ title, children, onToggleSidebar, onLogout }: { title: string; children?: React.ReactNode; onToggleSidebar?: () => void; onLogout?: () => void }) {
+export default function TopBar({ title, children, onToggleSidebar }: { title: string; children?: React.ReactNode; onToggleSidebar?: () => void }) {
   return (
     <header className="h-14 flex items-center justify-between px-6 border-b border-white/6 bg-[#0b0b0f]/80 backdrop-blur-sm sticky top-0 z-20">
       <div className="flex items-center gap-3">
@@ -23,7 +23,6 @@ export default function TopBar({ title, children, onToggleSidebar, onLogout }: {
         <div className="w-7 h-7 rounded-full bg-gradient-to-br from-violet-500/40 to-blue-500/20 border border-white/15 flex items-center justify-center">
           <span className="text-[10px] font-bold text-white">🇫🇷</span>
         </div>
-        {onLogout && <><span className="text-[10px] text-white/20 font-['JetBrains_Mono']">{localStorage.getItem("sf_user_email")}</span><button onClick={onLogout} className="text-[10px] text-white/30 hover:text-white/60 px-2 py-1 rounded-lg hover:bg-white/5 transition-colors font-['JetBrains_Mono']">Logout</button></>}
       </div>
     </header>
   );
