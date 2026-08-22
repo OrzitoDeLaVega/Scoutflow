@@ -9,7 +9,7 @@ export interface OllamaConfig {
 export function getOllamaConfig(): OllamaConfig {
   return {
     baseUrl: localStorage.getItem("sf_ollama_url") || "http://localhost:11434",
-    model: localStorage.getItem("sf_ollama_model") || "llama3.1:8b",
+    model: localStorage.getItem("sf_ollama_model") || "llama3.1:latest",
   };
 }
 
@@ -177,7 +177,7 @@ Return ONLY a JSON object with this exact format:
       }),
     });
   } catch (e) {
-    throw new Error("Cannot reach Ollama at " + config.baseUrl + " — is it running?");
+    throw new Error("Cannot reach Ollama at " + config.baseUrl + " — is it running, and does OLLAMA_ORIGINS include this site's address?");
   }
 
   if (!res.ok) throw new Error(`Ollama returned ${res.status}`);
