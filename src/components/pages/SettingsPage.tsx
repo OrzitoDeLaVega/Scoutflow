@@ -265,10 +265,9 @@ export default function SettingsPage({ setPage }: { setPage: (p: Page) => void }
             <Card className="p-5 max-w-lg">
               <div className="space-y-4">
                 {[
-                  { label: "Daily send limit per account", val: "10", note: "Recommended: 10–20 for new accounts" },
-                  { label: "Minimum delay between emails", val: "8 min", note: "Randomized within ±2 minutes" },
-                  { label: "Send window start", val: "08:00 AM", note: "Local coach timezone" },
-                  { label: "Send window end", val: "06:00 PM", note: "No weekend sends by default" },
+                  { label: "Daily send limit per account", val: "500", note: "Gmail free-tier ceiling — enforced as a hard stop" },
+                  { label: "Delay between emails", val: "None", note: "Emails fire back-to-back as fast as Gmail accepts" },
+                  { label: "Send window", val: "Always", note: "No time-of-day or weekend restrictions" },
                   { label: "Follow-up delay (first)", val: "7 days", note: "After no reply" },
                   { label: "Follow-up delay (second)", val: "14 days", note: "After second no reply" },
                 ].map(({ label, val, note }) => (
@@ -323,7 +322,7 @@ export default function SettingsPage({ setPage }: { setPage: (p: Page) => void }
                 <Chip variant="green">Active</Chip>
               </div>
               <div className="space-y-2 mb-5">
-                {["Unlimited program database", "Up to 200 emails/day", "AI email personalization", "Full pipeline CRM", "Gmail + Outlook integration", "Advanced analytics & funnel", "CSV import / export", "Priority support"].map(f => (
+                {["Unlimited program database", "Up to 500 emails/day", "AI email personalization", "Full pipeline CRM", "Gmail + Outlook integration", "Advanced analytics & funnel", "CSV import / export", "Priority support"].map(f => (
                   <div key={f} className="flex items-center gap-2.5 text-xs text-white/60">
                     <Check size={11} className="text-emerald-400 flex-shrink-0" />
                     {f}

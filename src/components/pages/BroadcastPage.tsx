@@ -6,7 +6,8 @@ import {
   loadCoaches, saveCoaches, getStaffEmails,
   getContactAllLast, setContactAllLast,
   getContactAllCycle, setContactAllCycle,
-  getTemplate, getPlayer, addTracking
+  getTemplate, getPlayer, addTracking,
+  DAILY_SEND_LIMIT, getSentToday, addSentToday
 } from "../../lib/storage";
 import { sendEmail } from "../../services/email";
 import { renderTemplate, renderSubject } from "../../services/template";
@@ -45,17 +46,20 @@ export default function BroadcastPage({ coaches, onEmailSent }: { coaches: Coach
       return getStaffEmails(c);
     });
     if (targets.length === 0) { pushToast("No eligible programs with email addresses found.", "error"); return; }
+    const remaining = DAILY_SEND_LIMIT - getSentToday();
+    if (remaining <= 0) { pushToast(`Daily limit of ${DAILY_SEND_LIMIT} emails reached — resets at midnight.`, "error"); return; }
+    const capped = targets.slice(0, remaining);
     setSending(true);
     setRecentLog([]);
-    setProgress({ current: 0, total: targets.length, sent: 0, failed: 0 });
+    setProgress({ current: 0, total: capped.length, sent: 0, failed: 0 });
     abortRef.current = false;
     const cycle = getContactAllCycle();
     let variation = cycle * targets.length;
     let sentCount = 0;
     let failedCount = 0;
-    for (let i = 0; i < targets.length; i++) {
+    for (let i = 0; i < capped.length; i++) {
       if (abortRef.current) break;
-      const coach = targets[i];
+      const coach = capped[i];
       const allEmails = getStaffEmails(coach);
       if (!allEmails) continue;
       variation++;
@@ -107,9 +111,11 @@ export default function BroadcastPage({ coaches, onEmailSent }: { coaches: Coach
     }
     setContactAllLast(new Date().toISOString());
     setContactAllCycle(cycle + 1);
+    addSentToday(sentCount);
     setSending(false);
     setLastResult({ date: new Date().toLocaleString(), sent: sentCount, failed: failedCount });
-    pushToast(`Broadcast complete — ${sentCount} sent, ${failedCount} failed`, failedCount > 0 ? "warning" : "success");
+    if (sentCount > 0 && getSentToday() >= DAILY_SEND_LIMIT) pushToast(`Broadcast stopped at the ${DAILY_SEND_LIMIT}/day Gmail limit — continue tomorrow.`, "warning");
+    else pushToast(`Broadcast complete — ${sentCount} sent, ${failedCount} failed`, failedCount > 0 ? "warning" : "success");
   };
 
   const cancel = () => { abortRef.current = true; };
@@ -153,7 +159,7 @@ export default function BroadcastPage({ coaches, onEmailSent }: { coaches: Coach
         <div className="flex items-center justify-between">
           <div>
             <h3 className="text-sm font-semibold text-white">Contact All Programs</h3>
-            <p className="text-xs text-white/40 mt-1">Sends a personalized email to every eligible program. Programs with "Replied" or "Committed" status are auto-excluded. Sends as fast as Gmail allows with automatic 429 retry/backoff. {lastDate && !sending && `Last broadcast: ${new Date(lastDate).toLocaleDateString()}.`}</p>
+            <p className="text-xs text-white/40 mt-1">Sends immediately, back-to-back — no artificial delays. Hard stop at {DAILY_SEND_LIMIT}/day (Gmail free-tier ceiling) so your account never gets locked. Programs with "Replied" or "Committed" status are auto-excluded. Automatic 429 retry/backoff. Sent today: {getSentToday()}/{DAILY_SEND_LIMIT}.</p>
           </div>
           <div className="flex gap-2">
             {sending && <Button variant="outline" size="sm" onClick={cancel}><X size={12} /> Stop</Button>}

@@ -77,6 +77,20 @@ export const setContactAllLast = (v: string) => localStorage.setItem("sf_contact
 export const getContactAllCycle = () => parseInt(localStorage.getItem("sf_contactAll_cycle") || "0", 10);
 export const setContactAllCycle = (v: number) => localStorage.setItem("sf_contactAll_cycle", String(v));
 
+// Daily send tracking (Gmail free-tier safe ceiling)
+export const DAILY_SEND_LIMIT = 500;
+export function getSentToday(): number {
+  try {
+    const d = JSON.parse(localStorage.getItem("sf_send_counter") || "{}");
+    if (d.date === new Date().toDateString()) return d.count || 0;
+  } catch {}
+  return 0;
+}
+export function addSentToday(n: number) {
+  const cur = getSentToday();
+  localStorage.setItem("sf_send_counter", JSON.stringify({ date: new Date().toDateString(), count: cur + n }));
+}
+
 // ─── SQLite Persistence Layer ─────────────────────────────────────────────────
 // These async functions persist data to SQLite WASM + OPFS for robust storage.
 // The synchronous localStorage functions above remain as the primary read cache.
